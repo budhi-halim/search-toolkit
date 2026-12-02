@@ -4,3 +4,7 @@ const target = new URL('python/search_toolkit/runtime/', root);
 await fs.rm(target, { recursive: true, force: true });
 await fs.mkdir(target, { recursive: true });
 for (const entry of ['src', 'prebuilt', 'LICENSE']) await fs.cp(new URL(entry, root), new URL(entry, target), { recursive: true });
+const shared = new URL('python/native/shared/', root);
+await fs.rm(shared, { recursive: true, force: true });
+await fs.mkdir(shared, { recursive: true });
+for (const entry of ['src', 'rust']) await fs.cp(new URL(entry, root), new URL(entry, shared), { recursive: true });

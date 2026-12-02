@@ -1,7 +1,9 @@
 Search Toolkit
 Copyright (c) 2026 budhi-halim. MIT License; see LICENSE.
 
-site/design.css derives from Frontend Toolkit by budhi-halim, under the MIT License.
+The website uses Frontend Toolkit’s shared stylesheets, theme control, geometric
+backdrop and glass preview by budhi-halim (MIT). The demo-only bundle in
+site/vendor includes its third-party notices. See site/vendor/Frontend-Toolkit-LICENSE.txt.
 The original Search Lab, Nearfind engine and phrase-language implementation are
 retained as Search Toolkit components. Historical studies retain their original
 names and version identifiers for reproducibility.
@@ -9,3 +11,7 @@ names and version identifiers for reproducibility.
 The vendor directory contains comparison implementations. Their original license
 headers and notices must remain intact when redistributing those files. They are
 not dependencies of the public Search Toolkit library entry.
+
+The native Python extension embeds QuickJS-NG and uses PyO3, rquickjs, libm,
+and their Cargo dependencies. Their license notices are included under
+python/search_toolkit/licenses and in the installed Python package.

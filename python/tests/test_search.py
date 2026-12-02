@@ -1,16 +1,15 @@
 import sys
 from pathlib import Path
 import unittest
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from search_toolkit import SearchIndex, SearchError
 
 class SearchTests(unittest.TestCase):
     def test_modes_and_permissions(self):
-        with SearchIndex(['cheese seasoning', 'bbq seasoning', 'creamy cheese seasoning']) as search:
-            self.assertEqual([m['index'] for m in search.logicalSearch('(cheese OR bbq) seasoning NOT creamy')['matches']], [0, 1])
-            self.assertTrue(search.fuzzySearch('cheees seasoning')['matches'])
-            self.assertEqual(search.combinedSearch('NOT creamy', {'allowedIds': []})['matches'], [])
-            self.assertEqual(search.logicalSearch('cheese OR')['status'], 'incomplete')
+        with SearchIndex(['apple tree', 'pear tree', 'dwarf apple tree']) as search:
+            self.assertEqual([m['index'] for m in search.logicalSearch('(apple OR pear) tree NOT dwarf')['matches']], [0, 1])
+            self.assertTrue(search.fuzzySearch('aple tree')['matches'])
+            self.assertEqual(search.combinedSearch('NOT dwarf', {'allowedIds': []})['matches'], [])
+            self.assertEqual(search.logicalSearch('apple OR')['status'], 'incomplete')
     def test_errors_and_replacement(self):
         with SearchIndex(['old']) as search:
             with self.assertRaises(SearchError) as cm:

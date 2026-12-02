@@ -18,7 +18,7 @@ if(built.stdout)process.stdout.write(built.stdout);if(built.stderr)process.stder
 if(built.status!==0)throw new Error('Rust/WASM build failed. Ensure the wasm32-unknown-unknown target is installed.');
 const sha=bytes=>createHash('sha256').update(bytes).digest('hex'),binary=await fs.readFile(output);
 if(!WebAssembly.validate(binary))throw new Error('The compiled WASM binary failed validation.');
-const files=['rust/lib.rs','rust/nearfind.rs','src/core.js','src/vendor/nearfind.js'];
+const files=['rust/lib.rs','rust/nearfind.rs','src/core.js','src/engine.js','src/vendor/nearfind.js'];
 const sourceHashes=Object.fromEntries(await Promise.all(files.map(async file=>[file,sha(await fs.readFile(path.join(root,file)))])));
 const nearfindVersion=(await fs.readFile(path.join(root,'src/vendor/nearfind.js'),'utf8')).match(/export const VERSION\s*=\s*['"]([^'"]+)['"]/)?.[1]??'unknown';
 const info={schema:1,abiVersion:2,nearfindAbiVersion:6,builtAt:new Date().toISOString(),rustcVersion:version,target:'wasm32-unknown-unknown',flags,sourceHashes,

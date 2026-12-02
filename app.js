@@ -1,15 +1,10 @@
 import { createSearchClient } from './src/client.js';
 import { createSearchScheduler } from './src/scheduler.js';
-import { buildCatalog, categories, demoScenarios } from './src/catalog.js';
+import { buildCatalog, categories, scenarios } from './site/catalog.js';
 import { compileSearchQuery } from './src/query.js';
 
 const $ = id => document.getElementById(id);
 const MODES = { nearfind: 'Fuzzy search', logical: 'Logical', combined: 'Combined' };
-const scenarios = demoScenarios.some(item => item.query === 'seasoning cheese') ? demoScenarios : [
-  ...demoScenarios.slice(0, 3),
-  { label: 'Swapped words + a typo', query: 'seasoning cheees', layout: 'mixed', mode: 'combined', description: 'Two errors together: swapped words and a typo inside a longer entry such as smoked cheese seasoning.' },
-  ...demoScenarios.slice(3),
-];
 const PAGE_SIZE = 50;
 const state = { mode: 'combined', client: null, staging: null, catalog: null, generation: 0, loading: false,
   matches: [], result: null, resultCatalog: null, resultConfiguration: null, page: 1, latestKey: '', measurements: [], benchmark: null, sourceConfig: null };
@@ -55,6 +50,8 @@ function scheduleSearch() {
 }
 function setMode(mode, trigger = true) {
   state.mode = mode;
+  $('selected-mode').textContent = mode === 'nearfind' ? 'FUZZY SEARCH' : mode.toUpperCase() + ' SEARCH';
+  $('api-name').textContent = (mode === 'nearfind' ? 'fuzzy' : mode) + 'Search()';
   for (const button of document.querySelectorAll('[data-mode]')) { const active = button.dataset.mode === mode; button.classList.toggle('active', active); button.setAttribute('aria-pressed', String(active)); }
   $('query-hint').textContent = mode === 'nearfind' ? 'Everything is search text. Typos can match; operators have no special meaning.' : mode === 'logical' ? 'Text must match exactly. Uppercase AND, OR, and NOT combine the conditions.' : 'Uppercase operators are exact. The phrases between them can contain typos.';
   $('threshold').disabled = mode === 'logical';
@@ -97,6 +94,9 @@ function inspectInput(result) {
 }
 async function loadCatalog() {
   const generation = ++state.generation, desired = config();
+  for (const button of document.querySelectorAll('[data-memory]')) {
+    button.setAttribute('aria-pressed', String(button.dataset.memory === desired.memory));
+  }
   state.loading = true; state.latestKey = ''; scheduler.cancel();
   state.staging?.dispose(); state.staging = null;
   $('category-field').hidden = desired.layout !== 'separate';
@@ -153,6 +153,7 @@ function showSearch(result, input) {
     setEmpty(result.status === 'incomplete' ? 'Finish this expression' : 'Check this expression', result.diagnostics?.[0]?.message ?? 'No partial interpretation has been applied.'); updatePagination(); return;
   }
   state.matches = result.matches ?? []; state.page = 1;
+  $('query-status').textContent = number(state.matches.length) + (state.matches.length === 1 ? ' match' : ' matches');
   $('result-count').textContent = number(state.matches.length); document.querySelector('.result-word').textContent = state.matches.length === 1 ? ' result' : ' results'; $('export-results').disabled = false;
   $('result-description').textContent = input.mode === 'logical' ? 'Exact matches in catalog order. Every matching entry is included.' : 'Positive matches ranked first. Neutral-only matches follow in catalog order.';
   renderResults();
@@ -553,15 +554,96 @@ function runBenchmark() {
   worker.postMessage({ type: 'benchmark', config: config(), threshold: queryOptions().threshold, rounds: 3 });
 }
 for (const category of categories) { const option = element('option', '', category.label); option.value = category.id; if (category.id === 'products') $('category').replaceChildren(option); else $('category').append(option); }
-for (const [scenarioIndex, scenario] of scenarios.entries()) { const button = element('button', '', scenario.label); button.hidden = scenarioIndex >= 6; button.dataset.scenario = String(scenarioIndex); button.type = 'button'; button.title = scenario.query; button.addEventListener('click', () => { const previous = config(); $('query').value = scenario.query; $('literal-input').checked = false; $('scenario-note').textContent = scenario.description ?? ''; if (scenario.layout) $('layout').value = scenario.layout; if (scenario.category) $('category').value = scenario.category; setMode(scenario.mode ?? 'combined', false); const next = config(); if (previous.layout !== next.layout || previous.category !== next.category) loadCatalog(); else scheduleSearch(); }); $('examples').append(button); }
-if (scenarios.length > 6) { const more = element('button', 'more-examples', `More examples +${scenarios.length - 6}`); more.type = 'button'; more.setAttribute('aria-expanded', 'false'); more.addEventListener('click', () => { const open = more.getAttribute('aria-expanded') !== 'true'; more.setAttribute('aria-expanded', String(open)); more.textContent = open ? 'Fewer examples −' : `More examples +${scenarios.length - 6}`; for (const button of $('examples').querySelectorAll('[data-scenario]')) if (Number(button.dataset.scenario) >= 6) button.hidden = !open; }); $('examples').append(more); }
-for (const button of document.querySelectorAll('[data-mode]')) button.addEventListener('click', () => setMode(button.dataset.mode));
+const mobile = matchMedia('(max-width: 900px)');
+const library = $('library');
+function fitLibrary() { library.open = !mobile.matches; }
+fitLibrary();
+mobile.addEventListener('change', fitLibrary);
+$('examples-link').addEventListener('click', event => {
+  event.preventDefault();
+  library.open = true;
+  $('example-filter').focus();
+});
+
+let selected = scenarios[0];
+function showSelection(scenario) {
+  selected = scenario;
+  const title = scenario?.label ?? 'Custom query';
+  $('selected-title').textContent = title;
+  $('mobile-selection').textContent = 'Choose an example · ' + title;
+  $('scenario-note').textContent = scenario?.description ?? '';
+  for (const button of $('examples').querySelectorAll('[data-scenario]')) {
+    button.setAttribute('aria-current', String(scenarios[Number(button.dataset.scenario)] === selected));
+  }
+}
+function applyExample(scenario, resetCatalog = false) {
+  const previous = config();
+  $('query').value = scenario.query;
+  $('literal-input').checked = false;
+  $('layout').value = scenario.layout;
+  $('category').value = scenario.category;
+  setMode(scenario.mode, false);
+  showSelection(scenario);
+  if (mobile.matches) library.open = false;
+  if (resetCatalog || previous.layout !== scenario.layout || previous.category !== scenario.category) loadCatalog();
+  else scheduleSearch();
+}
+function filterExamples() {
+  const text = $('example-filter').value.toLowerCase().trim();
+  const mode = $('example-mode').value;
+  const list = $('examples');
+  list.replaceChildren();
+  let count = 0;
+  for (const [key, label] of [['combined', 'Combined search'], ['logical', 'Logical search'], ['nearfind', 'Fuzzy search']]) {
+    if (mode !== 'all' && mode !== key) continue;
+    const matches = scenarios.filter(s => s.mode === key && (s.label + ' ' + s.query).toLowerCase().includes(text));
+    if (!matches.length) continue;
+    list.append(element('span', 'list-group', label));
+    for (const scenario of matches) {
+      const button = element('button', '', scenario.label);
+      button.type = 'button';
+      button.dataset.scenario = String(scenarios.indexOf(scenario));
+      button.title = scenario.query;
+      button.setAttribute('aria-current', String(scenario === selected));
+      const arrow = element('span', '', '›');
+      arrow.setAttribute('aria-hidden', 'true');
+      button.append(arrow);
+      button.addEventListener('click', () => applyExample(scenario));
+      list.append(button);
+    }
+    count += matches.length;
+  }
+  $('example-count').textContent = count + (count === 1 ? ' example' : ' examples');
+  $('no-examples').hidden = count !== 0;
+}
+$('example-filter').addEventListener('input', filterExamples);
+$('example-mode').addEventListener('change', filterExamples);
+filterExamples();
+showSelection(selected);
+for (const button of document.querySelectorAll('[data-memory]')) {
+  button.addEventListener('click', () => {
+    if ($('memory').value === button.dataset.memory) return;
+    $('memory').value = button.dataset.memory;
+    loadCatalog();
+  });
+}
+$('reset-demo').addEventListener('click', () => {
+  $('size').value = '500';
+  $('memory').value = 'fast';
+  $('scope').value = 'all';
+  $('threshold').value = '0.53';
+  $('example-filter').value = '';
+  $('example-mode').value = 'all';
+  filterExamples();
+  applyExample(scenarios[0], true);
+});
+for (const button of document.querySelectorAll('[data-mode]')) button.addEventListener('click', () => { if (selected?.mode !== button.dataset.mode) showSelection(null); setMode(button.dataset.mode); });
 for (const id of ['layout', 'category', 'size', 'memory']) $(id).addEventListener('change', loadCatalog);
-$('query').addEventListener('input', () => { $('scenario-note').textContent = ''; scheduleSearch(); });
+$('query').addEventListener('input', () => { showSelection(null); scheduleSearch(); });
 $('query').addEventListener('keydown', event => { if (event.key === 'Enter' && !event.shiftKey) { event.preventDefault(); scheduler.flush(); scheduleSearch(); } });
 for (const id of ['scope', 'literal-input']) $(id).addEventListener('change', scheduleSearch);
 $('threshold').addEventListener('change', () => { const value = Number($('threshold').value); if (!Number.isFinite(value) || value < 0 || value > 1) { $('threshold').value = '.53'; toast('The similarity cutoff must be between 0 and 1.'); } scheduleSearch(); });
-$('clear-query').addEventListener('click', () => { $('query').value = ''; $('query').focus(); scheduleSearch(); });
+$('clear-query').addEventListener('click', () => { $('query').value = ''; showSelection(null); $('query').focus(); scheduleSearch(); });
 $('previous-page').addEventListener('click', () => changePage(state.page - 1)); $('next-page').addEventListener('click', () => changePage(state.page + 1)); $('page-number').addEventListener('change', () => changePage(Number($('page-number').value) || 1));
 $('export-results').addEventListener('click', () => download({ ...state.result, matches: state.matches.map(match => ({ ...match, item: match.item ?? state.resultCatalog?.items[match.index] })), catalog: state.resultConfiguration }, 'search-results.json'));
 $('quality-tab').addEventListener('click', () => setEvidenceTab('quality')); $('speed-tab').addEventListener('click', () => setEvidenceTab('speed'));

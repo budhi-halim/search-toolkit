@@ -1,19 +1,22 @@
+/* Shared interface theme. This does not change any effect's motion policy. */
 (() => {
+  'use strict';
   const system = matchMedia('(prefers-color-scheme: dark)');
-  let manual;
-  try { manual = sessionStorage.getItem('search-toolkit-theme'); } catch {}
+  let manual = null;
+  // A fresh tab starts from the system preference; page navigation keeps an explicit choice.
+  try { const stored = sessionStorage.getItem('search-toolkit-theme'); if (stored === 'light' || stored === 'dark') manual = stored; } catch {}
   const button = document.querySelector('[data-theme-toggle]');
   function apply() {
-    const theme = ['light', 'dark'].includes(manual) ? manual : system.matches ? 'dark' : 'light';
-    document.documentElement.style.colorScheme = theme;
-    document.documentElement.dataset.theme = theme;
-    button?.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} theme`);
+    const dark = (manual || (system.matches ? 'dark' : 'light')) === 'dark';
+    document.documentElement.style.colorScheme = dark ? 'dark' : 'light';
+    button?.setAttribute('aria-label', `Switch to ${dark ? 'light' : 'dark'} theme`);
+    button?.setAttribute('title', `Switch to ${dark ? 'light' : 'dark'} theme`);
   }
   button?.addEventListener('click', () => {
-    manual = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    manual = document.documentElement.style.colorScheme === 'dark' ? 'light' : 'dark';
     try { sessionStorage.setItem('search-toolkit-theme', manual); } catch {}
     apply();
   });
-  system.addEventListener('change', apply);
+  system.addEventListener?.('change', () => { if (!manual) apply(); });
   apply();
 })();

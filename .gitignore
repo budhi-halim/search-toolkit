@@ -12,3 +12,6 @@ python/dist/
 /studies/round2/baseline-large-holdout.observations.json.gz
 /studies/round2/candidate-large-development.observations.json.gz
 /studies/round2/candidate-large-holdout.observations.json.gz
+python/native/target/
+python/native/shared/
+python/search_toolkit/_native*

@@ -1,5 +1,5 @@
 import { createSearch } from './src/index.js';
-import { buildCatalog, benchmarkQueries } from './src/catalog.js';
+import { buildCatalog, benchmarkQueries } from './site/catalog.js';
 import Fuse from './vendor/fuse-7.5.0.js';
 import MiniSearch from './vendor/minisearch-7.2.0.js';
 

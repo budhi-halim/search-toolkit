@@ -92,11 +92,18 @@ impl Nfa{
 enum ExactNeedle{Literal{raw:Literal,normal:Literal},Alternatives{raw:Vec<Literal>,normal:Vec<Literal>},Pattern{raw:Nfa,normal:Nfa}}
 impl ExactNeedle{fn matches(&mut self,value:&ExactValue)->bool{let text=&value.text;match self{Self::Literal{raw,normal}=>if value.sensitive{raw}else{normal}.matches(text,value.whole),Self::Alternatives{raw,normal}=>if value.sensitive{raw}else{normal}.iter().any(|p|p.matches(text,value.whole)),Self::Pattern{raw,normal}=>if value.sensitive{raw}else{normal}.matches(text,value.whole)}}}
 
+// In WebAssembly an ABI offset is an address. Native execution resolves the
+// same packet offsets inside a checked, aligned arena owned by the Python bridge.
+unsafe fn resolve<T>(base:*const u8,offset:u32)->*const T {
+    if base.is_null() || offset == 0 { offset as *const T }
+    else { base.add(offset as usize).cast() }
+}
+
 struct NativeQuery{chars:u32,edits:u32,pairs:u32,substitutions:u32,routes:u32,length:usize,scale:f64,components:u32,component_scales:u32,component_whole:u32,component_count:usize,reorders:u32,reorders_length:usize,identity_floors:u32,gate:i32,competition:f64,global_weight:f64,global_allowance:f64,component_evidence:f64,lexical:u32}
 impl NativeQuery{
     fn parse(r:&mut Reader<'_>)->Result<Self,()>{Ok(Self{chars:r.u32()?,edits:r.u32()?,pairs:r.u32()?,substitutions:r.u32()?,routes:r.u32()?,length:r.u32()? as usize,scale:r.f64()?,components:r.u32()?,component_scales:r.u32()?,component_whole:r.u32()?,component_count:r.u32()? as usize,reorders:r.u32()?,reorders_length:r.u32()? as usize,identity_floors:r.u32()?,gate:r.u32()? as i32,competition:r.f64()?,global_weight:r.f64()?,global_allowance:r.f64()?,component_evidence:r.f64()?,lexical:r.u32()?})}
-    unsafe fn search(&self,engine:*mut nearfind::Engine,threshold:f64,prune:bool,smart:bool,eligible:&[u8]){
-        nearfind::search(engine,self.chars as *const u32,self.edits as *const f64,self.pairs as *const u32,self.substitutions as *const f64,self.routes as *const f64,self.length,self.scale,threshold,smart as u32,prune as u32,self.components as *const u32,self.component_scales as *const f64,self.component_whole as *const u8,self.component_count,self.reorders as *const u32,self.reorders_length,self.identity_floors as *const f64,eligible.as_ptr(),(!eligible.is_empty()) as u32,self.competition,self.gate,self.global_weight,self.global_allowance,self.component_evidence,self.lexical);
+    unsafe fn search(&self,engine:*mut nearfind::Engine,threshold:f64,prune:bool,smart:bool,eligible:&[u8],base:*const u8){
+        nearfind::search(engine,resolve::<u32>(base,self.chars),resolve::<f64>(base,self.edits),resolve::<u32>(base,self.pairs),resolve::<f64>(base,self.substitutions),resolve::<f64>(base,self.routes),self.length,self.scale,threshold,smart as u32,prune as u32,resolve::<u32>(base,self.components),resolve::<f64>(base,self.component_scales),resolve::<u8>(base,self.component_whole),self.component_count,resolve::<u32>(base,self.reorders),self.reorders_length,resolve::<f64>(base,self.identity_floors),eligible.as_ptr(),(!eligible.is_empty()) as u32,self.competition,self.gate,self.global_weight,self.global_allowance,self.component_evidence,self.lexical);
     }
 }
 struct Leaf{needle:ExactNeedle,native:Option<NativeQuery>}
@@ -144,6 +151,9 @@ impl Evidence{
 }
 #[no_mangle]pub unsafe extern "C" fn unified_destroy(pointer:*mut Unified){if !pointer.is_null(){drop(Box::from_raw(pointer));}}
 #[no_mangle]pub unsafe extern "C" fn unified_search(pointer:*mut Unified,bytes:*const u8,length:usize)->i32{
+    search_in_arena(pointer,bytes,length,std::ptr::null())
+}
+unsafe fn search_in_arena(pointer:*mut Unified,bytes:*const u8,length:usize,base:*const u8)->i32{
     let e=&mut *pointer;let mut plan=match Plan::parse(slice::from_raw_parts(bytes,length),e.rows){Ok(plan)=>plan,Err(())=>return -1};
     let total=match e.rows.checked_mul(plan.leaves.len()){Some(n)=>n,None=>return -2};
     // This protects browser memory for pathological expression/catalog pairs.
@@ -155,7 +165,7 @@ impl Evidence{
         let scores=&mut e.scores[leaf_index*e.rows..(leaf_index+1)*e.rows];
         if let Some(native)=&leaf.native{
             let eligible=if plan.eligible.is_empty(){&[][..]}else{&e.fuzzy_eligible[..]};
-            native.search(e.near,plan.threshold,plan.prune,plan.smart,eligible);
+            native.search(e.near,plan.threshold,plan.prune,plan.smart,eligible,base);
             for m in &(*e.near).results{let row=e.fuzzy_rows[m.index as usize] as usize;scores[row]=scores[row].max(m.score);}
         }
         if plan.logical||(plan.threshold<1.0&&e.has_exact_values){
@@ -189,3 +199,6 @@ impl Evidence{
     use super::*;
     #[test]fn neutral_branch_retains_positive_distributivity(){let a=Evidence{positive:0.6,neutral:false};let b=Evidence::NEUTRAL;let c=Evidence{positive:0.9,neutral:false};let left=a.or(b).and(c);let right=a.and(c).or(b.and(c));assert_eq!(left.positive,0.9);assert_eq!(left.positive,right.positive);}
 }
+
+#[cfg(feature = "python")]
+pub mod python;

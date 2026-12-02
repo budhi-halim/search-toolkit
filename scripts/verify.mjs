@@ -10,7 +10,7 @@ for (const [file, expected] of Object.entries({...provenance.sourceHashes, 'preb
 }
 const source = await fs.readFile(new URL('src/index.js', root),'utf8');
 if (!source.includes(`VERSION = '${manifest.version}'`)) throw Error('Package/API version mismatch');
-for (const file of ['src/input-policy.js','src/index.js','prebuilt/search.wasm','LICENSE','site/design.css','site/toolkit.css']) {
+for (const file of ['src/input-policy.js','src/index.js','prebuilt/search.wasm','LICENSE','site/style.css','site/design.css','site/toolkit.css','site/catalog.js','site/theme.js','assets/backdrop.svg','index.html','app.js','ui-worker.js']) {
   const original = await fs.readFile(new URL(file, root));
   const built = await fs.readFile(new URL('dist/'+file, root));
   if (!original.equals(built)) throw Error('Stale build: ' + file);
@@ -23,4 +23,5 @@ run([process.execPath,'--test']);
 run([process.execPath,'scripts/legacy-contract.mjs']);
 const python = process.env.SEARCH_TOOLKIT_PYTHON ?? (process.platform === 'win32' ? 'python' : 'python3');
 run([python,'-m','unittest','discover','-s','python/tests']);
+run([python,'python/tests/parity.py']);
 console.log('Search Toolkit: source/binary provenance, build, JavaScript, language contract and Python checks passed.');

@@ -6,7 +6,8 @@ retired instances; do not create an index before the application server forks.
 """
 from django.http import JsonResponse
 from django.views.decorators.http import require_GET
-from search_toolkit import SearchIndex, SearchError
+from search_toolkit import SearchError
+from search_toolkit.django import DjangoSearchIndex
 
 @require_GET
 def search_view(request):
@@ -16,9 +17,12 @@ def search_view(request):
     if len(query) > 8192:
         return JsonResponse({'error': 'INPUT_TOO_LARGE'}, status=400)
     # Implement this in your application using parameterized ORM queries.
-    rows = list(authorized_rows_for(request.user).values('id', 'name', 'code'))
     try:
-        with SearchIndex(rows, {'fields': ['name', {'key': 'code', 'match': 'exact'}]}) as index:
+        with DjangoSearchIndex(
+            lambda: authorized_rows_for(request.user),
+            ['name', {'key': 'code', 'match': 'exact'}],
+            scope_key=f'user:{request.user.pk}',
+        ) as index:
             result = index.combinedSearch(query, {'includeItem': False})
         return JsonResponse(result, status=200 if result['status'] == 'valid' else 400)
     except SearchError as error:

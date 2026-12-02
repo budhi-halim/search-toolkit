@@ -37,8 +37,11 @@ JavaScript retains the existing phrase parser and Nearfind's Unicode/cost/route
 preparation. The integration therefore combines the heavy search and result
 logic inside Rust without pretending that all preparation has moved to Rust.
 This boundary is measured in the benchmark: full query time is the headline,
-with native execution shown separately. A Python binding will need equivalent
-query preparation or a later native port before it can expose matching behavior.
+with native execution shown separately. Python embeds that same preparation and parser in QuickJS and compiles the Rust
+engine natively through PyO3. The transfer adapter relocates the existing packed
+query buffers into aligned host memory; matching and Boolean evaluation remain
+in the shared Rust implementation. Portable libm scoring avoids host-library
+rounding differences that could reorder tied results.
 
 ## Scoring scope
 

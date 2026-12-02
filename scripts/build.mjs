@@ -11,7 +11,7 @@ if (restored.status !== 0) throw new Error('Could not restore historical study a
 await import('./package-python.mjs');
 await fs.rm(dist, { recursive: true, force: true, filter: source => !source.includes('.gz.parts') });
 await fs.mkdir(dist, { recursive: true });
-for (const relative of ['index.html', 'app.js', 'styles.css', 'ui-worker.js', 'site', 'README.md', 'LICENSE', 'NOTICE.txt', 'CHANGELOG.md', 'examples', 'src', 'prebuilt', 'studies', 'docs', 'vendor']) {
+for (const relative of ['index.html', 'app.js', 'assets', 'ui-worker.js', 'site', 'README.md', 'LICENSE', 'NOTICE.txt', 'CHANGELOG.md', 'examples', 'src', 'prebuilt', 'studies', 'docs', 'vendor']) {
   await fs.cp(path.join(root, relative), path.join(dist, relative), { recursive: true, force: true, filter: source => !source.includes('.gz.parts') });
 }
 await import('./package.mjs');

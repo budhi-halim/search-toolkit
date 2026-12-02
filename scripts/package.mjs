@@ -21,6 +21,7 @@ async function walk(relative) {
   if (!stat.isDirectory()) return [relative];
   const result = [];
   for (const name of (await fs.readdir(full)).sort()) {
+    if (/\.(so|pyd|dll|dylib)$/.test(name)) continue;
     if (name.endsWith('.gz.parts')) continue;
     if (['target', 'node_modules', '.git', '.preview', 'qa', '__pycache__', 'build', 'dist', 'search_toolkit.egg-info', 'budhi_search_toolkit.egg-info'].includes(name)) continue;
     // Large raw observations remain separate downloadable Site assets. The
@@ -54,7 +55,7 @@ async function zip(filename, entries) {
   end.writeUInt32LE(directory.length, 12); end.writeUInt32LE(offset, 16);
   await fs.writeFile(path.join(output, filename), Buffer.concat([...local, directory, end]));
 }
-const libraryFiles = ['src/index.js','src/input-policy.js','src/core.js','src/query.js','src/documents.js','src/client.js','src/search-worker.js','src/scheduler.js','src/vendor/nearfind.js','prebuilt/search.wasm','prebuilt/build-info.json','docs/API.md','docs/LANGUAGE.md','docs/IMPLEMENTATION.md'];
+const libraryFiles = ['src/index.js','src/input-policy.js','src/core.js','src/engine.js','src/query.js','src/documents.js','src/client.js','src/search-worker.js','src/scheduler.js','src/vendor/nearfind.js','prebuilt/search.wasm','prebuilt/build-info.json','docs/API.md','docs/LANGUAGE.md','docs/IMPLEMENTATION.md'];
 const libraryEntries=[];
 for(const file of libraryFiles) { try { await fs.access(path.join(root,file)); libraryEntries.push({name:file,path:file}); } catch {} }
 for (const file of ['README.md','LICENSE','NOTICE.txt', ...await walk('docs')]) if (!libraryEntries.some(entry=>entry.name===file)) libraryEntries.push({name:file,path:file});
@@ -62,7 +63,7 @@ const projectPackage = JSON.parse(await fs.readFile(path.join(root, 'package.jso
 libraryEntries.push({name:'package.json',data:Buffer.from(JSON.stringify({name:projectPackage.name,version:projectPackage.version,type:'module',license:'MIT',engines:projectPackage.engines,exports:projectPackage.exports,description:projectPackage.description,sideEffects:false},null,2)+'\n')});
 await zip('search-toolkit-library.zip',libraryEntries);
 const sources=[];
-for(const file of ['README.md','LICENSE','NOTICE.txt','CHANGELOG.md','CONTRIBUTING.md','package.json','.github','site','python','examples','index.html','app.js','styles.css','ui-worker.js','src','rust','prebuilt','tests','scripts','docs','studies','vendor']) {
+for(const file of ['README.md','LICENSE','NOTICE.txt','CHANGELOG.md','CONTRIBUTING.md','package.json','.github','site','python','examples','index.html','app.js','assets','ui-worker.js','src','rust','prebuilt','tests','scripts','docs','studies','vendor']) {
   try { sources.push(...await walk(file)); } catch {}
 }
 await zip('search-toolkit-source.zip',sources.map(file=>({name:file,path:file})));

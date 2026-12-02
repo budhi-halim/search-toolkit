@@ -1,6 +1,6 @@
 # Search Toolkit
 
-Typo-aware matching, exact logical queries, and their combination, using one prepared catalog and a shared Rust/WebAssembly engine.
+Typo-aware matching, exact logical queries, and their combination, using one prepared catalog and a shared Rust engine (WebAssembly in browsers, native in Python).
 
 Use `fuzzySearch`, `logicalSearch`, or `combinedSearch` with the same field policies, permissions filter, and result envelope. Every qualifying match is returned. No runtime framework or third-party JavaScript package is required.
 
@@ -16,15 +16,15 @@ Copy `src/` and `prebuilt/` from the library download into your application, kee
 import { createSearch } from './src/index.js';
 
 const search = await createSearch([
-  { id: '1', name: 'cheese seasoning', code: 'SKU-001' },
-  { id: '2', name: 'creamy bbq seasoning', code: 'SKU-002' },
+  { id: '1', name: 'apple tree', code: 'SKU-001' },
+  { id: '2', name: 'dwarf pear tree', code: 'SKU-002' },
 ], {
   fields: ['name', { key: 'code', match: 'exact' }],
 });
 
-search.fuzzySearch('cheees seasoning');
-search.logicalSearch('(cheese OR bbq) seasoning NOT creamy');
-search.combinedSearch('(cheees OR bbq) seasoning NOT cremay');
+search.fuzzySearch('aple tree');
+search.logicalSearch('(apple OR pear) tree NOT dwarf');
+search.combinedSearch('(aple OR pear) tree NOT dawrf');
 search.dispose();
 ```
 
@@ -38,7 +38,7 @@ The direct index prepares asynchronously and searches synchronously in its calli
 | `logicalSearch` | Contiguous phrases with exact uppercase AND, OR, NOT | Catalog order; score is null |
 | `combinedSearch` | Apply typo matching to complete phrases within the logical tree | Positive relevance first; exclusion-only scores are null |
 
-AND and OR have equal precedence and evaluate left to right. `A NOT B` means `A AND NOT B`. A group can construct complete phrases: `(cheese OR bbq) seasoning`. Quotes are ordinary characters. See the [language guide](docs/LANGUAGE.md).
+AND and OR have equal precedence and evaluate left to right. `A NOT B` means `A AND NOT B`. A group can construct complete phrases: `(apple OR pear) tree`. Quotes are ordinary characters. See the [language guide](docs/LANGUAGE.md).
 
 The default similarity cutoff is **0.53**, with strict `score > cutoff` matching. Scores express similarity, not probabilities. Negation uses the same predicate before complementing it within the eligible catalog; it adds no relevance bonus. No result-count cap is applied.
 
@@ -55,7 +55,7 @@ A filter cannot secure data already delivered to a browser. Authorize the catalo
 
 ## Node.js, Python, and Django
 
-Node.js can load the checked-in WASM bytes directly. The Python package runs a persistent Node.js bridge to the **same JavaScript preparation and Rust/WASM engine**, preserving the scorer and language rules. It requires Python 3.10+ and Node.js 22+; it is not a native PyO3 extension. Django integration is an application example, not an authorization system.
+Node.js can load the checked-in WASM bytes directly. The Python 3.10+ package uses a native PyO3 extension with the same Rust scorer and embedded shared query preparation. Its default backend needs no Node.js process. `DjangoSearchIndex` loads scoped QuerySets and refreshes after successful transaction commits. Applications remain responsible for authorization and invalidating stale snapshots.
 
 [Python and Django guide](docs/PYTHON.md) · [Django view example](examples/django-view.py)
 
@@ -65,13 +65,14 @@ Use Node.js 22 or newer and Python 3.10 or newer. In Bash or PowerShell, change 
 
 ```sh
 npm run build
+python -m pip install "./python[django]"
 npm run verify
 npm run preview
 ```
 
-No npm install is needed for these commands. Open `http://localhost:4173`. Build creates the demo, standalone library/source ZIPs, and the Python package's runtime files. The precompiled WASM allows these steps without installing Rust.
+No npm install is needed for these commands. Open `http://localhost:4173`. Build creates the demo, standalone library/source ZIPs, and the Python package's runtime files. The website build uses precompiled WASM and needs no Rust installation. Building the Python extension from source requires Rust and a C compiler; prebuilt Python wheels need neither. See the Python guide for Windows prerequisites and wheel downloads.
 
-To rebuild the engine itself, install Rust with `wasm32-unknown-unknown` and run `npm run build:wasm`. Source hashes and binary provenance are recorded in `prebuilt/build-info.json`. This release retains the verified Round 3 binary; it does not claim a new native compiler run.
+To rebuild the engine itself, install Rust with `wasm32-unknown-unknown` and run `npm run build:wasm`. Source hashes and binary provenance are recorded in `prebuilt/build-info.json`. The current binary was rebuilt from the shared source; historical study reports remain unchanged.
 
 ## Evidence and compatibility
 
@@ -88,7 +89,7 @@ src/              Public library, Worker client, parser, preparation
 rust/             Shared matching and Boolean evaluation engine
 prebuilt/         Compiled WASM and source/binary provenance
 site/             Shared Frontend Toolkit styling and theme
-python/           Python package and persistent runtime bridge
+python/           Native Python package and optional Node adapter
 examples/         Application integration examples
 docs/             General user and developer documentation
 studies/          Frozen evaluations, measurements, observations
