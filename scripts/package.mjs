@@ -62,7 +62,7 @@ const projectPackage = JSON.parse(await fs.readFile(path.join(root, 'package.jso
 libraryEntries.push({name:'package.json',data:Buffer.from(JSON.stringify({name:projectPackage.name,version:projectPackage.version,type:'module',license:'MIT',engines:projectPackage.engines,exports:projectPackage.exports,description:projectPackage.description,sideEffects:false},null,2)+'\n')});
 await zip('search-toolkit-library.zip',libraryEntries);
 const sources=[];
-for(const file of ['README.md','LICENSE','NOTICE.txt','CHANGELOG.md','CONTRIBUTING.md','package.json','.github','site','python','examples','index.html','app.js','styles.css','ui-worker.js','src','rust','prebuilt','tests','scripts','docs','studies','vendor']) {
+for(const file of ['README.md','LICENSE','NOTICE.txt','CHANGELOG.md','CONTRIBUTING.md','package.json','.github','site','python','examples','index.html','app.js','assets','ui-worker.js','src','rust','prebuilt','tests','scripts','docs','studies','vendor']) {
   try { sources.push(...await walk(file)); } catch {}
 }
 await zip('search-toolkit-source.zip',sources.map(file=>({name:file,path:file})));

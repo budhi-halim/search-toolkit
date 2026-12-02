@@ -2,17 +2,17 @@
 
 | Input | Meaning |
 |---|---|
-| `cheese seasoning` | One literal phrase, with internal spacing retained in logical mode |
-| `cheese AND seasoning` | Both conditions, possibly in separate declared fields |
-| `(cheese OR bbq) seasoning` | `cheese seasoning OR bbq seasoning` |
-| `(cheese AND bbq) seasoning` | `cheese seasoning AND bbq seasoning` |
-| `(cheese NOT bbq) seasoning` | `cheese seasoning AND NOT bbq seasoning` |
-| `cheese OR bbq NOT creamy` | `(cheese OR bbq) AND NOT creamy` |
-| `cheese OR NOT creamy` | Cheese matches, plus anything not matching creamy |
+| `apple tree` | One literal phrase, with internal spacing retained in logical mode |
+| `apple AND tree` | Both conditions, possibly in separate declared fields |
+| `(apple OR pear) tree` | `apple tree OR pear tree` |
+| `(apple AND pear) tree` | `apple tree AND pear tree` |
+| `(apple NOT pear) tree` | `apple tree AND NOT pear tree` |
+| `apple OR pear NOT dwarf` | `(apple OR pear) AND NOT dwarf` |
+| `apple OR NOT dwarf` | Apple matches, plus anything not matching dwarf |
 | `Vitamin C (500mg)` | Ordinary text including literal parentheses |
 | `salt and pepper` | Ordinary text; lowercase words are not operators |
 | `*` or blank input | All externally eligible records |
-| `cheese AND *` | Same membership as cheese |
+| `apple AND *` | Same membership as apple |
 | `C*01` / `C?01` | Literal characters, no inline wildcard expansion |
 
 Only exact uppercase AND, OR, and NOT are recognized, at whitespace/parenthesis
@@ -30,12 +30,12 @@ The earlier group's Boolean structure stays outside when adjacent compound
 groups construct phrases. For example:
 
 ```text
-(cheese OR bbq) (smoked AND spicy)
-= (cheese smoked AND cheese spicy) OR (bbq smoked AND bbq spicy)
+(apple OR pear) (sapling AND seedling)
+= (apple sapling AND apple seedling) OR (pear sapling AND pear seedling)
 
-(NOT cheese) (NOT bbq)
-= NOT NOT (the phrase cheese bbq)
-= cheese bbq
+(NOT apple) (NOT pear)
+= NOT NOT (the phrase apple pear)
+= apple pear
 ```
 
 This is the agreed contextual phrase language, not conventional SQL precedence

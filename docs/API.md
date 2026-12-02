@@ -10,10 +10,10 @@
 {
   status: 'valid', // or 'incomplete', 'invalid'
   mode: 'combined',
-  query: '(cheze OR bbq) seasoning',
+  query: '(aple OR pear) tree',
   matches: [{ id: 'record-1', index: 0, score: 0.82, item: /* catalog row */ }],
   diagnostics: [],
-  explanation: '(⟦cheze seasoning⟧ OR ⟦bbq seasoning⟧)',
+  explanation: '(⟦aple tree⟧ OR ⟦pear tree⟧)',
   revision: 1,
   scopeKey: 'default',
   timings: { compileMs, filterMs, queryPrepareMs, nativeMs, copyMs, totalMs, endToEndMs },
@@ -170,8 +170,8 @@ no automatic selection or calibration step.
 The default bounded cache stores prepared query data, not search results.
 The first occurrence records only a small history key; a repeated clause can
 retain its preparation, and subsequent searches reuse it. For example, typing
-`cheese NOT creamy`, then `cheese s NOT creamy`, then `cheese se NOT creamy`
-can reuse preparation of `creamy`. Every call still evaluates native matching,
+`apple NOT dwarf`, then `apple t NOT dwarf`, then `apple tr NOT dwarf`
+can reuse preparation of `dwarf`. Every call still evaluates native matching,
 the current cutoff, eligibility, Boolean combination, and final ordering.
 
 History is limited to 256 keys and 64 KiB, within the total cache budget. Cached

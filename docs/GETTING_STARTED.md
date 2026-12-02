@@ -45,9 +45,9 @@ From the project directory in Bash or PowerShell, save this as `example.mjs`, th
 import { readFile } from 'node:fs/promises';
 import { createSearch } from './src/index.js';
 const wasmBytes = await readFile(new URL('./prebuilt/search.wasm', import.meta.url));
-const search = await createSearch(['cheese seasoning', 'bbq seasoning'], { wasmBytes });
+const search = await createSearch(['apple tree', 'pear tree'], { wasmBytes });
 try {
-  console.log(search.combinedSearch('(cheees OR bbq) seasoning'));
+  console.log(search.combinedSearch('(aple OR pear) tree'));
 } finally {
   search.dispose();
 }

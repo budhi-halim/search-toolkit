@@ -129,4 +129,3 @@ pre, code { font-family: var(--mono); }
 .lab-actions .segmented button { min-height: 34px; padding: 6px 13px; border: 0; border-radius: 7px; background: transparent; color: var(--muted); font: 500 12px var(--sans); }
 .lab-actions .segmented button[aria-pressed="true"] { background: var(--panel); color: var(--ink); box-shadow: 0 1px 3px #10291b10; }
 .documentation td code, .documentation th code { white-space: nowrap; }
-

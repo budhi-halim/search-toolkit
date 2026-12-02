@@ -14,8 +14,8 @@ In **Bash**, use `python3 -m pip install ./python` instead. A normal package ins
 ```python
 from search_toolkit import SearchIndex, SearchError
 
-with SearchIndex(['cheese seasoning', 'bbq seasoning']) as index:
-    result = index.combinedSearch('(cheees OR bbq) seasoning')
+with SearchIndex(['apple tree', 'pear tree']) as index:
+    result = index.combinedSearch('(aple OR pear) tree')
     print(result['matches'])
 ```
 

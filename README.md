@@ -16,15 +16,15 @@ Copy `src/` and `prebuilt/` from the library download into your application, kee
 import { createSearch } from './src/index.js';
 
 const search = await createSearch([
-  { id: '1', name: 'cheese seasoning', code: 'SKU-001' },
-  { id: '2', name: 'creamy bbq seasoning', code: 'SKU-002' },
+  { id: '1', name: 'apple tree', code: 'SKU-001' },
+  { id: '2', name: 'dwarf pear tree', code: 'SKU-002' },
 ], {
   fields: ['name', { key: 'code', match: 'exact' }],
 });
 
-search.fuzzySearch('cheees seasoning');
-search.logicalSearch('(cheese OR bbq) seasoning NOT creamy');
-search.combinedSearch('(cheees OR bbq) seasoning NOT cremay');
+search.fuzzySearch('aple tree');
+search.logicalSearch('(apple OR pear) tree NOT dwarf');
+search.combinedSearch('(aple OR pear) tree NOT dawrf');
 search.dispose();
 ```
 
@@ -38,7 +38,7 @@ The direct index prepares asynchronously and searches synchronously in its calli
 | `logicalSearch` | Contiguous phrases with exact uppercase AND, OR, NOT | Catalog order; score is null |
 | `combinedSearch` | Apply typo matching to complete phrases within the logical tree | Positive relevance first; exclusion-only scores are null |
 
-AND and OR have equal precedence and evaluate left to right. `A NOT B` means `A AND NOT B`. A group can construct complete phrases: `(cheese OR bbq) seasoning`. Quotes are ordinary characters. See the [language guide](docs/LANGUAGE.md).
+AND and OR have equal precedence and evaluate left to right. `A NOT B` means `A AND NOT B`. A group can construct complete phrases: `(apple OR pear) tree`. Quotes are ordinary characters. See the [language guide](docs/LANGUAGE.md).
 
 The default similarity cutoff is **0.53**, with strict `score > cutoff` matching. Scores express similarity, not probabilities. Negation uses the same predicate before complementing it within the eligible catalog; it adds no relevance bonus. No result-count cap is applied.
 

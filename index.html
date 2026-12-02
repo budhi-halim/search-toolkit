@@ -3,15 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#172a26">
-  <meta name="description" content="Explore typo-aware, logical, and combined search in one Rust/WebAssembly library. Inspect results, test exclusions, and measure performance.">
-  <title>Search Toolkit</title>
-  <link rel="stylesheet" href="./styles.css">
-  <link rel="stylesheet" href="./site/design.css">
-  <link rel="stylesheet" href="./site/toolkit.css">
-  <script type="module" src="./app.js"></script>
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Search a fruit and plant catalog with typo-aware matching, exact phrases, and Boolean queries.">
+  <title>Search Toolkit — Typo-aware and logical search</title>
+  <link rel="icon" href="site/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site/style.css">
+  <script src="site/vendor/frontend-toolkit.js" defer></script>
+  <link rel="stylesheet" href="site/design.css">
+  <script src="site/theme.js" defer></script>
+  <link rel="stylesheet" href="site/toolkit.css">
+  <script type="module" src="app.js"></script>
 </head>
-<body>
+<body class="demo-page">
   <svg class="icon-sprite" width="0" height="0" aria-hidden="true" style="position:absolute;overflow:hidden"><defs>
 <symbol id="icon-up-right" viewBox="0 0 20 20"><path d="M5 15 15 5M5 5h10v10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 <symbol id="icon-down-right" viewBox="0 0 20 20"><path d="m5 5 10 10M5 15h10V5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
@@ -25,82 +28,108 @@
 <symbol id="icon-sparkle" viewBox="0 0 20 20"><path d="M10 2v16M2 10h16M4.5 4.5l11 11m0-11-11 11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
 </defs></svg>
   <a class="skip-link" href="#query">Skip to search</a>
-  <header class="header">
-    <a class="brand" href="#playground"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><circle cx="13.5" cy="13.5" r="7" stroke="currentColor" stroke-width="2"/><path d="m19 19 7 7M10 13.5h7m-3.5-3.5v7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span>Search <strong>Toolkit</strong><small>THREE MODES · ONE LIBRARY</small></span></a>
-    <nav aria-label="Main navigation"><a href="#playground">Playground</a><a href="#evidence">Evidence</a><a href="#rules">The rules</a><a href="https://github.com/budhi-halim/search-toolkit">Repository</a><button type="button" class="tk-theme" data-theme-toggle aria-label="Switch theme">◐</button></nav>
-    <a class="header-download" href="./search-toolkit-library.zip" download>Get the library <span aria-hidden="true"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-up-right"></use></svg></span></a>
-  </header>
-
-  <main>
-    <section class="hero" id="playground" aria-labelledby="page-title">
-      <div><p class="eyebrow"><span class="live-dot"></span> RUST / WEBASSEMBLY</p><h1 id="page-title">Search text.<br><em>Keep the intent.</em></h1><p class="hero-copy">Familiar search, expressive logic, or both together.<br>Explore the same catalog through three different lenses.</p></div>
-      <div class="hero-diagram" aria-hidden="true"><div class="hero-query"><span>QUERY</span><code>(cheees OR bbq) seasoning</code></div><div class="diagram-paths"><i></i><i></i><i></i></div><div class="hero-pills"><span>Typo-aware</span><span>Logical</span><span class="highlight">Combined</span></div><p>One prepared catalog. Three ways to find.</p></div>
+  <header class="tk-header wrap"><a class="tk-brand" href="index.html" aria-label="Search Toolkit home"><img src="site/favicon.svg" alt="" width="34" height="34"><span>Search Toolkit</span><span class="tk-version" data-version>1.0.0</span></a><nav class="tk-nav" aria-label="Main navigation"><a href="index.html" aria-current="page">Demo</a><a href="#evidence">Evidence</a><a href="#quick-start">Docs</a><a href="#examples-heading" id="examples-link">Examples</a><button class="tk-theme" id="theme-button" data-theme-toggle type="button" aria-label="Switch color theme"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 4a8 8 0 0 1 0 16Z" fill="currentColor"/></svg></button></nav></header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy"><p class="eyebrow">TEXT · LOGIC · RELEVANCE</p><h1 id="page-title">Search text<br>with logic.</h1><p class="lead">Typo-aware search for your catalog.<br>Use exact phrases or combine them with Boolean operators.</p></div>
+      <div class="hero-aside"><p>Choose an example, edit the query, and inspect the matches. Adjust the catalog settings to try the same search on a different dataset.</p>
+        <div class="facts"><div><strong>3</strong><span>search modes</span></div><div><strong>16</strong><span>examples</span></div><div><strong>0</strong><span>runtime packages</span></div></div>
+      </div>
     </section>
-
-    <section class="catalog-panel" aria-label="Catalog settings">
-      <div class="field"><label for="layout">Data shape</label><select id="layout"><option value="mixed">Mixed values · 1D</option><option value="separate">One category · 1D</option><option value="records">Multiple fields · records</option></select></div>
-      <div class="field" id="category-field" hidden><label for="category">Category</label><select id="category"><option value="products">Products &amp; phrases</option></select></div>
-      <div class="field size-field"><label for="size">Catalog size</label><select id="size"><option value="500">500 entries</option><option value="20000">20,000 entries</option></select></div>
-      <div class="field"><label for="memory">Preparation</label><select id="memory"><option value="fast">Fast · default</option><option value="compact">Compact</option></select></div>
-      <div class="field scope-field"><label for="scope">Result scope</label><select id="scope"><option value="all">All available entries</option><option value="even">Demo subset · even rows</option></select></div>
-      <div id="catalog-status" class="catalog-status" role="status"><span class="status-dot pending"></span><span>Preparing catalog…</span></div>
-    </section>
-
-    <div class="workbench">
-      <div class="primary-column">
-        <section class="query-panel" aria-labelledby="search-heading">
-          <div class="section-topline"><h2 id="search-heading">Find your way.</h2><span class="tiny-label">ALL THREE USE RUST / WASM</span></div>
-          <div class="mode-switch" role="group" aria-label="Search behavior">
-            <button type="button" class="mode-card" data-mode="nearfind" aria-pressed="false"><span class="mode-icon" aria-hidden="true">≈</span><strong>Fuzzy search</strong><small>Forgiving text search</small></button>
-            <button type="button" class="mode-card" data-mode="logical" aria-pressed="false"><span class="mode-icon" aria-hidden="true">&amp;</span><strong>Logical</strong><small>Exact text + operators</small></button>
-            <button type="button" class="mode-card active" data-mode="combined" aria-pressed="true"><span class="mode-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-sparkle"></use></svg></span><strong>Combined</strong><small>Typos + operators</small><span class="mode-check" aria-hidden="true">✓</span></button>
+    <section id="playground" class="effects" aria-labelledby="search-heading">
+      <div class="section-top"><div><p class="eyebrow">EXPLORE</p><h2 id="search-heading">The collection</h2></div>
+        <div class="motion-tools"><span class="motion-label" id="prep-label">Preparation</span><div class="segmented" role="group" aria-labelledby="prep-label">
+          <button type="button" data-memory="fast" aria-pressed="true">Fast</button><button type="button" data-memory="compact" aria-pressed="false">Compact</button>
+        </div><button class="button icon-text" id="reset-demo" type="button"><span aria-hidden="true">↺</span> Reset</button></div></div>
+      <p class="motion-note" id="query-hint">Uppercase operators are exact. The phrases between them can contain typos.</p>
+      <div class="explorer">
+        <details class="library" id="library" open><summary><span id="mobile-selection">Choose an example</span><span aria-hidden="true">⌄</span></summary>
+          <div class="library-content"><label class="sr-only" for="example-filter" id="examples-heading">Search examples</label>
+            <div class="search-box"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6" stroke="currentColor" stroke-width="1.7" fill="none"/><path d="m15 15 6 6" stroke="currentColor" stroke-width="1.7"/></svg><input id="example-filter" type="search" placeholder="Search examples" autocomplete="off"></div>
+            <label class="sr-only" for="example-mode">Example mode</label><select id="example-mode"><option value="all">All search modes</option><option value="nearfind">Fuzzy search</option><option value="logical">Logical search</option><option value="combined">Combined search</option></select>
+            <p class="library-count" id="example-count" aria-live="polite">16 examples</p><nav class="effect-list" id="examples" aria-label="Search examples"></nav>
+            <p class="empty" id="no-examples" hidden>No examples match these filters.</p>
           </div>
-          <label class="sr-only" for="query">Search the catalog</label>
-          <div class="query-input-wrap"><svg class="search-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.6"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><textarea id="query" rows="2" spellcheck="false" autocomplete="off" autocapitalize="off" aria-describedby="query-hint query-status">(cheees OR bbq) seasoning NOT creamy</textarea><button id="clear-query" class="clear-button" type="button" aria-label="Clear search"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-close"></use></svg></button></div>
-          <div class="query-meta"><p id="query-hint">Uppercase operators are exact. The phrases between them can contain typos.</p><span id="query-status" class="query-status" role="status">Preparing</span></div>
-          <div class="query-options"><label><input type="checkbox" id="literal-input"> Treat all input as text</label><label class="cutoff-label" for="threshold">Similarity cutoff <input id="threshold" type="number" min="0" max="1" step="0.01" value="0.53"></label></div>
-          <div class="examples-heading">Try a different situation <span><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-down-right"></use></svg></span></div><div id="examples" class="example-chips"></div><p id="scenario-note" class="scenario-note">A typo in an alternative, then an exclusion applied to both phrases.</p>
-        </section>
-
-        <section class="results-panel" aria-labelledby="results-heading">
-          <div class="results-topline"><div><p class="eyebrow">THE COMPLETE MATCH SET</p><h2 id="results-heading"><span id="result-count">—</span><span class="result-word"> results</span></h2></div><button id="export-results" class="button quiet" type="button" disabled>Export all <span aria-hidden="true"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-download"></use></svg></span></button></div>
+        </details>
+        <article class="viewer" aria-labelledby="selected-title">
+          <div class="viewer-heading"><div><span class="eyebrow" id="selected-mode">COMBINED SEARCH</span><h3 id="selected-title">Fruit trees</h3></div><code id="api-name">combinedSearch()</code></div>
+          <div class="stage" data-family="glass"><div class="stage-grid" aria-hidden="true"></div><div class="preview-mount">
+            <ft-glass class="effect-preview" preset="liquid"><div class="example-card">
+              <label for="query" class="sample-label">Search the catalog</label>
+              <textarea id="query" rows="2" spellcheck="false" autocomplete="off" autocapitalize="off" aria-describedby="query-hint query-status">(aple OR pear) tree NOT dwarf</textarea>
+              <p id="scenario-note">Match apple or pear trees, allowing a typo in apple. Exclude dwarf varieties.</p>
+              <div class="sample-bottom"><span role="status" id="query-status">Preparing</span><a class="sample-button" href="#results">View results</a></div>
+            </div></ft-glass>
+          </div></div>
+          <div id="diagnostics" class="error" role="status" hidden></div><div class="preview-caption"><p id="catalog-status" role="status">Preparing catalog…</p><span class="renderer-label">Rust / WASM</span></div>
+          <section class="results-panel settings" id="results" tabindex="-1" aria-labelledby="results-heading">
+          <div class="search-mode-tools"><span class="search-mode-label" id="mode-label">Search mode</span><div class="segmented" role="group" aria-labelledby="mode-label">
+          <button type="button" data-mode="nearfind" aria-pressed="false">Fuzzy</button><button type="button" data-mode="logical" aria-pressed="false">Logical</button><button type="button" data-mode="combined" aria-pressed="true">Combined</button>
+        </div></div>
+          <div class="results-topline"><div><h2 id="results-heading"><span id="result-count">—</span><span class="result-word"> results</span></h2></div><button id="export-results" class="button quiet" type="button" disabled>Export all <span aria-hidden="true"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-download"></use></svg></span></button></div>
           <div class="results-description"><span id="result-description">Best positive matches first. Every qualifying result is included.</span><span id="result-duration">—</span></div>
           <p id="stale-notice" class="inline-notice" hidden>Showing the previous completed search while the newest input is being processed.</p>
           <div id="results-region" aria-busy="true"><div id="empty-state" class="empty-state"><span class="spinner" aria-hidden="true"></span><h3>Preparing the search space</h3><p>The catalog is being prepared in a background worker.</p></div><ol id="result-list" class="result-list" hidden></ol></div>
-          <div class="pagination"><span id="page-description">50 per page · no match limit</span><div><button id="previous-page" class="page-button" type="button" disabled aria-label="Previous page"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-left"></use></svg></button><label class="sr-only" for="page-number">Page</label><input id="page-number" type="number" min="1" value="1" disabled><span id="page-total">/ —</span><button id="next-page" class="page-button" type="button" disabled aria-label="Next page"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-right"></use></svg></button></div></div>
+          <div class="pagination"><span id="page-description">50 per page · no match limit</span><div><button id="previous-page" class="button page-button" type="button" disabled aria-label="Previous page"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-left"></use></svg></button><label class="sr-only" for="page-number">Page</label><input id="page-number" type="number" min="1" value="1" disabled><span id="page-total">/ —</span><button id="next-page" class="button page-button" type="button" disabled aria-label="Next page"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-right"></use></svg></button></div></div>
         </section>
+
+          <details class="code-details"><summary><span>Catalog and search settings</span><span aria-hidden="true">+</span></summary><div class="settings">
+            <div class="controls catalog-controls"><div class="control"><label for="layout">Data shape</label><select id="layout"><option value="mixed">Mixed values · 1D</option><option value="separate">One category · 1D</option><option value="records">Multiple fields · records</option></select></div>
+      <div class="control" id="category-field" hidden><label for="category">Category</label><select id="category"><option value="products">Plants and fruit</option></select></div>
+      <div class="control size-field"><label for="size">Catalog size</label><select id="size"><option value="500">500 entries</option><option value="20000">20,000 entries</option></select></div>
+      <div class="control"><label for="memory">Preparation</label><select id="memory"><option value="fast">Fast · default</option><option value="compact">Compact</option></select></div>
+      <div class="control scope-field"><label for="scope">Result scope</label><select id="scope"><option value="all">All available entries</option><option value="even">Demo subset · even rows</option></select></div>
+</div><div class="query-options">
+              <label><input type="checkbox" id="literal-input"> Treat all input as text</label><label for="threshold">Similarity cutoff <input id="threshold" type="number" min="0" max="1" step="0.01" value="0.53"></label>
+              <button id="clear-query" class="button" type="button">Clear query</button>
+            </div></div></details>
+          <details class="code-details"><summary><span>Query interpretation and timing</span><span aria-hidden="true">+</span></summary><div class="settings search-details"><div id="interpretation"></div>
+            <p id="interpretation-detail"></p><dl class="timing-list"><div><dt>Prepare catalog<small>once per catalog change</small></dt><dd id="prepare-duration">—</dd></div><div><dt>Query setup<small>parse, normalize &amp; upload</small></dt><dd id="setup-duration">—</dd></div><div><dt>Rust execution<small>all clauses + final sorting</small></dt><dd id="native-duration">—</dd></div><div class="total-time"><dt>Complete search<small>setup, execution &amp; result copy</small></dt><dd id="total-duration">—</dd></div></dl><p class="small-note">Compute time in the worker. Message transfer and page rendering are outside this measurement.</p><div id="memory-note" class="memory-note">Memory is measured after preparation.</div><div class="refresh-info"><span class="detail-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-turn"></use></svg></span><h3>Typing stays responsive.</h3><p>One search runs at a time. While it runs, only your newest input is kept for the next search.</p><button id="refresh-catalog" class="text-link" type="button">Refresh this catalog <span aria-hidden="true"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-refresh"></use></svg></span></button><p id="refresh-note" class="small-note">A refresh prepares a replacement before switching.</p></div></div></details>
+        </article>
       </div>
+    </section>
+    <section class="quick-start" id="quick-start" aria-labelledby="quick-title">
+      <div class="quick-copy"><p class="eyebrow">INTEGRATION</p><h2 id="quick-title">Search your own catalog.</h2>
+        <p>Prepare your data once, then choose how to match each query. The same index supports all three search modes.</p>
+        <p>Use a Worker for interactive browser search or load the engine directly in Node.js.</p>
+        <div class="quick-links"><a class="button primary" href="./docs/GETTING_STARTED.md">Integration guide <span aria-hidden="true">↗</span></a><a class="text-button" href="./docs/API.md">API reference</a></div>
+      </div><div class="quick-code"><div class="quick-code-heading"><span>JavaScript</span><span>Local files</span></div>
+      <pre tabindex="0"><code>import { createSearch } from './src/index.js';
 
-      <aside class="sidebar" aria-label="Search details">
-        <section class="inspector-card"><div class="section-topline"><h2>What this means</h2><span class="tiny-label">LIVE</span></div><div id="interpretation" class="interpretation"><p>Waiting for the first search…</p></div><div id="diagnostics" class="diagnostics" hidden></div><p id="interpretation-detail" class="small-note">A group builds complete phrases before typo matching begins.</p><a href="#rules" class="text-link">Explore the rules <span aria-hidden="true"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-up-right"></use></svg></span></a></section>
-        <section class="timing-card"><div class="section-topline"><h2>This search</h2><span class="native-badge">WASM</span></div><dl class="timing-list"><div><dt>Prepare catalog<small>once per catalog change</small></dt><dd id="prepare-duration">—</dd></div><div><dt>Query setup<small>parse, normalize &amp; upload</small></dt><dd id="setup-duration">—</dd></div><div><dt>Rust execution<small>all clauses + final sorting</small></dt><dd id="native-duration">—</dd></div><div class="total-time"><dt>Complete search<small>setup, execution &amp; result copy</small></dt><dd id="total-duration">—</dd></div></dl><p class="small-note">Compute time in the worker. Message transfer and page rendering are outside this measurement.</p><div id="memory-note" class="memory-note">Memory is measured after preparation.</div></section>
-        <section class="detail-card"><span class="detail-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-turn"></use></svg></span><h3>Typing stays responsive.</h3><p>One search runs at a time. While it runs, only your newest input is kept for the next search.</p><button id="refresh-catalog" class="text-link" type="button">Refresh this catalog <span aria-hidden="true"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-refresh"></use></svg></span></button><p id="refresh-note" class="small-note">A refresh prepares a replacement before switching.</p></section>
-      </aside>
-    </div>
+const index = await createSearch([
+  'apple tree', 'pear tree', 'dwarf apple tree'
+]);
 
+const result = index.combinedSearch(
+  '(aple OR pear) tree NOT dwarf'
+);
+console.log(result.matches);
+index.dispose();</code></pre></div>
+    </section>
+    <section id="rules" aria-label="Search language"><div class="principles"><div><span class="eyebrow">01 / PHRASES</span><h3>A space makes a phrase.</h3><p><code>apple tree</code> stays one phrase. Logical mode requires that exact contiguous text. Combined mode evaluates typos against the complete phrase.</p></div>
+      <div><span class="eyebrow">02 / OPERATORS</span><h3>Operators stay exact.</h3><p>Only uppercase <code>AND</code>, <code>OR</code>, and <code>NOT</code> have special meaning. Lowercase words and mistyped operators remain search text. Fuzzy search treats everything as text.</p></div>
+      <div><span class="eyebrow">03 / ORDER</span><h3>Read from left to right.</h3><p><code>apple OR pear NOT dwarf</code> finds apple or pear, then excludes dwarf. Parentheses explicitly group a condition. Bare <code>NOT</code> means “and exclude.”</p></div>
+      <div><span class="eyebrow">04 / GROUPS</span><h3>Groups build whole phrases.</h3><p><code>(apple OR pear) tree</code> means apple tree or pear tree. <code>Apple (Gala)</code> keeps its literal parentheses.</p></div>
+      <div><span class="eyebrow">05 / EXCLUSIONS</span><h3>Exclusions also tolerate typos.</h3><p>In combined mode, <code>NOT dawrf</code> uses the same matching rule as positive text. It removes matches; it does not boost the score of everything left over.</p></div>
+      <div><span class="eyebrow">06 / FIELDS</span><h3>Fields can have different rules.</h3><p>Names can allow typos while product codes require a whole, case-sensitive match. Conditions can match different fields, but a single phrase never bridges two fields.</p></div>
+</div><div class="rule-details"><details><summary>All matches, browsing, and literal input</summary><p>The similarity cutoff selects matches; there is no result-count cap. A blank query browses the eligible catalog. In logical and combined modes, standalone <code>*</code> means all eligible entries; an inline asterisk is ordinary text. Enable “Treat all input as text” when the text itself contains reserved operators. The result-scope control is a demonstration filter, not an authorization boundary.</p></details><details><summary>Fast and compact preparation</summary><p>Fast preparation keeps a shared-prefix index so searches can reuse work across similar strings. Compact preparation scans prepared values with less indexing memory. The scoring rules and qualifying results are identical; the choice changes preparation, memory, and execution costs.</p></details><details><summary>One library, three functions</summary><pre class="api-sample"><code>const search = await createSearch(catalog, options);
+
+search.fuzzySearch(query, searchOptions);
+search.logicalSearch(query, searchOptions);
+search.combinedSearch(query, searchOptions);</code></pre><p>Prepare once, then switch the function name to change behavior. The public library includes worker readiness, refresh, and scheduling helpers; the demo’s presentation is separate from the search core.</p></details><a class="text-button" href="./docs/LANGUAGE.md">Full language guide</a></div></section>
     <section class="evidence-section" id="evidence" aria-labelledby="evidence-heading">
-      <div class="section-heading"><div><p class="eyebrow">LOOK BEYOND THE DEMO QUERY</p><h2 id="evidence-heading">Put the results to the test.</h2><p>Protect ordinary searches before rewarding harder cases. Inspect the trade-offs, then measure the search calls on your device.</p></div><button id="run-performance" class="button primary" type="button"><span aria-hidden="true"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-play"></use></svg></span> Check performance</button></div>
+      <div class="section-top"><div><p class="eyebrow">EVALUATION</p><h2 id="evidence-heading">Search quality and performance</h2></div><button id="run-performance" class="button primary" type="button"><span aria-hidden="true"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-play"></use></svg></span> Check performance</button></div>
       <div id="benchmark-progress" class="benchmark-progress" hidden role="status"><div><span id="benchmark-progress-label">Preparing benchmark…</span><button id="cancel-benchmark" type="button" class="text-link">Stop check</button></div><progress id="benchmark-progress-bar" max="100" value="0"></progress></div><p id="benchmark-error" class="error-notice" role="alert" hidden></p>
-      <div class="evidence-tabs" role="tablist" aria-label="Evidence"><button id="quality-tab" class="active" type="button" role="tab" aria-selected="true" aria-controls="quality-panel">Quality &amp; trade-offs</button><button id="speed-tab" type="button" role="tab" aria-selected="false" aria-controls="speed-panel" tabindex="-1">Performance</button></div>
+      <div class="segmented evidence-tabs" role="tablist" aria-label="Evidence"><button id="quality-tab" class="active" type="button" role="tab" aria-selected="true" aria-controls="quality-panel">Quality &amp; trade-offs</button><button id="speed-tab" type="button" role="tab" aria-selected="false" aria-controls="speed-panel" tabindex="-1">Performance</button></div>
       <section id="quality-panel" class="evidence-panel" role="tabpanel" aria-labelledby="quality-tab"><div class="panel-topline"><span id="quality-source" class="source-badge">Loading recorded evaluation</span><a id="quality-download" class="text-link" href="./studies/round2/evaluation.json" download>Download full evaluation <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-download"></use></svg></a></div><div id="quality-metrics" class="metric-grid"><div class="metric"><span>Evaluation</span><strong>—</strong><small>Measured results load here.</small></div></div><div class="quality-detail-grid"><div><h3 id="quality-cohort-heading">Held-out results, including regressions</h3><div class="table-scroll"><table class="data-table"><thead><tr><th>Test cohort</th><th>Cases</th><th>Target found</th><th>Top result</th><th>MRR</th></tr></thead><tbody id="quality-table"><tr><td colspan="5" class="muted">The recorded report is loading.</td></tr></tbody></table></div><details id="quality-breakdown"><summary>Inspect category and typo breakdowns</summary><div id="quality-breakdown-content" class="table-scroll"></div></details><details id="quality-failures"><summary>Inspect remaining failures and regressions</summary><div id="quality-failures-content"></div></details></div><aside class="method-note"><p class="eyebrow">HOW TO READ THE NUMBERS</p><h3>Better results, sensible trade-offs.</h3><p>Retrieval cases have independently specified intended targets and distractors. They are realistic synthetic tasks—not observations of actual users.</p><p><strong>Source recovery</strong> measures the authored source. <strong>Acceptable first choice</strong> credits every independently labeled plausible top result. Equal-score ties share credit, so catalog order cannot win by chance.</p><p><strong>Alternatives retained</strong> checks what NOT should leave in place. The strict gate uses cases distinguishable under the declared error model; ambiguous source expectations remain in the broader cost analysis.</p><p>Rule tests answer a different question: does the implementation follow the agreed language exactly?</p><p id="quality-method" class="small-note">Ambiguous queries and explicit negative-retention cases are reported separately.</p></aside></div></section>
       <section id="speed-panel" class="evidence-panel" role="tabpanel" aria-labelledby="speed-tab" hidden><div class="panel-topline"><span id="speed-source" class="source-badge">Run a check on this device</span><button id="download-performance" class="text-link" type="button" disabled>Download measurements <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-download"></use></svg></button></div><div class="performance-controls"><div class="field"><label for="measurement">Measurement</label><select id="measurement" disabled><option>No measurements yet</option></select></div><p class="small-note">Each local check runs 60 query cases × 3 measured rounds per mode, following warm-up. The benchmark uses the full selected catalog. Keep this tab idle for steadier timings. Modes perform different matching work; speed is not an accuracy comparison.</p></div><div class="chart-heading"><h3>Complete search duration</h3><span>Mean ± one sample standard deviation</span></div><div id="performance-chart" class="performance-chart"><p class="muted">Check performance to measure all three modes.</p></div><div class="table-scroll"><table class="data-table"><thead><tr><th>Search mode</th><th>Search mean ± SD</th><th>Search p95</th><th>Rust mean</th><th>Searches</th></tr></thead><tbody id="performance-table"><tr><td colspan="5" class="muted">No measurements yet.</td></tr></tbody></table></div><div class="performance-footnotes"><article><h3>Preparation is separate.</h3><p id="performance-prepare">Catalog loading, normalization, and index construction happen before the timed searches.</p></article><article><h3>The full call counts.</h3><p>Timings include query setup, native execution, sorting, and copying all matches back to JavaScript. Rendering and worker message transfer are separate.</p></article><article><h3>Memory has boundaries.</h3><p id="performance-memory">WASM committed memory is shown separately from retained JavaScript payload estimates. Neither is total browser heap usage.</p></article></div><details><summary>Measurement protocol &amp; raw metadata</summary><pre id="performance-protocol">No measurements yet.</pre></details></section>
     </section>
 
-    <section class="rules-section" id="rules" aria-labelledby="rules-heading"><div class="section-heading"><div><p class="eyebrow">SMALL RULES, CLEAR EXPECTATIONS</p><h2 id="rules-heading">Familiar text. Intentional structure.</h2></div><a class="button quiet" href="./docs/LANGUAGE.md" target="_blank" rel="noopener">Full language guide <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-up-right"></use></svg></a></div><div class="rules-grid">
-      <article><span class="rule-number">01</span><h3>A space makes a phrase.</h3><p><code>cheese seasoning</code> stays one phrase. Logical mode requires that exact contiguous text. Combined mode evaluates typos against the complete phrase.</p></article>
-      <article><span class="rule-number">02</span><h3>Operators stay exact.</h3><p>Only uppercase <code>AND</code>, <code>OR</code>, and <code>NOT</code> have special meaning. Lowercase words and mistyped operators remain search text. Fuzzy search treats everything as text.</p></article>
-      <article><span class="rule-number">03</span><h3>Read from left to right.</h3><p><code>cheese OR bbq NOT creamy</code> finds cheese or BBQ, then excludes creamy. Parentheses explicitly group a condition. Bare <code>NOT</code> means “and exclude.”</p></article>
-      <article><span class="rule-number">04</span><h3>Groups build whole phrases.</h3><p><code>(cheese OR bbq) seasoning</code> means cheese seasoning or BBQ seasoning. <code>Vitamin C (500mg)</code> keeps its literal parentheses.</p></article>
-      <article><span class="rule-number">05</span><h3>Exclusions also tolerate typos.</h3><p>In combined mode, <code>NOT cremay</code> uses the same matching rule as positive text. It removes matches; it does not boost the score of everything left over.</p></article>
-      <article><span class="rule-number">06</span><h3>Fields can have different rules.</h3><p>Names can allow typos while product codes require a whole, case-sensitive match. Conditions can match different fields, but a single phrase never bridges two fields.</p></article>
-    </div><details><summary>All matches, browsing, and literal input</summary><p>The similarity cutoff selects matches; there is no result-count cap. A blank query browses the eligible catalog. In logical and combined modes, standalone <code>*</code> means all eligible entries; an inline asterisk is ordinary text. Enable “Treat all input as text” when the text itself contains reserved operators. The result-scope control is a demonstration filter, not an authorization boundary.</p></details><details><summary>Fast and compact preparation</summary><p>Fast preparation keeps a shared-prefix index so searches can reuse work across similar strings. Compact preparation scans prepared values with less indexing memory. The scoring rules and qualifying results are identical; the choice changes preparation, memory, and execution costs.</p></details><details><summary>One library, three functions</summary><pre class="api-sample"><code>const search = await createSearch(catalog, options);
 
-search.fuzzySearch(query, searchOptions);
-search.logicalSearch(query, searchOptions);
-search.combinedSearch(query, searchOptions);</code></pre><p>Prepare once, then switch the function name to change behavior. The public library includes worker readiness, refresh, and scheduling helpers; the demo’s presentation is separate from the search core.</p></details></section>
   </main>
-  <footer class="footer"><div class="footer-brand"><span class="live-dot"></span> Search Toolkit <small>v1.0.0 · MIT</small></div><div><a href="./search-toolkit-library.zip" download>Library <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-download"></use></svg></a><a href="./search-toolkit-python.zip" download>Python package</a><a href="./search-toolkit-source.zip" download>Source &amp; tests <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-download"></use></svg></a><a id="quality-footer-download" href="./studies/round3/evaluation.json" download>Evaluation data <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-download"></use></svg></a><a href="./docs/API.md" target="_blank" rel="noopener">API guide <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-up-right"></use></svg></a></div></footer>
-  <div id="toast" class="toast" role="status" hidden></div>
-<script src="./site/theme.js"></script>
+  <footer class="tk-footer wrap" id="downloads"><span>Search Toolkit <span data-version>1.0.0</span></span><nav aria-label="Project resources">
+      <a href="https://github.com/budhi-halim/search-toolkit">GitHub</a><a href="./search-toolkit-library.zip" download>Library</a><a href="./search-toolkit-python.zip" download>Python package</a><a href="./search-toolkit-source.zip" download>Source &amp; tests</a><a id="quality-footer-download" href="./studies/round3/evaluation.json" download>Evaluation data</a><a href="./LICENSE">MIT license</a></nav></footer>
+  <div id="toast" class="toast visible" role="status" hidden></div>
+  <noscript><p class="noscript">Enable JavaScript to run the search examples.</p></noscript>
 </body>
 </html>
