@@ -1,0 +1,19 @@
+{
+  "changedModel": false,
+  "verification": [
+    {
+      "before": "evaluation-holdout",
+      "after": "evaluation-holdout-final-native",
+      "observations": 8702,
+      "failed": 0,
+      "compared": "Query/status and every returned ID in order, plus independent negative-predicate membership. Exact score parity is additionally covered by the native core tests."
+    },
+    {
+      "before": "evaluation-large-holdout",
+      "after": "evaluation-large-holdout-final-native",
+      "observations": 228,
+      "failed": 0,
+      "compared": "Query/status and every returned ID in order, plus independent negative-predicate membership. Exact score parity is additionally covered by the native core tests."
+    }
+  ]
+}

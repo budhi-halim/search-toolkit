@@ -1,0 +1,130 @@
+{
+  "version": 2,
+  "createdAt": "2026-11-27T14:12:15.223Z",
+  "statement": "All labels, catalog order, mutation seeds and large-catalog selections frozen before any engine outcomes on these fresh fixtures. Old regression outcomes informed which failure types needed broader coverage.",
+  "providers": {
+    "src/evaluation-round2.js": "ec18fd9613aee9f80219e7c537936ea779b8a9d6bef3cb13d468f58c42a12d60",
+    "src/evaluation.js": "b9687a8ea3ac295389dfea969d48c461fc472cc333d93802059b6ce8684c1c48",
+    "src/catalog.js": "d9f23d8b3b946187808dced19e3c06687b0a8910e3e6533ca1f0cefa3ba2592b"
+  },
+  "splits": {
+    "development": {
+      "version": "2.0-frozen",
+      "cohorts": {
+        "contrasts": {
+          "packs": 64,
+          "families": 64,
+          "cases": 2710,
+          "ambiguities": 17
+        },
+        "identities": {
+          "packs": 6,
+          "families": 96,
+          "cases": 1241,
+          "ambiguities": 96
+        },
+        "reorders": {
+          "packs": 32,
+          "families": 32,
+          "cases": 672,
+          "ambiguities": 0
+        }
+      },
+      "totalCases": 4623,
+      "languages": [
+        "en",
+        "fr",
+        "id",
+        "es",
+        "pt",
+        "de",
+        "nl",
+        "sv",
+        "da",
+        "fi",
+        "pl",
+        "cs",
+        "ro",
+        "tr",
+        "vi",
+        "hu"
+      ],
+      "seeds": {
+        "development": 87149079,
+        "holdout": 112789715
+      },
+      "labels": "Authored source identities and independent literal substring rules; no score-derived labels.",
+      "catalogOrder": "Seeded shuffle before any engine output. Both members of a contrast pair are used as intended sources.",
+      "tieMetric": "Tie-aware top1 is the fraction of authored source IDs among the highest-scoring returned candidates, using1e-12score equality. Ordinary top1 is also shown. Neutral logical scores are treated as one unranked tie.",
+      "ordinaryFile": "fixtures-development.json.gz",
+      "ordinaryPayloadHash": "16209e895177e6046de1ef6cd716489a620393ce0727b9649b23ff9cc3d9bdb0",
+      "largeFile": "fixtures-large-development.json.gz",
+      "largePayloadHash": "ea424067781055a7643b3f81a03a6492a358803d5435b97e425f629e13fde995",
+      "large": {
+        "rows": 20000,
+        "cases": 267,
+        "families": 132,
+        "selection": "One uniform-substitution and one keyboard-neighbor negative family condition when present; three metadata-selected identity cases from six families per category; one transposition+reorder case per reorder family. Rows seeded-shuffled."
+      }
+    },
+    "holdout": {
+      "version": "2.0-frozen",
+      "cohorts": {
+        "contrasts": {
+          "packs": 64,
+          "families": 64,
+          "cases": 2708,
+          "ambiguities": 24
+        },
+        "identities": {
+          "packs": 6,
+          "families": 96,
+          "cases": 1239,
+          "ambiguities": 96
+        },
+        "reorders": {
+          "packs": 32,
+          "families": 32,
+          "cases": 672,
+          "ambiguities": 0
+        }
+      },
+      "totalCases": 4619,
+      "languages": [
+        "en",
+        "fr",
+        "id",
+        "es",
+        "pt",
+        "de",
+        "nl",
+        "sv",
+        "da",
+        "fi",
+        "pl",
+        "cs",
+        "ro",
+        "tr",
+        "vi",
+        "hu"
+      ],
+      "seeds": {
+        "development": 87149079,
+        "holdout": 112789715
+      },
+      "labels": "Authored source identities and independent literal substring rules; no score-derived labels.",
+      "catalogOrder": "Seeded shuffle before any engine output. Both members of a contrast pair are used as intended sources.",
+      "tieMetric": "Tie-aware top1 is the fraction of authored source IDs among the highest-scoring returned candidates, using1e-12score equality. Ordinary top1 is also shown. Neutral logical scores are treated as one unranked tie.",
+      "ordinaryFile": "fixtures-holdout.json.gz",
+      "ordinaryPayloadHash": "9a901263b609742c31953614f2975a07ee3becea0e749e0757465e94e61289e5",
+      "largeFile": "fixtures-large-holdout.json.gz",
+      "largePayloadHash": "ef1c0211266ea701ff53bf63ca05301d03f49e5d55051b2a8402845d83ac9259",
+      "large": {
+        "rows": 20000,
+        "cases": 267,
+        "families": 132,
+        "selection": "One uniform-substitution and one keyboard-neighbor negative family condition when present; three metadata-selected identity cases from six families per category; one transposition+reorder case per reorder family. Rows seeded-shuffled."
+      }
+    }
+  }
+}

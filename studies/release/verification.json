@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-02",
+  "version": "1.0.0",
+  "javascriptTests": 65,
+  "languageContractCases": 5255,
+  "languageContractFailures": 0,
+  "pythonTests": 3,
+  "standalonePackages": [
+    "JavaScript library",
+    "Python runtime"
+  ],
+  "browserChecks": [
+    "500-row combined search",
+    "light and dark themes",
+    "incomplete-query diagnostics"
+  ],
+  "unchangedEngineProvenance": "prebuilt/build-info.json",
+  "limitations": [
+    "Python uses persistent Node.js plus the existing Rust/WASM runtime; no native PyO3 binding",
+    "Rust binary retained from verified Round 3 build; not recompiled in this environment",
+    "Historical large-catalog performance studies retained, not rerun"
+  ]
+}

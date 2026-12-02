@@ -1,0 +1,14 @@
+dist/
+node_modules/
+*.tar.gz
+.preview/
+
+python/search_toolkit/runtime/
+__pycache__/
+*.egg-info/
+python/build/
+python/dist/
+/studies/round2/baseline-large-development.observations.json.gz
+/studies/round2/baseline-large-holdout.observations.json.gz
+/studies/round2/candidate-large-development.observations.json.gz
+/studies/round2/candidate-large-holdout.observations.json.gz

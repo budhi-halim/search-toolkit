@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-27T23:02:43.822925+00:00",
+  "type": "post-validation performance correction",
+  "before": "/workspace/scratch/c5a1cc86b1b2/round3-final-frozen",
+  "after": "/workspace/scratch/c5a1cc86b1b2/round3-release-frozen",
+  "beforeHashes": {
+    "rust/lib.rs": "b89ed853e2de24dbad0282f04e7196c73d3167cc0eb0f599a6da42f32976f90d",
+    "rust/nearfind.rs": "c191c081a5dbae3701cfa24910dd674c36e260069c1e5a65847c159205efa8a1",
+    "src/core.js": "c43e19ae0a418a2055ccb83373247e1915ddf8fc8f2a720194ac0367966a59fd",
+    "src/vendor/nearfind.js": "f8b6557a03369934cb9e6c98957f76f34f15d68269784c0fa01ff9f2b130be11",
+    "prebuilt/search.wasm": "2bafd5754ea58c0374724863ca072635c546f283c1dc055110893ee978d0b3ab"
+  },
+  "afterHashes": {
+    "rust/lib.rs": "787b1be8b06a3acc191308d2f025c84cca5ef1ca10ef36a1ddcef6721fb0c0d1",
+    "rust/nearfind.rs": "c191c081a5dbae3701cfa24910dd674c36e260069c1e5a65847c159205efa8a1",
+    "src/core.js": "c43e19ae0a418a2055ccb83373247e1915ddf8fc8f2a720194ac0367966a59fd",
+    "src/vendor/nearfind.js": "f8b6557a03369934cb9e6c98957f76f34f15d68269784c0fa01ff9f2b130be11",
+    "prebuilt/search.wasm": "929662a34ea49d7829e1685417733084e75b800c69ea1e41c15eba7a7f157750"
+  },
+  "decision": "Discard the experimental exact-field index. Restore rust/lib.rs byte-for-byte from Round2 while retaining final0.7 scoring and bounded second-use JavaScript preparation caching.",
+  "reason": "The index improved a narrow strict-code workload but regressed common large mixed logical scans. Restoring a contiguous loop alone did not resolve the regression; reverting all experimental index code restored logical timing. The precise structural/compiler cause was not isolated.",
+  "scoringChanged": false,
+  "grammarChanged": false,
+  "resultPolicyChanged": false,
+  "rejectedIntermediate": {
+    "date": "2026-11-27T22:57:01.633170+00:00",
+    "type": "post-validation performance correction",
+    "before": "/workspace/scratch/c5a1cc86b1b2/round3-final-frozen",
+    "after": "/workspace/scratch/c5a1cc86b1b2/round3-corrected-frozen",
+    "beforeHashes": {
+      "rust/lib.rs": "b89ed853e2de24dbad0282f04e7196c73d3167cc0eb0f599a6da42f32976f90d",
+      "rust/nearfind.rs": "c191c081a5dbae3701cfa24910dd674c36e260069c1e5a65847c159205efa8a1",
+      "src/core.js": "c43e19ae0a418a2055ccb83373247e1915ddf8fc8f2a720194ac0367966a59fd",
+      "src/vendor/nearfind.js": "f8b6557a03369934cb9e6c98957f76f34f15d68269784c0fa01ff9f2b130be11",
+      "prebuilt/search.wasm": "2bafd5754ea58c0374724863ca072635c546f283c1dc055110893ee978d0b3ab"
+    },
+    "afterHashes": {
+      "rust/lib.rs": "1b5dda94a2e03348b9955e1dd8aaeb613429e6e6afc01f5083e9c9dfdbbc9faa",
+      "rust/nearfind.rs": "c191c081a5dbae3701cfa24910dd674c36e260069c1e5a65847c159205efa8a1",
+      "src/core.js": "c43e19ae0a418a2055ccb83373247e1915ddf8fc8f2a720194ac0367966a59fd",
+      "src/vendor/nearfind.js": "f8b6557a03369934cb9e6c98957f76f34f15d68269784c0fa01ff9f2b130be11",
+      "prebuilt/search.wasm": "28748bc6b62d79ac0fc2cca5f360dca927cacd8d46630477db955c1ab087b46b"
+    },
+    "reason": "Paired measurements detected a regression from indirect contains-value iteration on large mixed logical catalogs. Restore the original contiguous exact scan for these catalogs; retain whole-field indexed lookup for whole-only logical catalogs and exact-only fields in fuzzy/combined modes. Remove redundant contains-value index storage.",
+    "scoringChanged": false,
+    "grammarChanged": false,
+    "resultPolicyChanged": false,
+    "archivedMeasurements": [
+      "performance-pre-correction.json",
+      "prepared-clause-cache-pre-correction.json",
+      "logical-latency-diagnostic.json"
+    ]
+  },
+  "rejectedExperimentReports": [
+    "experiment-eager-cache-abandoned.json",
+    "performance-pre-correction.json",
+    "prepared-clause-cache-pre-correction.json",
+    "logical-latency-diagnostic.json",
+    "logical-latency-corrected.json"
+  ],
+  "restoredPerformanceReport": "logical-latency-original-core.json",
+  "finalMeasurementReports": [
+    "performance.json",
+    "prepared-clause-cache.json"
+  ],
+  "finalCacheParityComparisons": 300,
+  "finalPairedLogicalComparisons": 780,
+  "finalRuntimeFrozen": "/workspace/scratch/c5a1cc86b1b2/round3-release-frozen"
+}

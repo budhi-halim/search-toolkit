@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "budhi-search-toolkit"
+version = "1.0.0"
+description = "Python access to the Search Toolkit Rust/WebAssembly engine"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["search_toolkit"]
+
+[tool.setuptools.package-data]
+search_toolkit = ["bridge.mjs", "runtime/src/*.js", "runtime/src/vendor/*.js", "runtime/prebuilt/*", "runtime/LICENSE"]

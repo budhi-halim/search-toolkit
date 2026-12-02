@@ -1,0 +1,49 @@
+{
+  "verifiedAt": "2026-11-27T14:47:30.739Z",
+  "passed": true,
+  "modelFreeze": "studies/round2/model-freeze.json",
+  "checks": [
+    {
+      "file": "rust/lib.rs",
+      "expected": "787b1be8b06a3acc191308d2f025c84cca5ef1ca10ef36a1ddcef6721fb0c0d1",
+      "actual": "787b1be8b06a3acc191308d2f025c84cca5ef1ca10ef36a1ddcef6721fb0c0d1",
+      "match": true
+    },
+    {
+      "file": "rust/nearfind.rs",
+      "expected": "b015dfc3e24b0e1eba9d37b62e78ecdf9a762bf6616a5e8b4eda430af8c4811f",
+      "actual": "b015dfc3e24b0e1eba9d37b62e78ecdf9a762bf6616a5e8b4eda430af8c4811f",
+      "match": true
+    },
+    {
+      "file": "src/core.js",
+      "expected": "abcaaf06ba940ddd29947626d359b9e4e76f8fab6cb6c583285189720db1891b",
+      "actual": "abcaaf06ba940ddd29947626d359b9e4e76f8fab6cb6c583285189720db1891b",
+      "match": true
+    },
+    {
+      "file": "src/vendor/nearfind.js",
+      "expected": "6566c0a3e87467eb8f3d394df4203ef7f3dd067241199f630072491aaed4d992",
+      "actual": "6566c0a3e87467eb8f3d394df4203ef7f3dd067241199f630072491aaed4d992",
+      "match": true
+    },
+    {
+      "file": "src/query.js",
+      "expected": "89e057f787257ca899ad10a0f5b9e27d918b4fdd501946d4adc5112932952ee3",
+      "actual": "89e057f787257ca899ad10a0f5b9e27d918b4fdd501946d4adc5112932952ee3",
+      "match": true
+    },
+    {
+      "file": "src/index.js",
+      "expected": "ff148622726c3879073816a611670850cfc8ba088bfa755918c90246029439ec",
+      "actual": "ff148622726c3879073816a611670850cfc8ba088bfa755918c90246029439ec",
+      "match": true
+    },
+    {
+      "file": "prebuilt/search.wasm",
+      "expected": "5963f4f34c6d4a1eeb21b8038247f7d7ffe0affe00b998205f22c40e3fda3d7d",
+      "actual": "5963f4f34c6d4a1eeb21b8038247f7d7ffe0affe00b998205f22c40e3fda3d7d",
+      "match": true
+    }
+  ]
+}

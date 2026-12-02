@@ -1,0 +1,29 @@
+{
+  "version": 3,
+  "checkedAt": "2026-11-27T23:15:23.970160+00:00",
+  "libraryTests": {
+    "passed": 57,
+    "failed": 0
+  },
+  "independentLanguageOracle": {
+    "passed": 5255,
+    "failed": 0,
+    "file": "studies/round3/final-legacy-contract.json"
+  },
+  "archiveCheck": {
+    "libraryZip": "CRC and final WASM checksum passed",
+    "sourceZip": "CRC and expected test/report files passed",
+    "extractedLibrary": "All three methods, whole case-sensitive exact field, and external eligibility passed"
+  },
+  "browserCheck": {
+    "preview": "http://127.0.0.1:4173/",
+    "searchModes": "Typo query recovered7 matches in typo/combined mode and0 in logical mode",
+    "scope": "Wildcard returned250 of500 with even-row scope and500 with full scope",
+    "liveRefresh": "Catalog returned to ready after refresh",
+    "performanceButton": "Completed180 searches for each of the three modes and rendered mean/SD/p95/chart",
+    "evidence": "Round3 priorities and performance summaries rendered with complete-data download links",
+    "applicationConsoleErrors": 0,
+    "note": "Browser-extension metadata errors were outside the application; no site application error was observed."
+  },
+  "wasmSha256": "929662a34ea49d7829e1685417733084e75b800c69ea1e41c15eba7a7f157750"
+}

@@ -1,0 +1,3622 @@
+{
+  "version": 1,
+  "date": "2026-11-27T13:23:49.749Z",
+  "runtime": "v24.22.3",
+  "platform": "linux/x64",
+  "split": "development",
+  "memory": "fast",
+  "fixtureHash": "b9687a8ea3ac295389dfea969d48c461fc472cc333d93802059b6ce8684c1c48",
+  "wasmHash": "6672df169ec6cfa3249e7eb887951377bc8002be1ad1cbf8c06701cc391f99e5",
+  "scorerSourceHash": "188debb9f93c454b0909a1abe013d567277919290617b50f0460a0100efa607b",
+  "coreSourceHash": "4298143d2d4a0b1b02ac40e5fbaba35f495ee04fab039652cfafa78868576b21",
+  "protocol": {
+    "version": "combined-1",
+    "splits": {
+      "development": {
+        "families": 96,
+        "challengeFamilies": 12,
+        "packs": 26,
+        "cases": 3578,
+        "challengeCases": 369,
+        "ambiguous": 115,
+        "stress": 96,
+        "categories": 12,
+        "languages": 8
+      },
+      "holdout": {
+        "families": 96,
+        "challengeFamilies": 12,
+        "packs": 26,
+        "cases": 3594,
+        "challengeCases": 384,
+        "ambiguous": 108,
+        "stress": 96,
+        "categories": 12,
+        "languages": 8
+      }
+    },
+    "contractCases": 1635,
+    "categoryLabels": {
+      "products": "Products and inventory",
+      "names": "Names",
+      "phones": "Phone numbers",
+      "emails": "Email addresses",
+      "urls": "Web and repository addresses",
+      "codes": "Exact product codes",
+      "addresses": "Postal addresses",
+      "files": "Paths and filenames",
+      "organizations": "Organizations",
+      "numbers": "Amounts and measurements",
+      "dates": "Dates and timestamps",
+      "phrases": "Notes and everyday phrases"
+    },
+    "groundTruth": "Authored source identities and declarative Boolean contracts; never derived from Nearfind scores or a relevance threshold.",
+    "caveats": [
+      "Synthetic queries are not observed user behavior.",
+      "A planted source identity is a conditional intent label, not the only possible interpretation of a typo.",
+      "Exact-other-identity collisions and underspecified fragments are separate diagnostics.",
+      "All-character corruption is separate stress testing; the source often cannot be identified from the input.",
+      "Averaged queries are correlated within families; percentages are descriptive, not population estimates.",
+      "Codes deliberately reject typos and use exact case-sensitive whole-field matching."
+    ]
+  },
+  "contract": {
+    "count": 1635,
+    "passed": 1635,
+    "failed": 0,
+    "details": [
+      {
+        "pack": "logical-independent-contract",
+        "count": 1616,
+        "elapsedMs": 337.730946
+      },
+      {
+        "pack": "authored-edge-cases",
+        "count": 19,
+        "elapsedMs": 9.337001999999984
+      }
+    ],
+    "failures": []
+  },
+  "plainParity": {
+    "count": 1513,
+    "failed": 0,
+    "failures": []
+  },
+  "summary": {
+    "combined": {
+      "count": 3209,
+      "retrievalQueries": 2491,
+      "targetRecall": 0.9957848253713368,
+      "anyTargetRecall": 0.9963869931754316,
+      "top1": 0.9947812123645122,
+      "top5": 0.9963869931754316,
+      "mrr": 0.9955841027699719,
+      "noAnswerQueries": 270,
+      "noAnswerRejection": 0.9629629629629629,
+      "exclusionQueries": 992,
+      "intendedExclusion": 0.9939516129032258,
+      "protectedQueries": 992,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 4.170458086631349,
+      "invalidQueries": 0
+    },
+    "logical": {
+      "count": 3209,
+      "retrievalQueries": 2491,
+      "targetRecall": 0.49759132878362106,
+      "anyTargetRecall": 0.5660377358490566,
+      "top1": 0.5652348454435969,
+      "top5": 0.5660377358490566,
+      "mrr": 0.5656362906463268,
+      "noAnswerQueries": 270,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 992,
+      "intendedExclusion": 0.3125,
+      "protectedQueries": 992,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 3.790588968526021,
+      "invalidQueries": 0
+    },
+    "nearfind": {
+      "count": 1513,
+      "retrievalQueries": 1331,
+      "targetRecall": 0.9932381667918858,
+      "anyTargetRecall": 0.9932381667918858,
+      "top1": 0.9917355371900827,
+      "top5": 0.9932381667918858,
+      "mrr": 0.9924868519909842,
+      "noAnswerQueries": 182,
+      "noAnswerRejection": 0.945054945054945,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 0.9649702577660277,
+      "invalidQueries": 0
+    }
+  },
+  "challengeSummary": {
+    "combined": {
+      "count": 369,
+      "retrievalQueries": 278,
+      "targetRecall": 0.9418465227817747,
+      "anyTargetRecall": 0.9640287769784173,
+      "top1": 0.9640287769784173,
+      "top5": 0.9640287769784173,
+      "mrr": 0.9640287769784173,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 206,
+      "intendedExclusion": 0.9045307443365694,
+      "protectedQueries": 206,
+      "protectedRetention": 0.9029126213592233,
+      "falseExclusionRate": 0.0970873786407767,
+      "completeQueryProtectedRetention": 0.9029126213592233,
+      "meanReturned": 2.997289972899729,
+      "invalidQueries": 0
+    },
+    "logical": {
+      "count": 369,
+      "retrievalQueries": 278,
+      "targetRecall": 0.5515587529976018,
+      "anyTargetRecall": 0.5539568345323741,
+      "top1": 0.2733812949640288,
+      "top5": 0.5539568345323741,
+      "mrr": 0.36750599520383653,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 206,
+      "intendedExclusion": 0.1941747572815534,
+      "protectedQueries": 206,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 0.941747572815534,
+      "meanReturned": 3.2466124661246614,
+      "invalidQueries": 0
+    }
+  },
+  "combinedByCategory": {
+    "addresses": {
+      "count": 286,
+      "retrievalQueries": 230,
+      "targetRecall": 0.9978260869565218,
+      "anyTargetRecall": 1,
+      "top1": 0.9956521739130435,
+      "top5": 1,
+      "mrr": 0.9978260869565218,
+      "noAnswerQueries": 16,
+      "noAnswerRejection": 0.9375,
+      "exclusionQueries": 88,
+      "intendedExclusion": 0.9772727272727273,
+      "protectedQueries": 88,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 4.185314685314685,
+      "invalidQueries": 0
+    },
+    "codes": {
+      "count": 166,
+      "retrievalQueries": 56,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 102,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 24,
+      "intendedExclusion": 1,
+      "protectedQueries": 24,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 1.4939759036144578,
+      "invalidQueries": 0
+    },
+    "dates": {
+      "count": 280,
+      "retrievalQueries": 224,
+      "targetRecall": 0.9821428571428571,
+      "anyTargetRecall": 0.9821428571428571,
+      "top1": 0.9776785714285714,
+      "top5": 0.9821428571428571,
+      "mrr": 0.9799107142857143,
+      "noAnswerQueries": 16,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 88,
+      "intendedExclusion": 1,
+      "protectedQueries": 88,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 4.246428571428571,
+      "invalidQueries": 0
+    },
+    "emails": {
+      "count": 280,
+      "retrievalQueries": 224,
+      "targetRecall": 0.9977678571428571,
+      "anyTargetRecall": 1,
+      "top1": 0.9955357142857143,
+      "top5": 1,
+      "mrr": 0.9977678571428571,
+      "noAnswerQueries": 16,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 88,
+      "intendedExclusion": 0.9772727272727273,
+      "protectedQueries": 88,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 4.264285714285714,
+      "invalidQueries": 0
+    },
+    "files": {
+      "count": 280,
+      "retrievalQueries": 224,
+      "targetRecall": 0.9955357142857143,
+      "anyTargetRecall": 0.9955357142857143,
+      "top1": 0.9955357142857143,
+      "top5": 0.9955357142857143,
+      "mrr": 0.9955357142857143,
+      "noAnswerQueries": 16,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 88,
+      "intendedExclusion": 1,
+      "protectedQueries": 88,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 4.253571428571429,
+      "invalidQueries": 0
+    },
+    "names": {
+      "count": 342,
+      "retrievalQueries": 270,
+      "targetRecall": 0.9901234567901236,
+      "anyTargetRecall": 0.9925925925925926,
+      "top1": 0.9888888888888889,
+      "top5": 0.9925925925925926,
+      "mrr": 0.9907407407407407,
+      "noAnswerQueries": 16,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 124,
+      "intendedExclusion": 0.967741935483871,
+      "protectedQueries": 124,
+      "protectedRetention": 0.9838709677419355,
+      "falseExclusionRate": 0.016129032258064516,
+      "completeQueryProtectedRetention": 0.9838709677419355,
+      "meanReturned": 4.049707602339181,
+      "invalidQueries": 0
+    },
+    "numbers": {
+      "count": 275,
+      "retrievalQueries": 219,
+      "targetRecall": 0.9908675799086758,
+      "anyTargetRecall": 0.9908675799086758,
+      "top1": 0.9908675799086758,
+      "top5": 0.9908675799086758,
+      "mrr": 0.9908675799086758,
+      "noAnswerQueries": 16,
+      "noAnswerRejection": 0.75,
+      "exclusionQueries": 88,
+      "intendedExclusion": 1,
+      "protectedQueries": 88,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 4.414545454545454,
+      "invalidQueries": 0
+    },
+    "organizations": {
+      "count": 278,
+      "retrievalQueries": 222,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 16,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 88,
+      "intendedExclusion": 1,
+      "protectedQueries": 88,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 4.316546762589928,
+      "invalidQueries": 0
+    },
+    "phones": {
+      "count": 279,
+      "retrievalQueries": 223,
+      "targetRecall": 0.9910313901345291,
+      "anyTargetRecall": 0.9910313901345291,
+      "top1": 0.9910313901345291,
+      "top5": 0.9910313901345291,
+      "mrr": 0.9910313901345291,
+      "noAnswerQueries": 16,
+      "noAnswerRejection": 0.6875,
+      "exclusionQueries": 88,
+      "intendedExclusion": 1,
+      "protectedQueries": 88,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 4.261648745519714,
+      "invalidQueries": 0
+    },
+    "phrases": {
+      "count": 251,
+      "retrievalQueries": 203,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 8,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 88,
+      "intendedExclusion": 1,
+      "protectedQueries": 88,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 4.693227091633466,
+      "invalidQueries": 0
+    },
+    "products": {
+      "count": 581,
+      "retrievalQueries": 450,
+      "targetRecall": 0.9699999999999999,
+      "anyTargetRecall": 0.9822222222222222,
+      "top1": 0.9822222222222222,
+      "top5": 0.9822222222222222,
+      "mrr": 0.9822222222222222,
+      "noAnswerQueries": 16,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 258,
+      "intendedExclusion": 0.9392764857881137,
+      "protectedQueries": 258,
+      "protectedRetention": 0.9302325581395349,
+      "falseExclusionRate": 0.06976744186046512,
+      "completeQueryProtectedRetention": 0.9302325581395349,
+      "meanReturned": 3.6437177280550777,
+      "invalidQueries": 0
+    },
+    "urls": {
+      "count": 280,
+      "retrievalQueries": 224,
+      "targetRecall": 0.9977678571428571,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 16,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 88,
+      "intendedExclusion": 0.9772727272727273,
+      "protectedQueries": 88,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 4.239285714285714,
+      "invalidQueries": 0
+    }
+  },
+  "combinedByTypo": {
+    "absent-value": {
+      "count": 96,
+      "retrievalQueries": 0,
+      "targetRecall": null,
+      "anyTargetRecall": null,
+      "top1": null,
+      "top5": null,
+      "mrr": null,
+      "noAnswerQueries": 96,
+      "noAnswerRejection": 0.8958333333333334,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 0.10416666666666667,
+      "invalidQueries": 0
+    },
+    "accidental-shift": {
+      "count": 64,
+      "retrievalQueries": 56,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 8,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 1.015625,
+      "invalidQueries": 0
+    },
+    "deletion": {
+      "count": 470,
+      "retrievalQueries": 366,
+      "targetRecall": 0.9872495446265938,
+      "anyTargetRecall": 0.9890710382513661,
+      "top1": 0.9836065573770492,
+      "top5": 0.9890710382513661,
+      "mrr": 0.9863387978142076,
+      "noAnswerQueries": 8,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 192,
+      "intendedExclusion": 0.9704861111111112,
+      "protectedQueries": 192,
+      "protectedRetention": 0.9895833333333334,
+      "falseExclusionRate": 0.010416666666666666,
+      "completeQueryProtectedRetention": 0.9895833333333334,
+      "meanReturned": 5.482978723404256,
+      "invalidQueries": 0
+    },
+    "exact": {
+      "count": 920,
+      "retrievalQueries": 724,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 88,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 324,
+      "intendedExclusion": 1,
+      "protectedQueries": 324,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 3.4684782608695652,
+      "invalidQueries": 0
+    },
+    "insertion": {
+      "count": 132,
+      "retrievalQueries": 112,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 8,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 24,
+      "intendedExclusion": 1,
+      "protectedQueries": 24,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 1.5984848484848484,
+      "invalidQueries": 0
+    },
+    "keyboard-neighbor": {
+      "count": 129,
+      "retrievalQueries": 110,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 8,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 22,
+      "intendedExclusion": 1,
+      "protectedQueries": 22,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 1.5193798449612403,
+      "invalidQueries": 0
+    },
+    "repetition": {
+      "count": 132,
+      "retrievalQueries": 112,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 8,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 24,
+      "intendedExclusion": 1,
+      "protectedQueries": 24,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 1.5454545454545454,
+      "invalidQueries": 0
+    },
+    "separator-change": {
+      "count": 96,
+      "retrievalQueries": 88,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 8,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 0.9583333333333334,
+      "invalidQueries": 0
+    },
+    "several-misspelled-clauses": {
+      "count": 36,
+      "retrievalQueries": 36,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 12,
+      "intendedExclusion": 1,
+      "protectedQueries": 12,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 3,
+      "invalidQueries": 0
+    },
+    "substitution": {
+      "count": 396,
+      "retrievalQueries": 288,
+      "targetRecall": 0.9866898148148147,
+      "anyTargetRecall": 1,
+      "top1": 0.9930555555555556,
+      "top5": 1,
+      "mrr": 0.9965277777777778,
+      "noAnswerQueries": 8,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 200,
+      "intendedExclusion": 0.97,
+      "protectedQueries": 200,
+      "protectedRetention": 0.96,
+      "falseExclusionRate": 0.04,
+      "completeQueryProtectedRetention": 0.96,
+      "meanReturned": 6.295454545454546,
+      "invalidQueries": 0
+    },
+    "three-edits": {
+      "count": 96,
+      "retrievalQueries": 88,
+      "targetRecall": 0.9090909090909091,
+      "anyTargetRecall": 0.9090909090909091,
+      "top1": 0.9090909090909091,
+      "top5": 0.9090909090909091,
+      "mrr": 0.9090909090909091,
+      "noAnswerQueries": 8,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 0.9895833333333334,
+      "invalidQueries": 0
+    },
+    "transposition": {
+      "count": 476,
+      "retrievalQueries": 368,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 8,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 200,
+      "intendedExclusion": 1,
+      "protectedQueries": 200,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 5.409663865546219,
+      "invalidQueries": 0
+    },
+    "two-edits": {
+      "count": 396,
+      "retrievalQueries": 288,
+      "targetRecall": 0.9646990740740738,
+      "anyTargetRecall": 0.9756944444444444,
+      "top1": 0.9756944444444444,
+      "top5": 0.9756944444444444,
+      "mrr": 0.9756944444444444,
+      "noAnswerQueries": 8,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 200,
+      "intendedExclusion": 0.93,
+      "protectedQueries": 200,
+      "protectedRetention": 0.95,
+      "falseExclusionRate": 0.05,
+      "completeQueryProtectedRetention": 0.95,
+      "meanReturned": 6.333333333333333,
+      "invalidQueries": 0
+    },
+    "unfinished-word": {
+      "count": 12,
+      "retrievalQueries": 12,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 2,
+      "invalidQueries": 0
+    },
+    "unicode-presentation": {
+      "count": 27,
+      "retrievalQueries": 27,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 1,
+      "invalidQueries": 0
+    },
+    "visual-confusion": {
+      "count": 88,
+      "retrievalQueries": 82,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 6,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 1.0113636363636365,
+      "invalidQueries": 0
+    },
+    "word-order": {
+      "count": 12,
+      "retrievalQueries": 12,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 2,
+      "invalidQueries": 0
+    }
+  },
+  "combinedByLayout": {
+    "challenge": {
+      "count": 369,
+      "retrievalQueries": 278,
+      "targetRecall": 0.9418465227817747,
+      "anyTargetRecall": 0.9640287769784173,
+      "top1": 0.9640287769784173,
+      "top5": 0.9640287769784173,
+      "mrr": 0.9640287769784173,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 206,
+      "intendedExclusion": 0.9045307443365694,
+      "protectedQueries": 206,
+      "protectedRetention": 0.9029126213592233,
+      "falseExclusionRate": 0.0970873786407767,
+      "completeQueryProtectedRetention": 0.9029126213592233,
+      "meanReturned": 2.997289972899729,
+      "invalidQueries": 0
+    },
+    "mixed": {
+      "count": 280,
+      "retrievalQueries": 280,
+      "targetRecall": 0.9964285714285714,
+      "anyTargetRecall": 0.9964285714285714,
+      "top1": 0.9928571428571429,
+      "top5": 0.9964285714285714,
+      "mrr": 0.9946428571428572,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 96,
+      "intendedExclusion": 1,
+      "protectedQueries": 96,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 1.0857142857142856,
+      "invalidQueries": 0
+    },
+    "records": {
+      "count": 352,
+      "retrievalQueries": 264,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 88,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 0.75,
+      "invalidQueries": 0
+    },
+    "separate": {
+      "count": 2577,
+      "retrievalQueries": 1947,
+      "targetRecall": 0.995120698510529,
+      "anyTargetRecall": 0.9958911145351823,
+      "top1": 0.9943502824858758,
+      "top5": 0.9958911145351823,
+      "mrr": 0.995120698510529,
+      "noAnswerQueries": 182,
+      "noAnswerRejection": 0.945054945054945,
+      "exclusionQueries": 896,
+      "intendedExclusion": 0.9933035714285714,
+      "protectedQueries": 896,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 4.972836631742336,
+      "invalidQueries": 0
+    }
+  },
+  "combinedByKind": {
+    "affix-with-exclusion": {
+      "count": 24,
+      "retrievalQueries": 24,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 24,
+      "intendedExclusion": 1,
+      "protectedQueries": 24,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 3,
+      "invalidQueries": 0
+    },
+    "cross-field-and": {
+      "count": 168,
+      "retrievalQueries": 168,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 1,
+      "invalidQueries": 0
+    },
+    "cross-field-exclusion": {
+      "count": 88,
+      "retrievalQueries": 0,
+      "targetRecall": null,
+      "anyTargetRecall": null,
+      "top1": null,
+      "top5": null,
+      "mrr": null,
+      "noAnswerQueries": 88,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 0,
+      "invalidQueries": 0
+    },
+    "declared-no-answer": {
+      "count": 96,
+      "retrievalQueries": 0,
+      "targetRecall": null,
+      "anyTargetRecall": null,
+      "top1": null,
+      "top5": null,
+      "mrr": null,
+      "noAnswerQueries": 96,
+      "noAnswerRejection": 0.8958333333333334,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 0.10416666666666667,
+      "invalidQueries": 0
+    },
+    "exact-field-rejection": {
+      "count": 86,
+      "retrievalQueries": 0,
+      "targetRecall": null,
+      "anyTargetRecall": null,
+      "top1": null,
+      "top5": null,
+      "mrr": null,
+      "noAnswerQueries": 86,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 0,
+      "invalidQueries": 0
+    },
+    "exclusion": {
+      "count": 448,
+      "retrievalQueries": 0,
+      "targetRecall": null,
+      "anyTargetRecall": null,
+      "top1": null,
+      "top5": null,
+      "mrr": null,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 448,
+      "intendedExclusion": 0.9933035714285714,
+      "protectedQueries": 448,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 22.863839285714285,
+      "invalidQueries": 0
+    },
+    "long-chain": {
+      "count": 24,
+      "retrievalQueries": 24,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 2,
+      "invalidQueries": 0
+    },
+    "phrase-affix": {
+      "count": 24,
+      "retrievalQueries": 24,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 4,
+      "invalidQueries": 0
+    },
+    "positive-alternative": {
+      "count": 448,
+      "retrievalQueries": 448,
+      "targetRecall": 0.9966517857142857,
+      "anyTargetRecall": 1,
+      "top1": 0.9955357142857143,
+      "top5": 1,
+      "mrr": 0.9977678571428571,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 2.1473214285714284,
+      "invalidQueries": 0
+    },
+    "positive-with-exclusion": {
+      "count": 544,
+      "retrievalQueries": 544,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 544,
+      "intendedExclusion": 0.9944852941176471,
+      "protectedQueries": 544,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 1.0110294117647058,
+      "invalidQueries": 0
+    },
+    "reordered-phrase": {
+      "count": 12,
+      "retrievalQueries": 12,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 2,
+      "invalidQueries": 0
+    },
+    "retrieval": {
+      "count": 1331,
+      "retrievalQueries": 1331,
+      "targetRecall": 0.9932381667918858,
+      "anyTargetRecall": 0.9932381667918858,
+      "top1": 0.9917355371900827,
+      "top5": 0.9932381667918858,
+      "mrr": 0.9924868519909842,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 1.0894064613072878,
+      "invalidQueries": 0
+    },
+    "short-negative": {
+      "count": 91,
+      "retrievalQueries": 0,
+      "targetRecall": null,
+      "anyTargetRecall": null,
+      "top1": null,
+      "top5": null,
+      "mrr": null,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 91,
+      "intendedExclusion": 0.8937728937728939,
+      "protectedQueries": 91,
+      "protectedRetention": 0.8901098901098901,
+      "falseExclusionRate": 0.10989010989010989,
+      "completeQueryProtectedRetention": 0.8901098901098901,
+      "meanReturned": 4.0989010989010985,
+      "invalidQueries": 0
+    },
+    "short-positive-and": {
+      "count": 91,
+      "retrievalQueries": 91,
+      "targetRecall": 0.8901098901098901,
+      "anyTargetRecall": 0.8901098901098901,
+      "top1": 0.8901098901098901,
+      "top5": 0.8901098901098901,
+      "mrr": 0.8901098901098901,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 2,
+      "invalidQueries": 0
+    },
+    "short-positive-with-exclusion": {
+      "count": 91,
+      "retrievalQueries": 91,
+      "targetRecall": 0.9322344322344321,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 91,
+      "intendedExclusion": 0.8901098901098901,
+      "protectedQueries": 91,
+      "protectedRetention": 0.8901098901098901,
+      "falseExclusionRate": 0.10989010989010989,
+      "completeQueryProtectedRetention": 0.8901098901098901,
+      "meanReturned": 3.1538461538461537,
+      "invalidQueries": 0
+    },
+    "typing-prefix": {
+      "count": 12,
+      "retrievalQueries": 12,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 2,
+      "invalidQueries": 0
+    }
+  },
+  "ambiguity": {
+    "count": 115,
+    "examples": [
+      {
+        "id": "development-products-0-fragment",
+        "category": "products",
+        "language": "id",
+        "typo": "short-fragment",
+        "family": "development-products-0",
+        "query": "buku",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "development-separate-products",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 0,
+            "score": 0.9477313428334171,
+            "id": "development-products-0"
+          },
+          {
+            "index": 1,
+            "score": 0.9477313428334171,
+            "id": "development-products-0-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "development-products-1-fragment",
+        "category": "products",
+        "language": "fr",
+        "typo": "short-fragment",
+        "family": "development-products-1",
+        "query": "carnet",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "development-separate-products",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 3,
+            "score": 0.958390465520947,
+            "id": "development-products-1"
+          },
+          {
+            "index": 4,
+            "score": 0.958390465520947,
+            "id": "development-products-1-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "development-products-2-fragment",
+        "category": "products",
+        "language": "es",
+        "typo": "short-fragment",
+        "family": "development-products-2",
+        "query": "cuaderno",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "development-separate-products",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 6,
+            "score": 0.9686276529687304,
+            "id": "development-products-2"
+          },
+          {
+            "index": 7,
+            "score": 0.9686276529687304,
+            "id": "development-products-2-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "development-products-3-fragment",
+        "category": "products",
+        "language": "pt",
+        "typo": "short-fragment",
+        "family": "development-products-3",
+        "query": "pasta",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "development-separate-products",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 9,
+            "score": 0.950278670532427,
+            "id": "development-products-3"
+          },
+          {
+            "index": 10,
+            "score": 0.950278670532427,
+            "id": "development-products-3-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "development-products-4-fragment",
+        "category": "products",
+        "language": "de",
+        "typo": "short-fragment",
+        "family": "development-products-4",
+        "query": "kleine",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "development-separate-products",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 12,
+            "score": 0.958390465520947,
+            "id": "development-products-4"
+          },
+          {
+            "index": 13,
+            "score": 0.958390465520947,
+            "id": "development-products-4-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "development-products-5-fragment",
+        "category": "products",
+        "language": "tr",
+        "typo": "short-fragment",
+        "family": "development-products-5",
+        "query": "küçük",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "development-separate-products",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 15,
+            "score": 0.950278670532427,
+            "id": "development-products-5"
+          },
+          {
+            "index": 16,
+            "score": 0.950278670532427,
+            "id": "development-products-5-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "development-products-6-fragment",
+        "category": "products",
+        "language": "pl",
+        "typo": "short-fragment",
+        "family": "development-products-6",
+        "query": "mały",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "development-separate-products",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 18,
+            "score": 0.9477313428334171,
+            "id": "development-products-6"
+          },
+          {
+            "index": 19,
+            "score": 0.9477313428334171,
+            "id": "development-products-6-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "development-products-7-fragment",
+        "category": "products",
+        "language": "cs",
+        "typo": "short-fragment",
+        "family": "development-products-7",
+        "query": "malý",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "development-separate-products",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 21,
+            "score": 0.9477313428334171,
+            "id": "development-products-7"
+          },
+          {
+            "index": 22,
+            "score": 0.9477313428334171,
+            "id": "development-products-7-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "development-names-0-deletion",
+        "category": "names",
+        "language": "id",
+        "typo": "deletion",
+        "family": "development-names-0",
+        "query": "Dewi Kusuma Janse",
+        "expectedIds": [
+          "development-names-0"
+        ],
+        "sourceIds": [
+          "development-names-0"
+        ],
+        "kind": "retrieval",
+        "modes": [
+          "nearfind",
+          "logical",
+          "combined"
+        ],
+        "reason": "The corrupted query exactly equals another catalog identity.",
+        "alternateIds": [
+          "development-names-0-neighbor"
+        ],
+        "pack": "development-separate-names",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 0,
+            "score": 0.9851119396030626,
+            "id": "development-names-0"
+          },
+          {
+            "index": 1,
+            "score": 0.9851119396030626,
+            "id": "development-names-0-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "development-names-0-fragment",
+        "category": "names",
+        "language": "id",
+        "typo": "short-fragment",
+        "family": "development-names-0",
+        "query": "Dewi",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "development-separate-names",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 0,
+            "score": 0.9477313428334171,
+            "id": "development-names-0"
+          },
+          {
+            "index": 1,
+            "score": 0.9477313428334171,
+            "id": "development-names-0-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "development-names-1-fragment",
+        "category": "names",
+        "language": "fr",
+        "typo": "short-fragment",
+        "family": "development-names-1",
+        "query": "Anaïs",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "development-separate-names",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 3,
+            "score": 0.950278670532427,
+            "id": "development-names-1"
+          }
+        ],
+        "returnedCount": 1
+      },
+      {
+        "id": "development-names-2-fragment",
+        "category": "names",
+        "language": "es",
+        "typo": "short-fragment",
+        "family": "development-names-2",
+        "query": "Álvaro",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "development-separate-names",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 6,
+            "score": 0.958390465520947,
+            "id": "development-names-2"
+          },
+          {
+            "index": 7,
+            "score": 0.958390465520947,
+            "id": "development-names-2-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "development-names-3-fragment",
+        "category": "names",
+        "language": "pt",
+        "typo": "short-fragment",
+        "family": "development-names-3",
+        "query": "Gonçalo",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "development-separate-names",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 9,
+            "score": 0.9642269647912478,
+            "id": "development-names-3"
+          },
+          {
+            "index": 10,
+            "score": 0.9642269647912478,
+            "id": "development-names-3-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "development-names-4-fragment",
+        "category": "names",
+        "language": "de",
+        "typo": "short-fragment",
+        "family": "development-names-4",
+        "query": "Björn",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "development-separate-names",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 12,
+            "score": 0.950278670532427,
+            "id": "development-names-4"
+          }
+        ],
+        "returnedCount": 1
+      },
+      {
+        "id": "development-names-5-fragment",
+        "category": "names",
+        "language": "tr",
+        "typo": "short-fragment",
+        "family": "development-names-5",
+        "query": "Gözde",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "development-separate-names",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 15,
+            "score": 0.950278670532427,
+            "id": "development-names-5"
+          }
+        ],
+        "returnedCount": 1
+      },
+      {
+        "id": "development-names-6-fragment",
+        "category": "names",
+        "language": "pl",
+        "typo": "short-fragment",
+        "family": "development-names-6",
+        "query": "Joanna",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "development-separate-names",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 18,
+            "score": 0.958390465520947,
+            "id": "development-names-6"
+          },
+          {
+            "index": 19,
+            "score": 0.958390465520947,
+            "id": "development-names-6-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "development-names-7-fragment",
+        "category": "names",
+        "language": "cs",
+        "typo": "short-fragment",
+        "family": "development-names-7",
+        "query": "Ondřej",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "development-separate-names",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 21,
+            "score": 0.958390465520947,
+            "id": "development-names-7"
+          },
+          {
+            "index": 22,
+            "score": 0.958390465520947,
+            "id": "development-names-7-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "development-phones-0-fragment",
+        "category": "phones",
+        "language": "id",
+        "typo": "short-fragment",
+        "family": "development-phones-0",
+        "query": "+62",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "development-separate-phones",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 0,
+            "score": 0.9185122844014574,
+            "id": "development-phones-0"
+          },
+          {
+            "index": 1,
+            "score": 0.9185122844014574,
+            "id": "development-phones-0-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "development-phones-1-fragment",
+        "category": "phones",
+        "language": "fr",
+        "typo": "short-fragment",
+        "family": "development-phones-1",
+        "query": "+33",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "development-separate-phones",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 3,
+            "score": 0.9185122844014574,
+            "id": "development-phones-1"
+          }
+        ],
+        "returnedCount": 1
+      },
+      {
+        "id": "development-phones-2-fragment",
+        "category": "phones",
+        "language": "es",
+        "typo": "short-fragment",
+        "family": "development-phones-2",
+        "query": "+34",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "development-separate-phones",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 6,
+            "score": 0.9185122844014574,
+            "id": "development-phones-2"
+          },
+          {
+            "index": 7,
+            "score": 0.9185122844014574,
+            "id": "development-phones-2-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "development-phones-3-fragment",
+        "category": "phones",
+        "language": "pt",
+        "typo": "short-fragment",
+        "family": "development-phones-3",
+        "query": "+351",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "development-separate-phones",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 9,
+            "score": 0.9477313428334171,
+            "id": "development-phones-3"
+          }
+        ],
+        "returnedCount": 1
+      },
+      {
+        "id": "development-phones-4-fragment",
+        "category": "phones",
+        "language": "de",
+        "typo": "short-fragment",
+        "family": "development-phones-4",
+        "query": "+49",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "development-separate-phones",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 12,
+            "score": 0.9185122844014574,
+            "id": "development-phones-4"
+          },
+          {
+            "index": 13,
+            "score": 0.9185122844014574,
+            "id": "development-phones-4-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "development-phones-5-fragment",
+        "category": "phones",
+        "language": "tr",
+        "typo": "short-fragment",
+        "family": "development-phones-5",
+        "query": "+90",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "development-separate-phones",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 15,
+            "score": 0.9185122844014574,
+            "id": "development-phones-5"
+          },
+          {
+            "index": 16,
+            "score": 0.9185122844014574,
+            "id": "development-phones-5-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "development-phones-6-fragment",
+        "category": "phones",
+        "language": "pl",
+        "typo": "short-fragment",
+        "family": "development-phones-6",
+        "query": "+48",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "development-separate-phones",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 18,
+            "score": 0.9185122844014574,
+            "id": "development-phones-6"
+          },
+          {
+            "index": 19,
+            "score": 0.9185122844014574,
+            "id": "development-phones-6-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      }
+    ]
+  },
+  "stress": {
+    "count": 96,
+    "summary": {
+      "count": 96,
+      "retrievalQueries": 96,
+      "targetRecall": 0,
+      "anyTargetRecall": 0,
+      "top1": 0,
+      "top5": 0,
+      "mrr": 0,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 0,
+      "invalidQueries": 0
+    },
+    "examples": [
+      {
+        "id": "development-products-0-all-corrupt",
+        "category": "products",
+        "language": "id",
+        "typo": "all-character-corruption",
+        "family": "development-products-0",
+        "query": "exqj vohlemf rkdwpibu",
+        "expectedIds": [
+          "development-products-0"
+        ],
+        "kind": "stress",
+        "pack": "development-separate-products",
+        "status": "valid",
+        "returnedIds": []
+      },
+      {
+        "id": "development-products-1-all-corrupt",
+        "category": "products",
+        "language": "fr",
+        "typo": "all-character-corruption",
+        "family": "development-products-1",
+        "query": "fyckdw ibungzswe qjcvoh",
+        "expectedIds": [
+          "development-products-1"
+        ],
+        "kind": "stress",
+        "pack": "development-separate-products",
+        "status": "valid",
+        "returnedIds": []
+      },
+      {
+        "id": "development-products-2-all-corrupt",
+        "category": "products",
+        "language": "es",
+        "typo": "all-character-corruption",
+        "family": "development-products-2",
+        "query": "gzslpxqj vohatmf rkdwpibu",
+        "expectedIds": [
+          "development-products-2"
+        ],
+        "kind": "stress",
+        "pack": "development-separate-products",
+        "status": "valid",
+        "returnedIds": []
+      },
+      {
+        "id": "development-products-3-all-corrupt",
+        "category": "products",
+        "language": "pt",
+        "typo": "all-character-corruption",
+        "family": "development-products-3",
+        "query": "slexq cv hatmfyr dwpibun",
+        "expectedIds": [
+          "development-products-3"
+        ],
+        "kind": "stress",
+        "pack": "development-separate-products",
+        "status": "valid",
+        "returnedIds": []
+      },
+      {
+        "id": "development-products-4-all-corrupt",
+        "category": "products",
+        "language": "de",
+        "typo": "all-character-corruption",
+        "family": "development-products-4",
+        "query": "cvohat Fycvdwpibungzs exqjcvoh",
+        "expectedIds": [
+          "development-products-4"
+        ],
+        "kind": "stress",
+        "pack": "development-separate-products",
+        "status": "valid",
+        "returnedIds": []
+      },
+      {
+        "id": "development-products-5-all-corrupt",
+        "category": "products",
+        "language": "tr",
+        "typo": "all-character-corruption",
+        "family": "development-products-5",
+        "query": "xqjcv hae fyrkdwp bungzs",
+        "expectedIds": [
+          "development-products-5"
+        ],
+        "kind": "stress",
+        "pack": "development-separate-products",
+        "status": "valid",
+        "returnedIds": []
+      },
+      {
+        "id": "development-products-6-all-corrupt",
+        "category": "products",
+        "language": "pl",
+        "typo": "all-character-corruption",
+        "family": "development-products-6",
+        "query": "pibu gzslexqj vzhatmfy",
+        "expectedIds": [
+          "development-products-6"
+        ],
+        "kind": "stress",
+        "pack": "development-separate-products",
+        "status": "valid",
+        "returnedIds": []
+      },
+      {
+        "id": "development-products-7-all-corrupt",
+        "category": "products",
+        "language": "cs",
+        "typo": "all-character-corruption",
+        "family": "development-products-7",
+        "query": "exqj vohatmfy kdwptbu",
+        "expectedIds": [
+          "development-products-7"
+        ],
+        "kind": "stress",
+        "pack": "development-separate-products",
+        "status": "valid",
+        "returnedIds": []
+      },
+      {
+        "id": "development-names-0-all-corrupt",
+        "category": "names",
+        "language": "id",
+        "typo": "all-character-corruption",
+        "family": "development-names-0",
+        "query": "Hatm Yrkdwp Buygzs",
+        "expectedIds": [
+          "development-names-0"
+        ],
+        "kind": "stress",
+        "pack": "development-separate-names",
+        "status": "valid",
+        "returnedIds": []
+      },
+      {
+        "id": "development-names-1-all-corrupt",
+        "category": "names",
+        "language": "fr",
+        "typo": "all-character-corruption",
+        "family": "development-names-1",
+        "query": "Gzsle Qjcvoh Tmfyrk",
+        "expectedIds": [
+          "development-names-1"
+        ],
+        "kind": "stress",
+        "pack": "development-separate-names",
+        "status": "valid",
+        "returnedIds": []
+      },
+      {
+        "id": "development-names-2-all-corrupt",
+        "category": "names",
+        "language": "es",
+        "typo": "all-character-corruption",
+        "family": "development-names-2",
+        "query": "Gzslex Jcvoha Mfyrkd",
+        "expectedIds": [
+          "development-names-2"
+        ],
+        "kind": "stress",
+        "pack": "development-separate-names",
+        "status": "valid",
+        "returnedIds": []
+      },
+      {
+        "id": "development-names-3-all-corrupt",
+        "category": "names",
+        "language": "pt",
+        "typo": "all-character-corruption",
+        "family": "development-names-3",
+        "query": "Vzhatmf Ckdwpib Ngzslpxq",
+        "expectedIds": [
+          "development-names-3"
+        ],
+        "kind": "stress",
+        "pack": "development-separate-names",
+        "status": "valid",
+        "returnedIds": []
+      }
+    ]
+  },
+  "failures": [
+    {
+      "id": "development-phones-0-missing",
+      "category": "phones",
+      "typo": "absent-value",
+      "kind": "declared-no-answer",
+      "query": "+81 93 774275994",
+      "expectedIds": [],
+      "returnedIds": [
+        "development-phones-5-absent-distractor"
+      ],
+      "returnedCount": 1,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "development-phones-1-missing",
+      "category": "phones",
+      "typo": "absent-value",
+      "kind": "declared-no-answer",
+      "query": "+81 93 755897552",
+      "expectedIds": [],
+      "returnedIds": [
+        "development-phones-7-absent-distractor"
+      ],
+      "returnedCount": 1,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "development-phones-2-missing",
+      "category": "phones",
+      "typo": "absent-value",
+      "kind": "declared-no-answer",
+      "query": "+81 93 322156897",
+      "expectedIds": [],
+      "returnedIds": [
+        "development-phones-3-absent-distractor"
+      ],
+      "returnedCount": 1,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "development-phones-3-three-edits",
+      "category": "phones",
+      "typo": "three-edits",
+      "kind": "retrieval",
+      "query": "+351 570 840 1327",
+      "expectedIds": [
+        "development-phones-3"
+      ],
+      "returnedIds": [],
+      "returnedCount": 0,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "development-phones-4-three-edits",
+      "category": "phones",
+      "typo": "three-edits",
+      "kind": "retrieval",
+      "query": "+49 859 1290 697",
+      "expectedIds": [
+        "development-phones-4"
+      ],
+      "returnedIds": [],
+      "returnedCount": 0,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "development-phones-4-missing",
+      "category": "phones",
+      "typo": "absent-value",
+      "kind": "declared-no-answer",
+      "query": "+81 93 448844005",
+      "expectedIds": [],
+      "returnedIds": [
+        "development-phones-7-absent-distractor"
+      ],
+      "returnedCount": 1,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "development-phones-5-missing",
+      "category": "phones",
+      "typo": "absent-value",
+      "kind": "declared-no-answer",
+      "query": "+81 93 628338039",
+      "expectedIds": [],
+      "returnedIds": [
+        "development-phones-5-absent-distractor"
+      ],
+      "returnedCount": 1,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "development-emails-4-not-substitution",
+      "category": "emails",
+      "typo": "substitution",
+      "kind": "exclusion",
+      "query": "NOT bjorn.kuhn.z9vug1+ordsrs@birke-lubeck.example",
+      "protectedIds": [
+        "development-emails-7"
+      ],
+      "blockedIds": [
+        "development-emails-4"
+      ],
+      "returnedIds": [
+        "development-emails-0",
+        "development-emails-0-neighbor",
+        "development-emails-0-absent-distractor",
+        "development-emails-1",
+        "development-emails-1-neighbor",
+        "development-emails-1-absent-distractor",
+        "development-emails-2",
+        "development-emails-2-neighbor",
+        "development-emails-2-absent-distractor",
+        "development-emails-3"
+      ],
+      "returnedCount": 23,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "development-urls-7-not-substitution",
+      "category": "urls",
+      "typo": "substitution",
+      "kind": "exclusion",
+      "query": "NOT https://www.lipa-olomouc.example/catalog/maly-zapisnis/1i69f3l",
+      "protectedIds": [
+        "development-urls-2"
+      ],
+      "blockedIds": [
+        "development-urls-7"
+      ],
+      "returnedIds": [
+        "development-urls-0",
+        "development-urls-0-neighbor",
+        "development-urls-0-absent-distractor",
+        "development-urls-1",
+        "development-urls-1-neighbor",
+        "development-urls-1-absent-distractor",
+        "development-urls-2",
+        "development-urls-2-neighbor",
+        "development-urls-2-absent-distractor",
+        "development-urls-3"
+      ],
+      "returnedCount": 23,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "development-addresses-2-missing",
+      "category": "addresses",
+      "typo": "absent-value",
+      "kind": "declared-no-answer",
+      "query": "tamarind archive 37kk5p1",
+      "expectedIds": [],
+      "returnedIds": [
+        "development-addresses-6-absent-distractor"
+      ],
+      "returnedCount": 1,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "development-addresses-4-not-substitution",
+      "category": "addresses",
+      "typo": "substitution",
+      "kind": "exclusion",
+      "query": "NOT 183 Dartenstraße, 75296 Lübeck",
+      "protectedIds": [
+        "development-addresses-7"
+      ],
+      "blockedIds": [
+        "development-addresses-4"
+      ],
+      "returnedIds": [
+        "development-addresses-0",
+        "development-addresses-0-neighbor",
+        "development-addresses-0-absent-distractor",
+        "development-addresses-1",
+        "development-addresses-1-neighbor",
+        "development-addresses-1-absent-distractor",
+        "development-addresses-2",
+        "development-addresses-2-neighbor",
+        "development-addresses-2-absent-distractor",
+        "development-addresses-3"
+      ],
+      "returnedCount": 23,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "development-files-7-three-edits",
+      "category": "files",
+      "typo": "three-edits",
+      "kind": "retrieval",
+      "query": "./documents/ooip/maly-zapisnik-hezdmc.yaml",
+      "expectedIds": [
+        "development-files-7"
+      ],
+      "returnedIds": [],
+      "returnedCount": 0,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "development-numbers-0-three-edits",
+      "category": "numbers",
+      "typo": "three-edits",
+      "kind": "retrieval",
+      "query": "USD 25343.45",
+      "expectedIds": [
+        "development-numbers-0"
+      ],
+      "returnedIds": [],
+      "returnedCount": 0,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "development-numbers-0-missing",
+      "category": "numbers",
+      "typo": "absent-value",
+      "kind": "declared-no-answer",
+      "query": "CHF 965396.73",
+      "expectedIds": [],
+      "returnedIds": [
+        "development-numbers-1-absent-distractor"
+      ],
+      "returnedCount": 1,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "development-numbers-3-missing",
+      "category": "numbers",
+      "typo": "absent-value",
+      "kind": "declared-no-answer",
+      "query": "CHF 931244.73",
+      "expectedIds": [],
+      "returnedIds": [
+        "development-numbers-4-absent-distractor"
+      ],
+      "returnedCount": 1,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "development-numbers-6-missing",
+      "category": "numbers",
+      "typo": "absent-value",
+      "kind": "declared-no-answer",
+      "query": "CHF 934319.73",
+      "expectedIds": [],
+      "returnedIds": [
+        "development-numbers-3-absent-distractor"
+      ],
+      "returnedCount": 1,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "development-numbers-7-missing",
+      "category": "numbers",
+      "typo": "absent-value",
+      "kind": "declared-no-answer",
+      "query": "CHF 977649.73",
+      "expectedIds": [],
+      "returnedIds": [
+        "development-numbers-6-absent-distractor"
+      ],
+      "returnedCount": 1,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "development-dates-1-three-edits",
+      "category": "dates",
+      "typo": "three-edits",
+      "kind": "retrieval",
+      "query": "2029-04-43T03:707:00+07:0",
+      "expectedIds": [
+        "development-dates-1"
+      ],
+      "returnedIds": [
+        "development-dates-1-neighbor"
+      ],
+      "returnedCount": 1,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "development-dates-2-three-edits",
+      "category": "dates",
+      "typo": "three-edits",
+      "kind": "retrieval",
+      "query": "200-04-01T08:14:500Z",
+      "expectedIds": [
+        "development-dates-2"
+      ],
+      "returnedIds": [
+        "development-dates-2-neighbor"
+      ],
+      "returnedCount": 1,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "development-dates-3-three-edits",
+      "category": "dates",
+      "typo": "three-edits",
+      "kind": "retrieval",
+      "query": "23031-12-1T09:21:00+67:00",
+      "expectedIds": [
+        "development-dates-3"
+      ],
+      "returnedIds": [
+        "development-dates-3-neighbor"
+      ],
+      "returnedCount": 1,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "development-dates-7-three-edits",
+      "category": "dates",
+      "typo": "three-edits",
+      "kind": "retrieval",
+      "query": "42035-11-2221:49:00+02:00",
+      "expectedIds": [
+        "development-dates-7"
+      ],
+      "returnedIds": [
+        "development-dates-7-neighbor"
+      ],
+      "returnedCount": 1,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "development-numbers-4-mixed-delete",
+      "category": "numbers",
+      "typo": "deletion",
+      "kind": "retrieval",
+      "query": "mL 42802.2",
+      "expectedIds": [
+        "development-numbers-4"
+      ],
+      "returnedIds": [
+        "development-numbers-4-neighbor"
+      ],
+      "returnedCount": 1,
+      "status": "valid",
+      "layout": "mixed"
+    },
+    {
+      "id": "development-challenge-0-6",
+      "category": "products",
+      "typo": "substitution",
+      "kind": "short-negative",
+      "query": "NOT beev",
+      "protectedIds": [
+        "development-challenge-0-b0",
+        "development-challenge-0-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-0-a0",
+        "development-challenge-0-a1",
+        "development-challenge-0-d0"
+      ],
+      "returnedIds": [
+        "development-challenge-0-c0",
+        "development-challenge-0-c1"
+      ],
+      "returnedCount": 2,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-0-7",
+      "category": "products",
+      "typo": "substitution",
+      "kind": "short-positive-with-exclusion",
+      "query": "seasoning NOT beev",
+      "expectedIds": [
+        "development-challenge-0-b0",
+        "development-challenge-0-b1",
+        "development-challenge-0-c1"
+      ],
+      "protectedIds": [
+        "development-challenge-0-b0",
+        "development-challenge-0-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-0-a0",
+        "development-challenge-0-a1"
+      ],
+      "returnedIds": [
+        "development-challenge-0-c1"
+      ],
+      "returnedCount": 1,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-0-18",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-negative",
+      "query": "NOT bbee",
+      "protectedIds": [
+        "development-challenge-0-b0",
+        "development-challenge-0-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-0-a0",
+        "development-challenge-0-a1",
+        "development-challenge-0-d0"
+      ],
+      "returnedIds": [
+        "development-challenge-0-c0",
+        "development-challenge-0-c1"
+      ],
+      "returnedCount": 2,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-0-19",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-positive-with-exclusion",
+      "query": "seasoning NOT bbee",
+      "expectedIds": [
+        "development-challenge-0-b0",
+        "development-challenge-0-b1",
+        "development-challenge-0-c1"
+      ],
+      "protectedIds": [
+        "development-challenge-0-b0",
+        "development-challenge-0-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-0-a0",
+        "development-challenge-0-a1"
+      ],
+      "returnedIds": [
+        "development-challenge-0-c1"
+      ],
+      "returnedCount": 1,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-1-6",
+      "category": "products",
+      "typo": "substitution",
+      "kind": "short-negative",
+      "query": "NOT bream",
+      "protectedIds": [
+        "development-challenge-1-b0",
+        "development-challenge-1-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-1-a0",
+        "development-challenge-1-a1",
+        "development-challenge-1-d0"
+      ],
+      "returnedIds": [
+        "development-challenge-1-c0",
+        "development-challenge-1-c1"
+      ],
+      "returnedCount": 2,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-1-7",
+      "category": "products",
+      "typo": "substitution",
+      "kind": "short-positive-with-exclusion",
+      "query": "powder NOT bream",
+      "expectedIds": [
+        "development-challenge-1-b0",
+        "development-challenge-1-b1",
+        "development-challenge-1-c0",
+        "development-challenge-1-c1"
+      ],
+      "protectedIds": [
+        "development-challenge-1-b0",
+        "development-challenge-1-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-1-a0",
+        "development-challenge-1-a1"
+      ],
+      "returnedIds": [
+        "development-challenge-1-c1",
+        "development-challenge-1-c0"
+      ],
+      "returnedCount": 2,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-1-18",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-negative",
+      "query": "NOT reham",
+      "protectedIds": [
+        "development-challenge-1-b0",
+        "development-challenge-1-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-1-a0",
+        "development-challenge-1-a1",
+        "development-challenge-1-d0"
+      ],
+      "returnedIds": [
+        "development-challenge-1-a0",
+        "development-challenge-1-a1",
+        "development-challenge-1-b0",
+        "development-challenge-1-b1",
+        "development-challenge-1-c0",
+        "development-challenge-1-c1",
+        "development-challenge-1-d0"
+      ],
+      "returnedCount": 7,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-1-19",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-positive-with-exclusion",
+      "query": "powder NOT reham",
+      "expectedIds": [
+        "development-challenge-1-b0",
+        "development-challenge-1-b1",
+        "development-challenge-1-c0",
+        "development-challenge-1-c1"
+      ],
+      "protectedIds": [
+        "development-challenge-1-b0",
+        "development-challenge-1-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-1-a0",
+        "development-challenge-1-a1"
+      ],
+      "returnedIds": [
+        "development-challenge-1-c1",
+        "development-challenge-1-a0",
+        "development-challenge-1-a1",
+        "development-challenge-1-b0",
+        "development-challenge-1-b1",
+        "development-challenge-1-c0"
+      ],
+      "returnedCount": 6,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-1-20",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-positive-and",
+      "query": "reham AND powder",
+      "expectedIds": [
+        "development-challenge-1-a0",
+        "development-challenge-1-a1"
+      ],
+      "returnedIds": [],
+      "returnedCount": 0,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-2-18",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-negative",
+      "query": "NOT popr",
+      "protectedIds": [
+        "development-challenge-2-b0",
+        "development-challenge-2-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-2-a0",
+        "development-challenge-2-a1",
+        "development-challenge-2-d0"
+      ],
+      "returnedIds": [
+        "development-challenge-2-c0",
+        "development-challenge-2-c1"
+      ],
+      "returnedCount": 2,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-2-19",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-positive-with-exclusion",
+      "query": "sauce NOT popr",
+      "expectedIds": [
+        "development-challenge-2-b0",
+        "development-challenge-2-b1",
+        "development-challenge-2-c1"
+      ],
+      "protectedIds": [
+        "development-challenge-2-b0",
+        "development-challenge-2-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-2-a0",
+        "development-challenge-2-a1"
+      ],
+      "returnedIds": [
+        "development-challenge-2-c1"
+      ],
+      "returnedCount": 1,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-3-6",
+      "category": "products",
+      "typo": "substitution",
+      "kind": "short-negative",
+      "query": "NOT iilk",
+      "protectedIds": [
+        "development-challenge-3-b0",
+        "development-challenge-3-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-3-a0",
+        "development-challenge-3-a1",
+        "development-challenge-3-d0"
+      ],
+      "returnedIds": [
+        "development-challenge-3-c0",
+        "development-challenge-3-c1"
+      ],
+      "returnedCount": 2,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-3-7",
+      "category": "products",
+      "typo": "substitution",
+      "kind": "short-positive-with-exclusion",
+      "query": "powder NOT iilk",
+      "expectedIds": [
+        "development-challenge-3-b0",
+        "development-challenge-3-b1",
+        "development-challenge-3-c0",
+        "development-challenge-3-c1"
+      ],
+      "protectedIds": [
+        "development-challenge-3-b0",
+        "development-challenge-3-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-3-a0",
+        "development-challenge-3-a1"
+      ],
+      "returnedIds": [
+        "development-challenge-3-c1",
+        "development-challenge-3-c0"
+      ],
+      "returnedCount": 2,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-3-18",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-negative",
+      "query": "NOT oilk",
+      "protectedIds": [
+        "development-challenge-3-b0",
+        "development-challenge-3-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-3-a0",
+        "development-challenge-3-a1",
+        "development-challenge-3-d0"
+      ],
+      "returnedIds": [
+        "development-challenge-3-c0",
+        "development-challenge-3-c1"
+      ],
+      "returnedCount": 2,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-3-19",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-positive-with-exclusion",
+      "query": "powder NOT oilk",
+      "expectedIds": [
+        "development-challenge-3-b0",
+        "development-challenge-3-b1",
+        "development-challenge-3-c0",
+        "development-challenge-3-c1"
+      ],
+      "protectedIds": [
+        "development-challenge-3-b0",
+        "development-challenge-3-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-3-a0",
+        "development-challenge-3-a1"
+      ],
+      "returnedIds": [
+        "development-challenge-3-c1",
+        "development-challenge-3-c0"
+      ],
+      "returnedCount": 2,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-4-21",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-negative",
+      "query": "NOT icue",
+      "protectedIds": [
+        "development-challenge-4-b0",
+        "development-challenge-4-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-4-a0",
+        "development-challenge-4-a1",
+        "development-challenge-4-d0"
+      ],
+      "returnedIds": [
+        "development-challenge-4-a0",
+        "development-challenge-4-a1",
+        "development-challenge-4-b0",
+        "development-challenge-4-b1",
+        "development-challenge-4-c0",
+        "development-challenge-4-c1",
+        "development-challenge-4-d0"
+      ],
+      "returnedCount": 7,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-4-22",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-positive-with-exclusion",
+      "query": "flour NOT icue",
+      "expectedIds": [
+        "development-challenge-4-b0",
+        "development-challenge-4-b1",
+        "development-challenge-4-c1"
+      ],
+      "protectedIds": [
+        "development-challenge-4-b0",
+        "development-challenge-4-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-4-a0",
+        "development-challenge-4-a1"
+      ],
+      "returnedIds": [
+        "development-challenge-4-c1",
+        "development-challenge-4-a0",
+        "development-challenge-4-a1",
+        "development-challenge-4-b0",
+        "development-challenge-4-b1"
+      ],
+      "returnedCount": 5,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-4-23",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-positive-and",
+      "query": "icue AND flour",
+      "expectedIds": [
+        "development-challenge-4-a0",
+        "development-challenge-4-a1"
+      ],
+      "returnedIds": [],
+      "returnedCount": 0,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-5-3",
+      "category": "products",
+      "typo": "deletion",
+      "kind": "short-negative",
+      "query": "NOT lie",
+      "protectedIds": [
+        "development-challenge-5-b0",
+        "development-challenge-5-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-5-a0",
+        "development-challenge-5-a1",
+        "development-challenge-5-d0"
+      ],
+      "returnedIds": [
+        "development-challenge-5-a0",
+        "development-challenge-5-a1",
+        "development-challenge-5-b0",
+        "development-challenge-5-b1",
+        "development-challenge-5-c0",
+        "development-challenge-5-c1",
+        "development-challenge-5-d0"
+      ],
+      "returnedCount": 7,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-5-4",
+      "category": "products",
+      "typo": "deletion",
+      "kind": "short-positive-with-exclusion",
+      "query": "extract NOT lie",
+      "expectedIds": [
+        "development-challenge-5-b0",
+        "development-challenge-5-b1",
+        "development-challenge-5-c1"
+      ],
+      "protectedIds": [
+        "development-challenge-5-b0",
+        "development-challenge-5-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-5-a0",
+        "development-challenge-5-a1"
+      ],
+      "returnedIds": [
+        "development-challenge-5-c1",
+        "development-challenge-5-a0",
+        "development-challenge-5-a1",
+        "development-challenge-5-b0",
+        "development-challenge-5-b1"
+      ],
+      "returnedCount": 5,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-5-5",
+      "category": "products",
+      "typo": "deletion",
+      "kind": "short-positive-and",
+      "query": "lie AND extract",
+      "expectedIds": [
+        "development-challenge-5-a0",
+        "development-challenge-5-a1"
+      ],
+      "returnedIds": [],
+      "returnedCount": 0,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-5-9",
+      "category": "products",
+      "typo": "substitution",
+      "kind": "short-negative",
+      "query": "NOT lixe",
+      "protectedIds": [
+        "development-challenge-5-b0",
+        "development-challenge-5-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-5-a0",
+        "development-challenge-5-a1",
+        "development-challenge-5-d0"
+      ],
+      "returnedIds": [
+        "development-challenge-5-c0",
+        "development-challenge-5-c1"
+      ],
+      "returnedCount": 2,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-5-10",
+      "category": "products",
+      "typo": "substitution",
+      "kind": "short-positive-with-exclusion",
+      "query": "extract NOT lixe",
+      "expectedIds": [
+        "development-challenge-5-b0",
+        "development-challenge-5-b1",
+        "development-challenge-5-c1"
+      ],
+      "protectedIds": [
+        "development-challenge-5-b0",
+        "development-challenge-5-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-5-a0",
+        "development-challenge-5-a1"
+      ],
+      "returnedIds": [
+        "development-challenge-5-c1"
+      ],
+      "returnedCount": 1,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-5-18",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-negative",
+      "query": "NOT lsie",
+      "protectedIds": [
+        "development-challenge-5-b0",
+        "development-challenge-5-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-5-a0",
+        "development-challenge-5-a1",
+        "development-challenge-5-d0"
+      ],
+      "returnedIds": [
+        "development-challenge-5-a0",
+        "development-challenge-5-a1",
+        "development-challenge-5-b0",
+        "development-challenge-5-b1",
+        "development-challenge-5-c0",
+        "development-challenge-5-c1",
+        "development-challenge-5-d0"
+      ],
+      "returnedCount": 7,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-5-19",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-positive-with-exclusion",
+      "query": "extract NOT lsie",
+      "expectedIds": [
+        "development-challenge-5-b0",
+        "development-challenge-5-b1",
+        "development-challenge-5-c1"
+      ],
+      "protectedIds": [
+        "development-challenge-5-b0",
+        "development-challenge-5-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-5-a0",
+        "development-challenge-5-a1"
+      ],
+      "returnedIds": [
+        "development-challenge-5-c1",
+        "development-challenge-5-a0",
+        "development-challenge-5-a1",
+        "development-challenge-5-b0",
+        "development-challenge-5-b1"
+      ],
+      "returnedCount": 5,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-5-20",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-positive-and",
+      "query": "lsie AND extract",
+      "expectedIds": [
+        "development-challenge-5-a0",
+        "development-challenge-5-a1"
+      ],
+      "returnedIds": [],
+      "returnedCount": 0,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-7-3",
+      "category": "products",
+      "typo": "deletion",
+      "kind": "short-negative",
+      "query": "NOT galic",
+      "protectedIds": [
+        "development-challenge-7-b0",
+        "development-challenge-7-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-7-a0",
+        "development-challenge-7-a1",
+        "development-challenge-7-d0"
+      ],
+      "returnedIds": [
+        "development-challenge-7-a0",
+        "development-challenge-7-a1",
+        "development-challenge-7-c0",
+        "development-challenge-7-c1"
+      ],
+      "returnedCount": 4,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-7-4",
+      "category": "products",
+      "typo": "deletion",
+      "kind": "short-positive-with-exclusion",
+      "query": "salt NOT galic",
+      "expectedIds": [
+        "development-challenge-7-b0",
+        "development-challenge-7-b1",
+        "development-challenge-7-c1"
+      ],
+      "protectedIds": [
+        "development-challenge-7-b0",
+        "development-challenge-7-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-7-a0",
+        "development-challenge-7-a1"
+      ],
+      "returnedIds": [
+        "development-challenge-7-c1",
+        "development-challenge-7-a0",
+        "development-challenge-7-a1"
+      ],
+      "returnedCount": 3,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-7-5",
+      "category": "products",
+      "typo": "deletion",
+      "kind": "short-positive-and",
+      "query": "galic AND salt",
+      "expectedIds": [
+        "development-challenge-7-a0",
+        "development-challenge-7-a1"
+      ],
+      "returnedIds": [
+        "development-challenge-7-b0",
+        "development-challenge-7-b1"
+      ],
+      "returnedCount": 2,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-7-21",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-negative",
+      "query": "NOT lgalic",
+      "protectedIds": [
+        "development-challenge-7-b0",
+        "development-challenge-7-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-7-a0",
+        "development-challenge-7-a1",
+        "development-challenge-7-d0"
+      ],
+      "returnedIds": [
+        "development-challenge-7-a0",
+        "development-challenge-7-a1",
+        "development-challenge-7-c0",
+        "development-challenge-7-c1",
+        "development-challenge-7-d0"
+      ],
+      "returnedCount": 5,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-7-22",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-positive-with-exclusion",
+      "query": "salt NOT lgalic",
+      "expectedIds": [
+        "development-challenge-7-b0",
+        "development-challenge-7-b1",
+        "development-challenge-7-c1"
+      ],
+      "protectedIds": [
+        "development-challenge-7-b0",
+        "development-challenge-7-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-7-a0",
+        "development-challenge-7-a1"
+      ],
+      "returnedIds": [
+        "development-challenge-7-c1",
+        "development-challenge-7-a0",
+        "development-challenge-7-a1"
+      ],
+      "returnedCount": 3,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-7-23",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-positive-and",
+      "query": "lgalic AND salt",
+      "expectedIds": [
+        "development-challenge-7-a0",
+        "development-challenge-7-a1"
+      ],
+      "returnedIds": [
+        "development-challenge-7-b0",
+        "development-challenge-7-b1"
+      ],
+      "returnedCount": 2,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-8-21",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-negative",
+      "query": "NOT zcumn",
+      "protectedIds": [
+        "development-challenge-8-b0",
+        "development-challenge-8-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-8-a0",
+        "development-challenge-8-a1",
+        "development-challenge-8-d0"
+      ],
+      "returnedIds": [
+        "development-challenge-8-a0",
+        "development-challenge-8-a1",
+        "development-challenge-8-b0",
+        "development-challenge-8-b1",
+        "development-challenge-8-c0",
+        "development-challenge-8-c1",
+        "development-challenge-8-d0"
+      ],
+      "returnedCount": 7,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-8-22",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-positive-with-exclusion",
+      "query": "mix NOT zcumn",
+      "expectedIds": [
+        "development-challenge-8-b0",
+        "development-challenge-8-b1",
+        "development-challenge-8-c1"
+      ],
+      "protectedIds": [
+        "development-challenge-8-b0",
+        "development-challenge-8-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-8-a0",
+        "development-challenge-8-a1"
+      ],
+      "returnedIds": [
+        "development-challenge-8-c1",
+        "development-challenge-8-a0",
+        "development-challenge-8-a1",
+        "development-challenge-8-b0",
+        "development-challenge-8-b1"
+      ],
+      "returnedCount": 5,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-8-23",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-positive-and",
+      "query": "zcumn AND mix",
+      "expectedIds": [
+        "development-challenge-8-a0",
+        "development-challenge-8-a1"
+      ],
+      "returnedIds": [],
+      "returnedCount": 0,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-9-21",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-negative",
+      "query": "NOT rbail",
+      "protectedIds": [
+        "development-challenge-9-b0",
+        "development-challenge-9-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-9-a0",
+        "development-challenge-9-a1",
+        "development-challenge-9-d0"
+      ],
+      "returnedIds": [
+        "development-challenge-9-a0",
+        "development-challenge-9-a1",
+        "development-challenge-9-b0",
+        "development-challenge-9-b1",
+        "development-challenge-9-c0",
+        "development-challenge-9-c1",
+        "development-challenge-9-d0"
+      ],
+      "returnedCount": 7,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-9-22",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-positive-with-exclusion",
+      "query": "paste NOT rbail",
+      "expectedIds": [
+        "development-challenge-9-b0",
+        "development-challenge-9-b1",
+        "development-challenge-9-c1"
+      ],
+      "protectedIds": [
+        "development-challenge-9-b0",
+        "development-challenge-9-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-9-a0",
+        "development-challenge-9-a1"
+      ],
+      "returnedIds": [
+        "development-challenge-9-c1",
+        "development-challenge-9-a0",
+        "development-challenge-9-a1",
+        "development-challenge-9-b0",
+        "development-challenge-9-b1"
+      ],
+      "returnedCount": 5,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-9-23",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-positive-and",
+      "query": "rbail AND paste",
+      "expectedIds": [
+        "development-challenge-9-a0",
+        "development-challenge-9-a1"
+      ],
+      "returnedIds": [],
+      "returnedCount": 0,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-10-3",
+      "category": "names",
+      "typo": "deletion",
+      "kind": "short-negative",
+      "query": "NOT Dei",
+      "protectedIds": [
+        "development-challenge-10-b0",
+        "development-challenge-10-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-10-a0",
+        "development-challenge-10-a1",
+        "development-challenge-10-d0"
+      ],
+      "returnedIds": [
+        "development-challenge-10-a0",
+        "development-challenge-10-a1",
+        "development-challenge-10-b0",
+        "development-challenge-10-b1",
+        "development-challenge-10-c0",
+        "development-challenge-10-c1",
+        "development-challenge-10-d0"
+      ],
+      "returnedCount": 7,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-10-4",
+      "category": "names",
+      "typo": "deletion",
+      "kind": "short-positive-with-exclusion",
+      "query": "employee NOT Dei",
+      "expectedIds": [
+        "development-challenge-10-b0",
+        "development-challenge-10-b1",
+        "development-challenge-10-c1"
+      ],
+      "protectedIds": [
+        "development-challenge-10-b0",
+        "development-challenge-10-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-10-a0",
+        "development-challenge-10-a1"
+      ],
+      "returnedIds": [
+        "development-challenge-10-c1",
+        "development-challenge-10-a0",
+        "development-challenge-10-a1",
+        "development-challenge-10-b0",
+        "development-challenge-10-b1"
+      ],
+      "returnedCount": 5,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-10-5",
+      "category": "names",
+      "typo": "deletion",
+      "kind": "short-positive-and",
+      "query": "Dei AND employee",
+      "expectedIds": [
+        "development-challenge-10-a0",
+        "development-challenge-10-a1"
+      ],
+      "returnedIds": [],
+      "returnedCount": 0,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-10-21",
+      "category": "names",
+      "typo": "two-edits",
+      "kind": "short-negative",
+      "query": "NOT Deki",
+      "protectedIds": [
+        "development-challenge-10-b0",
+        "development-challenge-10-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-10-a0",
+        "development-challenge-10-a1",
+        "development-challenge-10-d0"
+      ],
+      "returnedIds": [
+        "development-challenge-10-c0",
+        "development-challenge-10-c1"
+      ],
+      "returnedCount": 2,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-10-22",
+      "category": "names",
+      "typo": "two-edits",
+      "kind": "short-positive-with-exclusion",
+      "query": "employee NOT Deki",
+      "expectedIds": [
+        "development-challenge-10-b0",
+        "development-challenge-10-b1",
+        "development-challenge-10-c1"
+      ],
+      "protectedIds": [
+        "development-challenge-10-b0",
+        "development-challenge-10-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-10-a0",
+        "development-challenge-10-a1"
+      ],
+      "returnedIds": [
+        "development-challenge-10-c1"
+      ],
+      "returnedCount": 1,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-11-21",
+      "category": "names",
+      "typo": "two-edits",
+      "kind": "short-negative",
+      "query": "NOT Awnïs",
+      "protectedIds": [
+        "development-challenge-11-b0",
+        "development-challenge-11-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-11-a0",
+        "development-challenge-11-a1",
+        "development-challenge-11-d0"
+      ],
+      "returnedIds": [
+        "development-challenge-11-a0",
+        "development-challenge-11-a1",
+        "development-challenge-11-b0",
+        "development-challenge-11-b1",
+        "development-challenge-11-c0",
+        "development-challenge-11-c1",
+        "development-challenge-11-d0"
+      ],
+      "returnedCount": 7,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-11-22",
+      "category": "names",
+      "typo": "two-edits",
+      "kind": "short-positive-with-exclusion",
+      "query": "employee NOT Awnïs",
+      "expectedIds": [
+        "development-challenge-11-b0",
+        "development-challenge-11-b1",
+        "development-challenge-11-c1"
+      ],
+      "protectedIds": [
+        "development-challenge-11-b0",
+        "development-challenge-11-b1"
+      ],
+      "blockedIds": [
+        "development-challenge-11-a0",
+        "development-challenge-11-a1"
+      ],
+      "returnedIds": [
+        "development-challenge-11-c1",
+        "development-challenge-11-a0",
+        "development-challenge-11-a1",
+        "development-challenge-11-b0",
+        "development-challenge-11-b1"
+      ],
+      "returnedCount": 5,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "development-challenge-11-23",
+      "category": "names",
+      "typo": "two-edits",
+      "kind": "short-positive-and",
+      "query": "Awnïs AND employee",
+      "expectedIds": [
+        "development-challenge-11-a0",
+        "development-challenge-11-a1"
+      ],
+      "returnedIds": [],
+      "returnedCount": 0,
+      "status": "valid",
+      "layout": "challenge"
+    }
+  ],
+  "packDetails": [
+    {
+      "id": "development-separate-products",
+      "rows": 24,
+      "queries": 220,
+      "elapsedMs": 310.53945,
+      "preparationMs": 22.301242000000002,
+      "memoryBytes": 1310720
+    },
+    {
+      "id": "development-separate-names",
+      "rows": 24,
+      "queries": 222,
+      "elapsedMs": 358.09202800000025,
+      "preparationMs": 16.22794500000009,
+      "memoryBytes": 1245184
+    },
+    {
+      "id": "development-separate-phones",
+      "rows": 24,
+      "queries": 223,
+      "elapsedMs": 276.82645999999977,
+      "preparationMs": 12.701231000000007,
+      "memoryBytes": 1245184
+    },
+    {
+      "id": "development-separate-emails",
+      "rows": 24,
+      "queries": 224,
+      "elapsedMs": 610.2536369999998,
+      "preparationMs": 18.532084999999825,
+      "memoryBytes": 1507328
+    },
+    {
+      "id": "development-separate-urls",
+      "rows": 24,
+      "queries": 224,
+      "elapsedMs": 633.2264749999999,
+      "preparationMs": 9.845772000000125,
+      "memoryBytes": 1703936
+    },
+    {
+      "id": "development-separate-codes",
+      "rows": 24,
+      "queries": 126,
+      "elapsedMs": 6.171864000000369,
+      "preparationMs": 2.7969480000001568,
+      "memoryBytes": 1179648
+    },
+    {
+      "id": "development-separate-addresses",
+      "rows": 24,
+      "queries": 230,
+      "elapsedMs": 259.1718249999999,
+      "preparationMs": 9.457928999999694,
+      "memoryBytes": 1376256
+    },
+    {
+      "id": "development-separate-files",
+      "rows": 24,
+      "queries": 224,
+      "elapsedMs": 383.37644500000033,
+      "preparationMs": 22.43588099999988,
+      "memoryBytes": 1507328
+    },
+    {
+      "id": "development-separate-organizations",
+      "rows": 24,
+      "queries": 222,
+      "elapsedMs": 159.31096100000013,
+      "preparationMs": 3.350583999999799,
+      "memoryBytes": 1310720
+    },
+    {
+      "id": "development-separate-numbers",
+      "rows": 24,
+      "queries": 219,
+      "elapsedMs": 48.45583799999986,
+      "preparationMs": 3.592609000000266,
+      "memoryBytes": 1245184
+    },
+    {
+      "id": "development-separate-dates",
+      "rows": 24,
+      "queries": 224,
+      "elapsedMs": 99.44854699999996,
+      "preparationMs": 3.05959299999995,
+      "memoryBytes": 1310720
+    },
+    {
+      "id": "development-separate-phrases",
+      "rows": 24,
+      "queries": 219,
+      "elapsedMs": 110.45478999999978,
+      "preparationMs": 3.2737239999996746,
+      "memoryBytes": 1310720
+    },
+    {
+      "id": "development-mixed",
+      "rows": 288,
+      "queries": 280,
+      "elapsedMs": 389.4046870000002,
+      "preparationMs": 24.82292099999995,
+      "memoryBytes": 2359296
+    },
+    {
+      "id": "development-records",
+      "rows": 96,
+      "queries": 352,
+      "elapsedMs": 484.2889960000002,
+      "preparationMs": 25.801846999999725,
+      "memoryBytes": 2031616
+    },
+    {
+      "id": "development-challenge-0",
+      "rows": 7,
+      "queries": 29,
+      "elapsedMs": 8.014282000000094,
+      "preparationMs": 4.125821000000542,
+      "memoryBytes": 1179648
+    },
+    {
+      "id": "development-challenge-1",
+      "rows": 7,
+      "queries": 29,
+      "elapsedMs": 11.251960999999937,
+      "preparationMs": 3.3136999999996988,
+      "memoryBytes": 1179648
+    },
+    {
+      "id": "development-challenge-2",
+      "rows": 7,
+      "queries": 29,
+      "elapsedMs": 7.86879399999998,
+      "preparationMs": 3.1451429999997345,
+      "memoryBytes": 1179648
+    },
+    {
+      "id": "development-challenge-3",
+      "rows": 7,
+      "queries": 29,
+      "elapsedMs": 28.983339000000342,
+      "preparationMs": 4.464386999999988,
+      "memoryBytes": 1179648
+    },
+    {
+      "id": "development-challenge-4",
+      "rows": 7,
+      "queries": 32,
+      "elapsedMs": 7.180339999999887,
+      "preparationMs": 2.9200659999996788,
+      "memoryBytes": 1179648
+    },
+    {
+      "id": "development-challenge-5",
+      "rows": 7,
+      "queries": 29,
+      "elapsedMs": 7.868223000000398,
+      "preparationMs": 3.0272600000007515,
+      "memoryBytes": 1179648
+    },
+    {
+      "id": "development-challenge-6",
+      "rows": 7,
+      "queries": 32,
+      "elapsedMs": 7.504815000000235,
+      "preparationMs": 3.117742000000362,
+      "memoryBytes": 1179648
+    },
+    {
+      "id": "development-challenge-7",
+      "rows": 7,
+      "queries": 32,
+      "elapsedMs": 7.570071999999527,
+      "preparationMs": 2.9032360000001063,
+      "memoryBytes": 1179648
+    },
+    {
+      "id": "development-challenge-8",
+      "rows": 7,
+      "queries": 32,
+      "elapsedMs": 13.093674000000647,
+      "preparationMs": 4.883335999999872,
+      "memoryBytes": 1179648
+    },
+    {
+      "id": "development-challenge-9",
+      "rows": 7,
+      "queries": 32,
+      "elapsedMs": 7.240828999999394,
+      "preparationMs": 3.7327040000000125,
+      "memoryBytes": 1179648
+    },
+    {
+      "id": "development-challenge-10",
+      "rows": 7,
+      "queries": 32,
+      "elapsedMs": 10.448530000000574,
+      "preparationMs": 3.5801060000003417,
+      "memoryBytes": 1179648
+    },
+    {
+      "id": "development-challenge-11",
+      "rows": 7,
+      "queries": 32,
+      "elapsedMs": 12.33965100000023,
+      "preparationMs": 3.4504720000004454,
+      "memoryBytes": 1179648
+    }
+  ],
+  "elapsedMs": 5900.621902
+}

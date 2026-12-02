@@ -1,0 +1,1302 @@
+{
+  "version": 1,
+  "date": "2026-11-27T13:20:33.878Z",
+  "runtime": "v24.22.3",
+  "split": "development",
+  "size": 20000,
+  "selection": "First twelve mixed-list cases per category plus one absent case per category, and six predefined hard-condition kinds per challenge family. Selection never uses results.",
+  "fixtureHash": "b9687a8ea3ac295389dfea969d48c461fc472cc333d93802059b6ce8684c1c48",
+  "wasmHash": "6672df169ec6cfa3249e7eb887951377bc8002be1ad1cbf8c06701cc391f99e5",
+  "preparationMs": 1423.589286,
+  "memoryBytes": 48234496,
+  "metadata": {
+    "name": "Unified Rust/WASM",
+    "nearfindVersion": "0.5.1",
+    "strategy": "shared-prefix trie",
+    "preparationTimings": {
+      "fuzzyPreparationMs": 1230.796252,
+      "sourceMs": 0,
+      "moduleCompileMs": 0.7994380000000092,
+      "instantiateMs": 0.18586499999992157,
+      "catalogUploadMs": 68.58388200000013,
+      "totalMs": 1302.5782020000001
+    },
+    "memory": {
+      "wasmCommittedBytes": 48234496,
+      "retainedJsTypedArrayBytes": 349784,
+      "nearfindNativeBytes": 37111223,
+      "unifiedDataBytes": 2994576,
+      "queryWorkspaceBytes": 1342760,
+      "bridgeBufferBytes": 443996,
+      "note": "WASM committed bytes are a high-water allocation, not live heap. Native and typed-array counters exclude JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation."
+    },
+    "fuzzyValues": 18328,
+    "executionBoundary": "Shared JS syntax/Unicode/cost preparation; one native whole-query execution; one final result copy",
+    "noResultCap": true,
+    "version": "0.1.0",
+    "engine": "Rust/WASM",
+    "memoryMode": "fast",
+    "documents": 20000,
+    "searchableValues": 20000,
+    "layout": "mixed",
+    "preparationMs": 1423.343659,
+    "documentPrepareMs": 120.14989000000003
+  },
+  "elapsedMs": 8018.620458000001,
+  "summary": {
+    "count": 156,
+    "retrievalQueries": 144,
+    "targetRecall": 1,
+    "anyTargetRecall": 1,
+    "top1": 0.9930555555555556,
+    "top5": 1,
+    "mrr": 0.9965277777777778,
+    "noAnswerQueries": 12,
+    "noAnswerRejection": 0.75,
+    "exclusionQueries": 50,
+    "intendedExclusion": 1,
+    "protectedQueries": 50,
+    "protectedRetention": 1,
+    "falseExclusionRate": 0,
+    "completeQueryProtectedRetention": 1,
+    "meanReturned": 9.51923076923077,
+    "invalidQueries": 0
+  },
+  "challengeSummary": {
+    "count": 71,
+    "retrievalQueries": 48,
+    "targetRecall": 0.7222222222222222,
+    "anyTargetRecall": 0.7916666666666666,
+    "top1": 0.7291666666666666,
+    "top5": 0.7916666666666666,
+    "mrr": 0.7604166666666666,
+    "noAnswerQueries": 0,
+    "noAnswerRejection": null,
+    "exclusionQueries": 35,
+    "intendedExclusion": 1,
+    "protectedQueries": 35,
+    "protectedRetention": 0.7714285714285715,
+    "falseExclusionRate": 0.22857142857142856,
+    "completeQueryProtectedRetention": 0.7714285714285715,
+    "meanReturned": 6466.802816901409,
+    "invalidQueries": 0
+  },
+  "byCategory": {
+    "addresses": {
+      "count": 13,
+      "retrievalQueries": 12,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 1,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 4,
+      "intendedExclusion": 1,
+      "protectedQueries": 4,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 0.9230769230769231,
+      "invalidQueries": 0
+    },
+    "codes": {
+      "count": 13,
+      "retrievalQueries": 12,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 1,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 6,
+      "intendedExclusion": 1,
+      "protectedQueries": 6,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 0.9230769230769231,
+      "invalidQueries": 0
+    },
+    "dates": {
+      "count": 13,
+      "retrievalQueries": 12,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 1,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 4,
+      "intendedExclusion": 1,
+      "protectedQueries": 4,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 0.9230769230769231,
+      "invalidQueries": 0
+    },
+    "emails": {
+      "count": 13,
+      "retrievalQueries": 12,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 1,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 4,
+      "intendedExclusion": 1,
+      "protectedQueries": 4,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 1,
+      "invalidQueries": 0
+    },
+    "files": {
+      "count": 13,
+      "retrievalQueries": 12,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 1,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 4,
+      "intendedExclusion": 1,
+      "protectedQueries": 4,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 0.9230769230769231,
+      "invalidQueries": 0
+    },
+    "names": {
+      "count": 13,
+      "retrievalQueries": 12,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 0.9166666666666666,
+      "top5": 1,
+      "mrr": 0.9583333333333334,
+      "noAnswerQueries": 1,
+      "noAnswerRejection": 0,
+      "exclusionQueries": 4,
+      "intendedExclusion": 1,
+      "protectedQueries": 4,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 1.2307692307692308,
+      "invalidQueries": 0
+    },
+    "numbers": {
+      "count": 13,
+      "retrievalQueries": 12,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 1,
+      "noAnswerRejection": 0,
+      "exclusionQueries": 4,
+      "intendedExclusion": 1,
+      "protectedQueries": 4,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 1.3846153846153846,
+      "invalidQueries": 0
+    },
+    "organizations": {
+      "count": 13,
+      "retrievalQueries": 12,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 1,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 4,
+      "intendedExclusion": 1,
+      "protectedQueries": 4,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 95.15384615384616,
+      "invalidQueries": 0
+    },
+    "phones": {
+      "count": 13,
+      "retrievalQueries": 12,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 1,
+      "noAnswerRejection": 0,
+      "exclusionQueries": 4,
+      "intendedExclusion": 1,
+      "protectedQueries": 4,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 1,
+      "invalidQueries": 0
+    },
+    "phrases": {
+      "count": 13,
+      "retrievalQueries": 12,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 1,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 4,
+      "intendedExclusion": 1,
+      "protectedQueries": 4,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 1.1538461538461537,
+      "invalidQueries": 0
+    },
+    "products": {
+      "count": 13,
+      "retrievalQueries": 12,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 1,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 4,
+      "intendedExclusion": 1,
+      "protectedQueries": 4,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 8.615384615384615,
+      "invalidQueries": 0
+    },
+    "urls": {
+      "count": 13,
+      "retrievalQueries": 12,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 1,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 4,
+      "intendedExclusion": 1,
+      "protectedQueries": 4,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 1,
+      "invalidQueries": 0
+    }
+  },
+  "byKind": {
+    "declared-no-answer": {
+      "count": 12,
+      "retrievalQueries": 0,
+      "targetRecall": null,
+      "anyTargetRecall": null,
+      "top1": null,
+      "top5": null,
+      "mrr": null,
+      "noAnswerQueries": 12,
+      "noAnswerRejection": 0.75,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 0.25,
+      "invalidQueries": 0
+    },
+    "long-chain": {
+      "count": 12,
+      "retrievalQueries": 12,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 2,
+      "invalidQueries": 0
+    },
+    "phrase-affix": {
+      "count": 12,
+      "retrievalQueries": 12,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 4,
+      "invalidQueries": 0
+    },
+    "positive-with-exclusion": {
+      "count": 50,
+      "retrievalQueries": 50,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 50,
+      "intendedExclusion": 1,
+      "protectedQueries": 50,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 9.84,
+      "invalidQueries": 0
+    },
+    "reordered-phrase": {
+      "count": 12,
+      "retrievalQueries": 12,
+      "targetRecall": 0.08333333333333333,
+      "anyTargetRecall": 0.16666666666666666,
+      "top1": 0.16666666666666666,
+      "top5": 0.16666666666666666,
+      "mrr": 0.16666666666666666,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 0.8333333333333334,
+      "invalidQueries": 0
+    },
+    "retrieval": {
+      "count": 94,
+      "retrievalQueries": 94,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 0.9893617021276596,
+      "top5": 1,
+      "mrr": 0.9946808510638298,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 10.53191489361702,
+      "invalidQueries": 0
+    },
+    "short-negative": {
+      "count": 23,
+      "retrievalQueries": 0,
+      "targetRecall": null,
+      "anyTargetRecall": null,
+      "top1": null,
+      "top5": null,
+      "mrr": null,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 23,
+      "intendedExclusion": 1,
+      "protectedQueries": 23,
+      "protectedRetention": 0.8260869565217391,
+      "falseExclusionRate": 0.17391304347826086,
+      "completeQueryProtectedRetention": 0.8260869565217391,
+      "meanReturned": 19936.391304347828,
+      "invalidQueries": 0
+    },
+    "short-positive-with-exclusion": {
+      "count": 12,
+      "retrievalQueries": 12,
+      "targetRecall": 0.8055555555555555,
+      "anyTargetRecall": 1,
+      "top1": 0.75,
+      "top5": 1,
+      "mrr": 0.875,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 12,
+      "intendedExclusion": 1,
+      "protectedQueries": 12,
+      "protectedRetention": 0.6666666666666666,
+      "falseExclusionRate": 0.3333333333333333,
+      "completeQueryProtectedRetention": 0.6666666666666666,
+      "meanReturned": 43.666666666666664,
+      "invalidQueries": 0
+    }
+  },
+  "failures": [
+    {
+      "id": "development-names-0-missing",
+      "category": "names",
+      "language": "id",
+      "typo": "absent-value",
+      "family": "development-names-0",
+      "query": "quartz observatory 2xq6zte",
+      "expectedIds": [],
+      "kind": "declared-no-answer",
+      "modes": [
+        "nearfind",
+        "logical",
+        "combined"
+      ],
+      "mode": "combined",
+      "layout": "mixed-large",
+      "status": "valid",
+      "returnedIds": [
+        "development-files-4-absent-distractor"
+      ],
+      "timings": {
+        "queryPrepareMs": 0.8390480000002754,
+        "nativeMs": 60.77111799999966,
+        "copyMs": 0.01825700000017605,
+        "totalMs": 61.62842300000011,
+        "compileMs": 0.05721700000003693,
+        "filterMs": 0.0058779999999387655,
+        "endToEndMs": 61.70615399999997
+      },
+      "returnedCount": 1
+    },
+    {
+      "id": "development-phones-0-missing",
+      "category": "phones",
+      "language": "id",
+      "typo": "absent-value",
+      "family": "development-phones-0",
+      "query": "+81 93 774275994",
+      "expectedIds": [],
+      "kind": "declared-no-answer",
+      "modes": [
+        "nearfind",
+        "logical",
+        "combined"
+      ],
+      "mode": "combined",
+      "layout": "mixed-large",
+      "status": "valid",
+      "returnedIds": [
+        "development-phones-5-absent-distractor"
+      ],
+      "timings": {
+        "queryPrepareMs": 0.8553610000003573,
+        "nativeMs": 24.75984699999981,
+        "copyMs": 0.01330599999982951,
+        "totalMs": 25.628513999999996,
+        "compileMs": 0.049442999999882886,
+        "filterMs": 0.004983999999694788,
+        "endToEndMs": 25.70649400000002
+      },
+      "returnedCount": 1
+    },
+    {
+      "id": "development-numbers-0-missing",
+      "category": "numbers",
+      "language": "id",
+      "typo": "absent-value",
+      "family": "development-numbers-0",
+      "query": "CHF 965396.73",
+      "expectedIds": [],
+      "kind": "declared-no-answer",
+      "modes": [
+        "nearfind",
+        "logical",
+        "combined"
+      ],
+      "mode": "combined",
+      "layout": "mixed-large",
+      "status": "valid",
+      "returnedIds": [
+        "development-numbers-1-absent-distractor"
+      ],
+      "timings": {
+        "queryPrepareMs": 1.058712000000014,
+        "nativeMs": 17.093973000000005,
+        "copyMs": 0.01324300000032963,
+        "totalMs": 18.16592800000035,
+        "compileMs": 0.04570800000055897,
+        "filterMs": 0.002060999999230262,
+        "endToEndMs": 18.228871000000254
+      },
+      "returnedCount": 1
+    },
+    {
+      "id": "development-challenge-0-6",
+      "family": "development-challenge-0",
+      "category": "products",
+      "language": "authored-neighbors",
+      "query": "NOT beev",
+      "typo": "substitution",
+      "kind": "short-negative",
+      "negativeQuery": "beev",
+      "blockedIds": [
+        "development-challenge-0-a0",
+        "development-challenge-0-a1",
+        "development-challenge-0-d0"
+      ],
+      "protectedIds": [
+        "development-challenge-0-b0",
+        "development-challenge-0-b1"
+      ],
+      "modes": [
+        "logical",
+        "combined"
+      ],
+      "challenge": true,
+      "mode": "combined",
+      "layout": "mixed-large",
+      "status": "valid",
+      "returnedIds": [
+        "development-products-0",
+        "development-products-0-neighbor",
+        "development-products-0-absent-distractor",
+        "development-products-1",
+        "development-products-1-neighbor",
+        "development-products-1-absent-distractor",
+        "development-products-2",
+        "development-products-2-neighbor",
+        "development-products-2-absent-distractor",
+        "development-products-3"
+      ],
+      "timings": {
+        "queryPrepareMs": 1.467149000000063,
+        "nativeMs": 8.09440899999936,
+        "copyMs": 0.2816350000002785,
+        "totalMs": 9.843192999999701,
+        "compileMs": 0.08382199999959994,
+        "filterMs": 0.0024900000007619383,
+        "endToEndMs": 10.800600999999915
+      },
+      "returnedCount": 19995
+    },
+    {
+      "id": "development-challenge-0-7",
+      "family": "development-challenge-0",
+      "category": "products",
+      "language": "authored-neighbors",
+      "query": "seasoning NOT beev",
+      "expectedIds": [
+        "development-challenge-0-b0",
+        "development-challenge-0-b1",
+        "development-challenge-0-c1"
+      ],
+      "typo": "substitution",
+      "kind": "short-positive-with-exclusion",
+      "negativeQuery": "beev",
+      "blockedIds": [
+        "development-challenge-0-a0",
+        "development-challenge-0-a1"
+      ],
+      "protectedIds": [
+        "development-challenge-0-b0",
+        "development-challenge-0-b1"
+      ],
+      "modes": [
+        "logical",
+        "combined"
+      ],
+      "challenge": true,
+      "mode": "combined",
+      "layout": "mixed-large",
+      "status": "valid",
+      "returnedIds": [
+        "p-crossfield:description",
+        "development-challenge-0-c1",
+        "p-fragment:description",
+        "p-cheese-smoked:description",
+        "p-bbq-spicy:description",
+        "p-cheese-creamy:description",
+        "p-bbq-mild:description",
+        "p-cheese-bbq:description",
+        "row-000001:description",
+        "row-000004:description"
+      ],
+      "timings": {
+        "queryPrepareMs": 1.8491869999998016,
+        "nativeMs": 20.79840299999978,
+        "copyMs": 0.008466000000225904,
+        "totalMs": 22.656055999999808,
+        "compileMs": 0.08241399999951682,
+        "filterMs": 0.002395999999862397,
+        "endToEndMs": 22.780405999999857
+      },
+      "returnedCount": 104
+    },
+    {
+      "id": "development-challenge-0-28",
+      "family": "development-challenge-0",
+      "category": "products",
+      "language": "authored-neighbors",
+      "query": "seasoning beef",
+      "expectedIds": [
+        "development-challenge-0-a0",
+        "development-challenge-0-a1"
+      ],
+      "typo": "word-order",
+      "kind": "reordered-phrase",
+      "modes": [
+        "logical",
+        "combined"
+      ],
+      "challenge": true,
+      "mode": "combined",
+      "layout": "mixed-large",
+      "status": "valid",
+      "returnedIds": [
+        "development-challenge-0-b1"
+      ],
+      "timings": {
+        "queryPrepareMs": 1.0761839999995573,
+        "nativeMs": 19.980514000000767,
+        "copyMs": 0.013321999999789114,
+        "totalMs": 21.070020000000113,
+        "compileMs": 0.06242699999984325,
+        "filterMs": 0.002664000000550004,
+        "endToEndMs": 21.1526130000002
+      },
+      "returnedCount": 1
+    },
+    {
+      "id": "development-challenge-1-6",
+      "family": "development-challenge-1",
+      "category": "products",
+      "language": "authored-neighbors",
+      "query": "NOT bream",
+      "typo": "substitution",
+      "kind": "short-negative",
+      "negativeQuery": "bream",
+      "blockedIds": [
+        "development-challenge-1-a0",
+        "development-challenge-1-a1",
+        "development-challenge-1-d0"
+      ],
+      "protectedIds": [
+        "development-challenge-1-b0",
+        "development-challenge-1-b1"
+      ],
+      "modes": [
+        "logical",
+        "combined"
+      ],
+      "challenge": true,
+      "mode": "combined",
+      "layout": "mixed-large",
+      "status": "valid",
+      "returnedIds": [
+        "development-products-0",
+        "development-products-0-neighbor",
+        "development-products-0-absent-distractor",
+        "development-products-1",
+        "development-products-1-neighbor",
+        "development-products-1-absent-distractor",
+        "development-products-2",
+        "development-products-2-neighbor",
+        "development-products-2-absent-distractor",
+        "development-products-3"
+      ],
+      "timings": {
+        "queryPrepareMs": 1.0016390000000683,
+        "nativeMs": 7.786557999999786,
+        "copyMs": 0.2801129999998011,
+        "totalMs": 9.068309999999656,
+        "compileMs": 0.07881900000029418,
+        "filterMs": 0.0019629999997050618,
+        "endToEndMs": 10.005785999999716
+      },
+      "returnedCount": 19925
+    },
+    {
+      "id": "development-challenge-1-7",
+      "family": "development-challenge-1",
+      "category": "products",
+      "language": "authored-neighbors",
+      "query": "powder NOT bream",
+      "expectedIds": [
+        "development-challenge-1-b0",
+        "development-challenge-1-b1",
+        "development-challenge-1-c0",
+        "development-challenge-1-c1"
+      ],
+      "typo": "substitution",
+      "kind": "short-positive-with-exclusion",
+      "negativeQuery": "bream",
+      "blockedIds": [
+        "development-challenge-1-a0",
+        "development-challenge-1-a1"
+      ],
+      "protectedIds": [
+        "development-challenge-1-b0",
+        "development-challenge-1-b1"
+      ],
+      "modes": [
+        "logical",
+        "combined"
+      ],
+      "challenge": true,
+      "mode": "combined",
+      "layout": "mixed-large",
+      "status": "valid",
+      "returnedIds": [
+        "development-challenge-1-c1",
+        "development-challenge-3-c1",
+        "p-onion:description",
+        "development-challenge-0-c0",
+        "development-challenge-1-c0",
+        "development-challenge-2-c0",
+        "development-challenge-3-a0",
+        "development-challenge-3-a1",
+        "development-challenge-3-b0",
+        "development-challenge-3-b1"
+      ],
+      "timings": {
+        "queryPrepareMs": 1.7424689999998009,
+        "nativeMs": 17.97649100000035,
+        "copyMs": 0.010648999999830266,
+        "totalMs": 19.729608999999982,
+        "compileMs": 0.3227679999999964,
+        "filterMs": 0.0020530000001599547,
+        "endToEndMs": 20.104793999999856
+      },
+      "returnedCount": 99
+    },
+    {
+      "id": "development-challenge-1-28",
+      "family": "development-challenge-1",
+      "category": "products",
+      "language": "authored-neighbors",
+      "query": "powder cream",
+      "expectedIds": [
+        "development-challenge-1-a0",
+        "development-challenge-1-a1"
+      ],
+      "typo": "word-order",
+      "kind": "reordered-phrase",
+      "modes": [
+        "logical",
+        "combined"
+      ],
+      "challenge": true,
+      "mode": "combined",
+      "layout": "mixed-large",
+      "status": "valid",
+      "returnedIds": [
+        "development-challenge-1-b1"
+      ],
+      "timings": {
+        "queryPrepareMs": 1.1518949999999677,
+        "nativeMs": 28.325168000000303,
+        "copyMs": 0.01313199999913195,
+        "totalMs": 29.490194999999403,
+        "compileMs": 0.06529600000067148,
+        "filterMs": 0.0018109999991793302,
+        "endToEndMs": 29.573186000000533
+      },
+      "returnedCount": 1
+    },
+    {
+      "id": "development-challenge-2-28",
+      "family": "development-challenge-2",
+      "category": "products",
+      "language": "authored-neighbors",
+      "query": "sauce pork",
+      "expectedIds": [
+        "development-challenge-2-a0",
+        "development-challenge-2-a1"
+      ],
+      "typo": "word-order",
+      "kind": "reordered-phrase",
+      "modes": [
+        "logical",
+        "combined"
+      ],
+      "challenge": true,
+      "mode": "combined",
+      "layout": "mixed-large",
+      "status": "valid",
+      "returnedIds": [
+        "development-challenge-2-b0",
+        "development-challenge-2-b1"
+      ],
+      "timings": {
+        "queryPrepareMs": 1.1682270000001154,
+        "nativeMs": 23.082077999999456,
+        "copyMs": 0.013972000000649132,
+        "totalMs": 24.26427700000022,
+        "compileMs": 0.0630300000002535,
+        "filterMs": 0.0022799999997005216,
+        "endToEndMs": 24.347139999999854
+      },
+      "returnedCount": 2
+    },
+    {
+      "id": "development-challenge-3-6",
+      "family": "development-challenge-3",
+      "category": "products",
+      "language": "authored-neighbors",
+      "query": "NOT iilk",
+      "typo": "substitution",
+      "kind": "short-negative",
+      "negativeQuery": "iilk",
+      "blockedIds": [
+        "development-challenge-3-a0",
+        "development-challenge-3-a1",
+        "development-challenge-3-d0"
+      ],
+      "protectedIds": [
+        "development-challenge-3-b0",
+        "development-challenge-3-b1"
+      ],
+      "modes": [
+        "logical",
+        "combined"
+      ],
+      "challenge": true,
+      "mode": "combined",
+      "layout": "mixed-large",
+      "status": "valid",
+      "returnedIds": [
+        "development-products-0",
+        "development-products-0-neighbor",
+        "development-products-0-absent-distractor",
+        "development-products-1",
+        "development-products-1-neighbor",
+        "development-products-1-absent-distractor",
+        "development-products-2",
+        "development-products-2-neighbor",
+        "development-products-2-absent-distractor",
+        "development-products-3"
+      ],
+      "timings": {
+        "queryPrepareMs": 1.3236559999995734,
+        "nativeMs": 6.988807000000634,
+        "copyMs": 0.2580279999992854,
+        "totalMs": 8.570490999999492,
+        "compileMs": 0.08481699999992998,
+        "filterMs": 0.0026569999999992433,
+        "endToEndMs": 9.588248000000021
+      },
+      "returnedCount": 19995
+    },
+    {
+      "id": "development-challenge-3-7",
+      "family": "development-challenge-3",
+      "category": "products",
+      "language": "authored-neighbors",
+      "query": "powder NOT iilk",
+      "expectedIds": [
+        "development-challenge-3-b0",
+        "development-challenge-3-b1",
+        "development-challenge-3-c0",
+        "development-challenge-3-c1"
+      ],
+      "typo": "substitution",
+      "kind": "short-positive-with-exclusion",
+      "negativeQuery": "iilk",
+      "blockedIds": [
+        "development-challenge-3-a0",
+        "development-challenge-3-a1"
+      ],
+      "protectedIds": [
+        "development-challenge-3-b0",
+        "development-challenge-3-b1"
+      ],
+      "modes": [
+        "logical",
+        "combined"
+      ],
+      "challenge": true,
+      "mode": "combined",
+      "layout": "mixed-large",
+      "status": "valid",
+      "returnedIds": [
+        "development-challenge-1-c1",
+        "development-challenge-3-c1",
+        "p-onion:description",
+        "development-challenge-0-c0",
+        "development-challenge-1-a0",
+        "development-challenge-1-a1",
+        "development-challenge-1-b0",
+        "development-challenge-1-b1",
+        "development-challenge-1-c0",
+        "development-challenge-2-c0"
+      ],
+      "timings": {
+        "queryPrepareMs": 1.6040429999993648,
+        "nativeMs": 14.163323000000673,
+        "copyMs": 0.007499999999708962,
+        "totalMs": 15.774865999999747,
+        "compileMs": 0.08600200000000768,
+        "filterMs": 0.0017930000003616442,
+        "endToEndMs": 15.897234000000026
+      },
+      "returnedCount": 115
+    },
+    {
+      "id": "development-challenge-3-28",
+      "family": "development-challenge-3",
+      "category": "products",
+      "language": "authored-neighbors",
+      "query": "powder milk",
+      "expectedIds": [
+        "development-challenge-3-a0",
+        "development-challenge-3-a1"
+      ],
+      "typo": "word-order",
+      "kind": "reordered-phrase",
+      "modes": [
+        "logical",
+        "combined"
+      ],
+      "challenge": true,
+      "mode": "combined",
+      "layout": "mixed-large",
+      "status": "valid",
+      "returnedIds": [
+        "row-000694:description"
+      ],
+      "timings": {
+        "queryPrepareMs": 1.2280299999993076,
+        "nativeMs": 15.669134000000668,
+        "copyMs": 0.012611000000106287,
+        "totalMs": 16.90977500000008,
+        "compileMs": 0.0656330000001617,
+        "filterMs": 0.0021070000002509914,
+        "endToEndMs": 16.992183000000296
+      },
+      "returnedCount": 1
+    },
+    {
+      "id": "development-challenge-4-31",
+      "family": "development-challenge-4",
+      "category": "products",
+      "language": "authored-neighbors",
+      "query": "flour rice",
+      "expectedIds": [
+        "development-challenge-4-a0",
+        "development-challenge-4-a1"
+      ],
+      "typo": "word-order",
+      "kind": "reordered-phrase",
+      "modes": [
+        "logical",
+        "combined"
+      ],
+      "challenge": true,
+      "mode": "combined",
+      "layout": "mixed-large",
+      "status": "valid",
+      "returnedIds": [
+        "development-challenge-4-b1"
+      ],
+      "timings": {
+        "queryPrepareMs": 1.092106000000058,
+        "nativeMs": 25.9624960000001,
+        "copyMs": 0.015438999999787484,
+        "totalMs": 27.070040999999947,
+        "compileMs": 0.06560499999977765,
+        "filterMs": 0.0021900000001551234,
+        "endToEndMs": 27.152914999999666
+      },
+      "returnedCount": 1
+    },
+    {
+      "id": "development-challenge-5-9",
+      "family": "development-challenge-5",
+      "category": "products",
+      "language": "authored-neighbors",
+      "query": "NOT lixe",
+      "typo": "substitution",
+      "kind": "short-negative",
+      "negativeQuery": "lixe",
+      "blockedIds": [
+        "development-challenge-5-a0",
+        "development-challenge-5-a1",
+        "development-challenge-5-d0"
+      ],
+      "protectedIds": [
+        "development-challenge-5-b0",
+        "development-challenge-5-b1"
+      ],
+      "modes": [
+        "logical",
+        "combined"
+      ],
+      "challenge": true,
+      "mode": "combined",
+      "layout": "mixed-large",
+      "status": "valid",
+      "returnedIds": [
+        "development-products-0",
+        "development-products-0-neighbor",
+        "development-products-0-absent-distractor",
+        "development-products-1",
+        "development-products-1-neighbor",
+        "development-products-1-absent-distractor",
+        "development-products-2",
+        "development-products-2-neighbor",
+        "development-products-2-absent-distractor",
+        "development-products-3"
+      ],
+      "timings": {
+        "queryPrepareMs": 1.6854030000004059,
+        "nativeMs": 10.624150999999983,
+        "copyMs": 0.2973499999998239,
+        "totalMs": 12.606904000000213,
+        "compileMs": 0.08067399999981717,
+        "filterMs": 0.002126000000316708,
+        "endToEndMs": 13.596669999999904
+      },
+      "returnedCount": 19860
+    },
+    {
+      "id": "development-challenge-5-10",
+      "family": "development-challenge-5",
+      "category": "products",
+      "language": "authored-neighbors",
+      "query": "extract NOT lixe",
+      "expectedIds": [
+        "development-challenge-5-b0",
+        "development-challenge-5-b1",
+        "development-challenge-5-c1"
+      ],
+      "typo": "substitution",
+      "kind": "short-positive-with-exclusion",
+      "negativeQuery": "lixe",
+      "blockedIds": [
+        "development-challenge-5-a0",
+        "development-challenge-5-a1"
+      ],
+      "protectedIds": [
+        "development-challenge-5-b0",
+        "development-challenge-5-b1"
+      ],
+      "modes": [
+        "logical",
+        "combined"
+      ],
+      "challenge": true,
+      "mode": "combined",
+      "layout": "mixed-large",
+      "status": "valid",
+      "returnedIds": [
+        "development-challenge-5-c1"
+      ],
+      "timings": {
+        "queryPrepareMs": 2.8622379999997065,
+        "nativeMs": 15.97793400000046,
+        "copyMs": 0.006830000000263681,
+        "totalMs": 18.84700200000043,
+        "compileMs": 0.08909099999982573,
+        "filterMs": 0.0023940000000948203,
+        "endToEndMs": 18.950211999999738
+      },
+      "returnedCount": 1
+    },
+    {
+      "id": "development-challenge-6-31",
+      "family": "development-challenge-6",
+      "category": "products",
+      "language": "authored-neighbors",
+      "query": "blend mild",
+      "expectedIds": [
+        "development-challenge-6-a0",
+        "development-challenge-6-a1"
+      ],
+      "typo": "word-order",
+      "kind": "reordered-phrase",
+      "modes": [
+        "logical",
+        "combined"
+      ],
+      "challenge": true,
+      "mode": "combined",
+      "layout": "mixed-large",
+      "status": "valid",
+      "returnedIds": [],
+      "timings": {
+        "queryPrepareMs": 1.1242759999995542,
+        "nativeMs": 10.985929999999826,
+        "copyMs": 0.011563000000023749,
+        "totalMs": 12.121768999999404,
+        "compileMs": 0.06271300000025803,
+        "filterMs": 0.002126999999745749,
+        "endToEndMs": 12.19921500000055
+      },
+      "returnedCount": 0
+    },
+    {
+      "id": "development-challenge-7-31",
+      "family": "development-challenge-7",
+      "category": "products",
+      "language": "authored-neighbors",
+      "query": "salt garlic",
+      "expectedIds": [
+        "development-challenge-7-a0",
+        "development-challenge-7-a1"
+      ],
+      "typo": "word-order",
+      "kind": "reordered-phrase",
+      "modes": [
+        "logical",
+        "combined"
+      ],
+      "challenge": true,
+      "mode": "combined",
+      "layout": "mixed-large",
+      "status": "valid",
+      "returnedIds": [
+        "development-challenge-7-c1"
+      ],
+      "timings": {
+        "queryPrepareMs": 1.3821889999999257,
+        "nativeMs": 15.807797000000392,
+        "copyMs": 0.011195999999472406,
+        "totalMs": 17.20118199999979,
+        "compileMs": 0.06448999999975058,
+        "filterMs": 0.0023620000001756125,
+        "endToEndMs": 17.28213599999981
+      },
+      "returnedCount": 1
+    },
+    {
+      "id": "development-challenge-8-31",
+      "family": "development-challenge-8",
+      "category": "products",
+      "language": "authored-neighbors",
+      "query": "mix cumin",
+      "expectedIds": [
+        "development-challenge-8-a0",
+        "development-challenge-8-a1"
+      ],
+      "typo": "word-order",
+      "kind": "reordered-phrase",
+      "modes": [
+        "logical",
+        "combined"
+      ],
+      "challenge": true,
+      "mode": "combined",
+      "layout": "mixed-large",
+      "status": "valid",
+      "returnedIds": [],
+      "timings": {
+        "queryPrepareMs": 1.178157999999712,
+        "nativeMs": 12.310508000000482,
+        "copyMs": 0.011749000000236265,
+        "totalMs": 13.50041500000043,
+        "compileMs": 0.06428599999981088,
+        "filterMs": 0.002112000000124681,
+        "endToEndMs": 13.578394000000117
+      },
+      "returnedCount": 0
+    },
+    {
+      "id": "development-challenge-9-31",
+      "family": "development-challenge-9",
+      "category": "products",
+      "language": "authored-neighbors",
+      "query": "paste basil",
+      "expectedIds": [
+        "development-challenge-9-a0",
+        "development-challenge-9-a1"
+      ],
+      "typo": "word-order",
+      "kind": "reordered-phrase",
+      "modes": [
+        "logical",
+        "combined"
+      ],
+      "challenge": true,
+      "mode": "combined",
+      "layout": "mixed-large",
+      "status": "valid",
+      "returnedIds": [],
+      "timings": {
+        "queryPrepareMs": 1.2513340000004973,
+        "nativeMs": 24.6912999999995,
+        "copyMs": 0.012115000000449072,
+        "totalMs": 25.954749000000447,
+        "compileMs": 0.08016499999939697,
+        "filterMs": 0.0022470000003522728,
+        "endToEndMs": 26.056931000000077
+      },
+      "returnedCount": 0
+    },
+    {
+      "id": "development-challenge-11-31",
+      "family": "development-challenge-11",
+      "category": "names",
+      "language": "authored-neighbors",
+      "query": "employee Anaïs",
+      "expectedIds": [
+        "development-challenge-11-a0",
+        "development-challenge-11-a1"
+      ],
+      "typo": "word-order",
+      "kind": "reordered-phrase",
+      "modes": [
+        "logical",
+        "combined"
+      ],
+      "challenge": true,
+      "mode": "combined",
+      "layout": "mixed-large",
+      "status": "valid",
+      "returnedIds": [
+        "development-challenge-11-b1"
+      ],
+      "timings": {
+        "queryPrepareMs": 1.6369340000001102,
+        "nativeMs": 20.140456999999515,
+        "copyMs": 0.01286199999958626,
+        "totalMs": 21.79025299999921,
+        "compileMs": 0.0648139999993873,
+        "filterMs": 0.002171000000089407,
+        "endToEndMs": 21.872386000000915
+      },
+      "returnedCount": 1
+    }
+  ],
+  "scorerSourceHash": "b61ad4eb02be53e5f916c3041ede9ce3b6ac8169fafbd3434a29a5a2545f49d3",
+  "scorerVersion": "0.5.1",
+  "provenanceNote": "Before-run process imported the original Nearfind0.5.1 JavaScript preparation module before production edits; original source retained at tests/baseline/nearfind-v051.js. WASM hash alone cannot reproduce route preparation."
+}

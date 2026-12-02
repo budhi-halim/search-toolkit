@@ -1,0 +1,41 @@
+{
+  "name": "@budhi-halim/search-toolkit",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js",
+    "./client": "./src/client.js",
+    "./scheduler": "./src/scheduler.js",
+    "./search.wasm": "./prebuilt/search.wasm"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "build": "node scripts/build.mjs",
+    "build:wasm": "node scripts/build-wasm.mjs",
+    "evaluate": "node scripts/evaluate.mjs",
+    "benchmark": "node scripts/benchmark.mjs",
+    "verify": "node scripts/verify.mjs",
+    "preview": "node scripts/preview.mjs",
+    "test:python": "python3 -m unittest discover -s python/tests"
+  },
+  "description": "Typo-aware, logical and combined search with a shared Rust/WebAssembly engine.",
+  "license": "MIT",
+  "sideEffects": false,
+  "engines": {
+    "node": ">=22"
+  },
+  "files": [
+    "src",
+    "prebuilt",
+    "docs",
+    "rust",
+    "README.md",
+    "LICENSE",
+    "NOTICE.txt"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/budhi-halim/search-toolkit.git"
+  }
+}

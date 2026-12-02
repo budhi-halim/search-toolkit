@@ -1,0 +1,6446 @@
+{
+  "version": 2,
+  "date": "2026-11-27T14:44:55.219Z",
+  "label": "candidate",
+  "split": "holdout",
+  "large": true,
+  "engineRoot": "/workspace/sites/unified-search-lab",
+  "sourceHashes": {
+    "src/core.js": "abcaaf06ba940ddd29947626d359b9e4e76f8fab6cb6c583285189720db1891b",
+    "src/vendor/nearfind.js": "6566c0a3e87467eb8f3d394df4203ef7f3dd067241199f630072491aaed4d992",
+    "src/query.js": "89e057f787257ca899ad10a0f5b9e27d918b4fdd501946d4adc5112932952ee3",
+    "src/index.js": "ff148622726c3879073816a611670850cfc8ba088bfa755918c90246029439ec",
+    "prebuilt/search.wasm": "5963f4f34c6d4a1eeb21b8038247f7d7ffe0affe00b998205f22c40e3fda3d7d"
+  },
+  "fixturePayloadHash": "ef1c0211266ea701ff53bf63ca05301d03f49e5d55051b2a8402845d83ac9259",
+  "extraOptions": {},
+  "provenance": {
+    "version": "2.0-frozen",
+    "cohorts": {
+      "contrasts": {
+        "packs": 64,
+        "families": 64,
+        "cases": 2708,
+        "ambiguities": 24
+      },
+      "identities": {
+        "packs": 6,
+        "families": 96,
+        "cases": 1239,
+        "ambiguities": 96
+      },
+      "reorders": {
+        "packs": 32,
+        "families": 32,
+        "cases": 672,
+        "ambiguities": 0
+      }
+    },
+    "totalCases": 4619,
+    "languages": [
+      "en",
+      "fr",
+      "id",
+      "es",
+      "pt",
+      "de",
+      "nl",
+      "sv",
+      "da",
+      "fi",
+      "pl",
+      "cs",
+      "ro",
+      "tr",
+      "vi",
+      "hu"
+    ],
+    "seeds": {
+      "development": 87149079,
+      "holdout": 112789715
+    },
+    "labels": "Authored source identities and independent literal substring rules; no score-derived labels.",
+    "catalogOrder": "Seeded shuffle before any engine output. Both members of a contrast pair are used as intended sources.",
+    "tieMetric": "Tie-aware top1 is the fraction of authored source IDs among the highest-scoring returned candidates, using1e-12score equality. Ordinary top1 is also shown. Neutral logical scores are treated as one unranked tie.",
+    "ordinaryFile": "fixtures-holdout.json.gz",
+    "ordinaryPayloadHash": "9a901263b609742c31953614f2975a07ee3becea0e749e0757465e94e61289e5",
+    "largeFile": "fixtures-large-holdout.json.gz",
+    "largePayloadHash": "ef1c0211266ea701ff53bf63ca05301d03f49e5d55051b2a8402845d83ac9259",
+    "large": {
+      "rows": 20000,
+      "cases": 267,
+      "families": 132,
+      "selection": "One uniform-substitution and one keyboard-neighbor negative family condition when present; three metadata-selected identity cases from six families per category; one transposition+reorder case per reorder family. Rows seeded-shuffled."
+    }
+  },
+  "runtime": "v24.22.3",
+  "summary": {
+    "combined": {
+      "cases": 267,
+      "families": 132,
+      "positiveQueries": 131,
+      "targetRecall": 0.950381679389313,
+      "anyTargetRecall": 0.9923664122137404,
+      "top1": 0.45038167938931295,
+      "tieAwareTop1": 0.40179530552936765,
+      "topScoreTieFrequency": 0.7251908396946565,
+      "mrr": 0.5872914954874988,
+      "absentQueries": 72,
+      "noAnswerRejection": 0.9861111111111112,
+      "exclusionQueries": 127,
+      "intendedExclusion": 0.7375328083989502,
+      "protectedQueries": 126,
+      "protectedRetention": 0.8968253968253969,
+      "meanReturned": 4795.411985018726,
+      "invalidQueries": 0
+    },
+    "nearfind": {
+      "cases": 108,
+      "families": 36,
+      "positiveQueries": 36,
+      "targetRecall": 0.9722222222222222,
+      "anyTargetRecall": 0.9722222222222222,
+      "top1": 0.9722222222222222,
+      "tieAwareTop1": 0.9722222222222222,
+      "topScoreTieFrequency": 0,
+      "mrr": 0.9722222222222222,
+      "absentQueries": 72,
+      "noAnswerRejection": 0.9861111111111112,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "meanReturned": 0.3333333333333333,
+      "invalidQueries": 0
+    }
+  },
+  "byCohort": {
+    "large": {
+      "cases": 267,
+      "families": 132,
+      "positiveQueries": 131,
+      "targetRecall": 0.950381679389313,
+      "anyTargetRecall": 0.9923664122137404,
+      "top1": 0.45038167938931295,
+      "tieAwareTop1": 0.40179530552936765,
+      "topScoreTieFrequency": 0.7251908396946565,
+      "mrr": 0.5872914954874988,
+      "absentQueries": 72,
+      "noAnswerRejection": 0.9861111111111112,
+      "exclusionQueries": 127,
+      "intendedExclusion": 0.7375328083989502,
+      "protectedQueries": 126,
+      "protectedRetention": 0.8968253968253969,
+      "meanReturned": 4795.411985018726,
+      "invalidQueries": 0
+    }
+  },
+  "byCategory": {
+    "amounts": {
+      "cases": 18,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "tieAwareTop1": 1,
+      "topScoreTieFrequency": 0,
+      "mrr": 1,
+      "absentQueries": 12,
+      "noAnswerRejection": 0.9166666666666666,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "meanReturned": 0.3888888888888889,
+      "invalidQueries": 0
+    },
+    "emails": {
+      "cases": 18,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "tieAwareTop1": 1,
+      "topScoreTieFrequency": 0,
+      "mrr": 1,
+      "absentQueries": 12,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "meanReturned": 0.3333333333333333,
+      "invalidQueries": 0
+    },
+    "files": {
+      "cases": 18,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 0.8333333333333334,
+      "anyTargetRecall": 0.8333333333333334,
+      "top1": 0.8333333333333334,
+      "tieAwareTop1": 0.8333333333333334,
+      "topScoreTieFrequency": 0,
+      "mrr": 0.8333333333333334,
+      "absentQueries": 12,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "meanReturned": 0.2777777777777778,
+      "invalidQueries": 0
+    },
+    "phones": {
+      "cases": 18,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "tieAwareTop1": 1,
+      "topScoreTieFrequency": 0,
+      "mrr": 1,
+      "absentQueries": 12,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "meanReturned": 0.3333333333333333,
+      "invalidQueries": 0
+    },
+    "references": {
+      "cases": 18,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "tieAwareTop1": 1,
+      "topScoreTieFrequency": 0,
+      "mrr": 1,
+      "absentQueries": 12,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "meanReturned": 0.3333333333333333,
+      "invalidQueries": 0
+    },
+    "reordered-text": {
+      "cases": 32,
+      "families": 32,
+      "positiveQueries": 32,
+      "targetRecall": 0.953125,
+      "anyTargetRecall": 1,
+      "top1": 0.40625,
+      "tieAwareTop1": 0.33333333333333337,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.6718750000000001,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "meanReturned": 3.90625,
+      "invalidQueries": 0
+    },
+    "short-contrasts": {
+      "cases": 127,
+      "families": 64,
+      "positiveQueries": 63,
+      "targetRecall": 0.9365079365079365,
+      "anyTargetRecall": 1,
+      "top1": 0.1746031746031746,
+      "tieAwareTop1": 0.11061140250286393,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.32436803029940275,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 127,
+      "intendedExclusion": 0.7375328083989502,
+      "protectedQueries": 126,
+      "protectedRetention": 0.8968253968253969,
+      "meanReturned": 10080.425196850394,
+      "invalidQueries": 0
+    },
+    "urls": {
+      "cases": 18,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "tieAwareTop1": 1,
+      "topScoreTieFrequency": 0,
+      "mrr": 1,
+      "absentQueries": 12,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "meanReturned": 0.3333333333333333,
+      "invalidQueries": 0
+    }
+  },
+  "byKind": {
+    "declared-no-answer": {
+      "cases": 72,
+      "families": 36,
+      "positiveQueries": 0,
+      "targetRecall": null,
+      "anyTargetRecall": null,
+      "top1": null,
+      "tieAwareTop1": null,
+      "topScoreTieFrequency": null,
+      "mrr": null,
+      "absentQueries": 72,
+      "noAnswerRejection": 0.9861111111111112,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "meanReturned": 0.013888888888888888,
+      "invalidQueries": 0
+    },
+    "reorder-plus-error": {
+      "cases": 32,
+      "families": 32,
+      "positiveQueries": 32,
+      "targetRecall": 0.953125,
+      "anyTargetRecall": 1,
+      "top1": 0.40625,
+      "tieAwareTop1": 0.33333333333333337,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.6718750000000001,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "meanReturned": 3.90625,
+      "invalidQueries": 0
+    },
+    "short-negative": {
+      "cases": 64,
+      "families": 64,
+      "positiveQueries": 0,
+      "targetRecall": null,
+      "anyTargetRecall": null,
+      "top1": null,
+      "tieAwareTop1": null,
+      "topScoreTieFrequency": null,
+      "mrr": null,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 64,
+      "intendedExclusion": 0.7395833333333334,
+      "protectedQueries": 64,
+      "protectedRetention": 0.921875,
+      "meanReturned": 19970.328125,
+      "invalidQueries": 0
+    },
+    "short-positive-with-exclusion": {
+      "cases": 63,
+      "families": 63,
+      "positiveQueries": 63,
+      "targetRecall": 0.9365079365079365,
+      "anyTargetRecall": 1,
+      "top1": 0.1746031746031746,
+      "tieAwareTop1": 0.11061140250286393,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.32436803029940275,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 63,
+      "intendedExclusion": 0.7354497354497354,
+      "protectedQueries": 62,
+      "protectedRetention": 0.8709677419354839,
+      "meanReturned": 33.53968253968254,
+      "invalidQueries": 0
+    },
+    "structured-positive": {
+      "cases": 36,
+      "families": 36,
+      "positiveQueries": 36,
+      "targetRecall": 0.9722222222222222,
+      "anyTargetRecall": 0.9722222222222222,
+      "top1": 0.9722222222222222,
+      "tieAwareTop1": 0.9722222222222222,
+      "topScoreTieFrequency": 0,
+      "mrr": 0.9722222222222222,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "meanReturned": 0.9722222222222222,
+      "invalidQueries": 0
+    }
+  },
+  "byTypo": {
+    "absent-value": {
+      "cases": 72,
+      "families": 36,
+      "positiveQueries": 0,
+      "targetRecall": null,
+      "anyTargetRecall": null,
+      "top1": null,
+      "tieAwareTop1": null,
+      "topScoreTieFrequency": null,
+      "mrr": null,
+      "absentQueries": 72,
+      "noAnswerRejection": 0.9861111111111112,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "meanReturned": 0.013888888888888888,
+      "invalidQueries": 0
+    },
+    "reorder-plus-transposition": {
+      "cases": 32,
+      "families": 32,
+      "positiveQueries": 32,
+      "targetRecall": 0.953125,
+      "anyTargetRecall": 1,
+      "top1": 0.40625,
+      "tieAwareTop1": 0.33333333333333337,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.6718750000000001,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "meanReturned": 3.90625,
+      "invalidQueries": 0
+    },
+    "substitution": {
+      "cases": 127,
+      "families": 64,
+      "positiveQueries": 63,
+      "targetRecall": 0.9365079365079365,
+      "anyTargetRecall": 1,
+      "top1": 0.1746031746031746,
+      "tieAwareTop1": 0.11061140250286393,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.32436803029940275,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 127,
+      "intendedExclusion": 0.7375328083989502,
+      "protectedQueries": 126,
+      "protectedRetention": 0.8968253968253969,
+      "meanReturned": 10080.425196850394,
+      "invalidQueries": 0
+    },
+    "three-edits": {
+      "cases": 36,
+      "families": 36,
+      "positiveQueries": 36,
+      "targetRecall": 0.9722222222222222,
+      "anyTargetRecall": 0.9722222222222222,
+      "top1": 0.9722222222222222,
+      "tieAwareTop1": 0.9722222222222222,
+      "topScoreTieFrequency": 0,
+      "mrr": 0.9722222222222222,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "meanReturned": 0.9722222222222222,
+      "invalidQueries": 0
+    }
+  },
+  "byLanguage": {
+    "cs": {
+      "cases": 10,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 0.3333333333333333,
+      "tieAwareTop1": 0.19086700336700335,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.45887799564270154,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 8,
+      "intendedExclusion": 0.75,
+      "protectedQueries": 8,
+      "protectedRetention": 0.875,
+      "meanReturned": 8004.5,
+      "invalidQueries": 0
+    },
+    "da": {
+      "cases": 10,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 0.8333333333333334,
+      "anyTargetRecall": 1,
+      "top1": 0.5,
+      "tieAwareTop1": 0.16322984064919546,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.5351800976800977,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 8,
+      "intendedExclusion": 0.75,
+      "protectedQueries": 7,
+      "protectedRetention": 0.7142857142857143,
+      "meanReturned": 7962.6,
+      "invalidQueries": 0
+    },
+    "de": {
+      "cases": 10,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 0.16666666666666666,
+      "tieAwareTop1": 0.19318181818181815,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.4791666666666667,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 8,
+      "intendedExclusion": 1,
+      "protectedQueries": 8,
+      "protectedRetention": 1,
+      "meanReturned": 8012,
+      "invalidQueries": 0
+    },
+    "en": {
+      "cases": 10,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 0.16666666666666666,
+      "tieAwareTop1": 0.1753774680603949,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.37023809523809526,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 8,
+      "intendedExclusion": 0.875,
+      "protectedQueries": 8,
+      "protectedRetention": 1,
+      "meanReturned": 8015.2,
+      "invalidQueries": 0
+    },
+    "es": {
+      "cases": 10,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 0.16666666666666666,
+      "tieAwareTop1": 0.19318181818181815,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.5138888888888888,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 8,
+      "intendedExclusion": 1,
+      "protectedQueries": 8,
+      "protectedRetention": 1,
+      "meanReturned": 8002.1,
+      "invalidQueries": 0
+    },
+    "fi": {
+      "cases": 10,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 0.9166666666666666,
+      "anyTargetRecall": 1,
+      "top1": 0.3333333333333333,
+      "tieAwareTop1": 0.18141767133702616,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.5027777777777778,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 8,
+      "intendedExclusion": 0.7916666666666667,
+      "protectedQueries": 8,
+      "protectedRetention": 0.625,
+      "meanReturned": 8002,
+      "invalidQueries": 0
+    },
+    "fr": {
+      "cases": 10,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 0.3333333333333333,
+      "tieAwareTop1": 0.1938131313131313,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.4099567099567099,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 8,
+      "intendedExclusion": 0.875,
+      "protectedQueries": 8,
+      "protectedRetention": 0.75,
+      "meanReturned": 8011.4,
+      "invalidQueries": 0
+    },
+    "hu": {
+      "cases": 9,
+      "families": 6,
+      "positiveQueries": 5,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 0.2,
+      "tieAwareTop1": 0.20277777777777778,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.4083333333333333,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 7,
+      "intendedExclusion": 0.2857142857142857,
+      "protectedQueries": 7,
+      "protectedRetention": 1,
+      "meanReturned": 8895.111111111111,
+      "invalidQueries": 0
+    },
+    "id": {
+      "cases": 10,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 0.9166666666666666,
+      "anyTargetRecall": 1,
+      "top1": 0,
+      "tieAwareTop1": 0.18193843193843193,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.2341269841269841,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 8,
+      "intendedExclusion": 0.875,
+      "protectedQueries": 8,
+      "protectedRetention": 0.875,
+      "meanReturned": 8011.7,
+      "invalidQueries": 0
+    },
+    "nl": {
+      "cases": 10,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 0.9166666666666666,
+      "anyTargetRecall": 1,
+      "top1": 0.3333333333333333,
+      "tieAwareTop1": 0.18256974506974508,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.4769047619047619,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 8,
+      "intendedExclusion": 0.625,
+      "protectedQueries": 8,
+      "protectedRetention": 0.875,
+      "meanReturned": 8012.8,
+      "invalidQueries": 0
+    },
+    "pl": {
+      "cases": 10,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 0.16666666666666666,
+      "tieAwareTop1": 0.19318181818181815,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.3778998778998779,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 8,
+      "intendedExclusion": 1,
+      "protectedQueries": 8,
+      "protectedRetention": 1,
+      "meanReturned": 8002.1,
+      "invalidQueries": 0
+    },
+    "pt": {
+      "cases": 10,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 0.3333333333333333,
+      "tieAwareTop1": 0.19318181818181815,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.44463869463869465,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 8,
+      "intendedExclusion": 1,
+      "protectedQueries": 8,
+      "protectedRetention": 1,
+      "meanReturned": 7971.5,
+      "invalidQueries": 0
+    },
+    "ro": {
+      "cases": 10,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 0.9166666666666666,
+      "anyTargetRecall": 1,
+      "top1": 0.16666666666666666,
+      "tieAwareTop1": 0.18193843193843193,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.4444444444444445,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 8,
+      "intendedExclusion": 0.75,
+      "protectedQueries": 8,
+      "protectedRetention": 0.875,
+      "meanReturned": 8006,
+      "invalidQueries": 0
+    },
+    "structured": {
+      "cases": 108,
+      "families": 36,
+      "positiveQueries": 36,
+      "targetRecall": 0.9722222222222222,
+      "anyTargetRecall": 0.9722222222222222,
+      "top1": 0.9722222222222222,
+      "tieAwareTop1": 0.9722222222222222,
+      "topScoreTieFrequency": 0,
+      "mrr": 0.9722222222222222,
+      "absentQueries": 72,
+      "noAnswerRejection": 0.9861111111111112,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "meanReturned": 0.3333333333333333,
+      "invalidQueries": 0
+    },
+    "sv": {
+      "cases": 10,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 0.8333333333333334,
+      "anyTargetRecall": 1,
+      "top1": 0.3333333333333333,
+      "tieAwareTop1": 0.17365184099055064,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.4611928104575163,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 8,
+      "intendedExclusion": 0.9166666666666666,
+      "protectedQueries": 8,
+      "protectedRetention": 0.75,
+      "meanReturned": 8011.7,
+      "invalidQueries": 0
+    },
+    "tr": {
+      "cases": 10,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 0.9166666666666666,
+      "anyTargetRecall": 1,
+      "top1": 0.16666666666666666,
+      "tieAwareTop1": 0.1875,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.48504273504273504,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 8,
+      "intendedExclusion": 0.25,
+      "protectedQueries": 8,
+      "protectedRetention": 1,
+      "meanReturned": 8014.1,
+      "invalidQueries": 0
+    },
+    "vi": {
+      "cases": 10,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 0.8333333333333334,
+      "anyTargetRecall": 1,
+      "top1": 0.3333333333333333,
+      "tieAwareTop1": 0.18518518518518515,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.45458333333333334,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 8,
+      "intendedExclusion": 0,
+      "protectedQueries": 8,
+      "protectedRetention": 1,
+      "meanReturned": 7988.6,
+      "invalidQueries": 0
+    }
+  },
+  "plainParity": {
+    "count": 108,
+    "failed": 0
+  },
+  "ambiguity": {
+    "total": 0,
+    "sampled": 0,
+    "examples": []
+  },
+  "failures": [
+    {
+      "family": "r2-holdout-contrast-en-2",
+      "language": "en",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "paste",
+      "mutated": "pante",
+      "sourceIds": [
+        "r2-holdout-contrast-en-2-a0",
+        "r2-holdout-contrast-en-2-a1",
+        "r2-holdout-contrast-en-2-both"
+      ],
+      "id": "r2-holdout-contrast-en-2-0-substitution-negative",
+      "query": "NOT pante",
+      "negativeQuery": "pante",
+      "blockedIds": [
+        "r2-holdout-contrast-en-2-a0",
+        "r2-holdout-contrast-en-2-a1",
+        "r2-holdout-contrast-en-2-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-en-2-b0",
+        "r2-holdout-contrast-en-2-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000617:date",
+        "row-001232:phone",
+        "row-000583:note",
+        "row-001319:address",
+        "row-001468:email",
+        "row-000869:code",
+        "row-001272:url",
+        "row-001335:name",
+        "row-000819:date",
+        "row-000458:phone",
+        "row-000919:code",
+        "row-001223:note"
+      ],
+      "returnedCount": 19993,
+      "topMatches": [
+        {
+          "id": "row-000617:date",
+          "score": null
+        },
+        {
+          "id": "row-001232:phone",
+          "score": null
+        },
+        {
+          "id": "row-000583:note",
+          "score": null
+        },
+        {
+          "id": "row-001319:address",
+          "score": null
+        },
+        {
+          "id": "row-001468:email",
+          "score": null
+        },
+        {
+          "id": "row-000869:code",
+          "score": null
+        },
+        {
+          "id": "row-001272:url",
+          "score": null
+        },
+        {
+          "id": "row-001335:name",
+          "score": null
+        },
+        {
+          "id": "row-000819:date",
+          "score": null
+        },
+        {
+          "id": "row-000458:phone",
+          "score": null
+        },
+        {
+          "id": "row-000919:code",
+          "score": null
+        },
+        {
+          "id": "row-001223:note",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-holdout-contrast-fr-1",
+      "language": "fr",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "verre",
+      "mutated": "verce",
+      "sourceIds": [
+        "r2-holdout-contrast-fr-1-a0",
+        "r2-holdout-contrast-fr-1-a1",
+        "r2-holdout-contrast-fr-1-both"
+      ],
+      "id": "r2-holdout-contrast-fr-1-0-substitution-negative",
+      "query": "NOT verce",
+      "negativeQuery": "verce",
+      "blockedIds": [
+        "r2-holdout-contrast-fr-1-a0",
+        "r2-holdout-contrast-fr-1-a1",
+        "r2-holdout-contrast-fr-1-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-fr-1-b0",
+        "r2-holdout-contrast-fr-1-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000617:date",
+        "row-001232:phone",
+        "row-000583:note",
+        "row-001319:address",
+        "row-001468:email",
+        "row-000869:code",
+        "row-001272:url",
+        "row-001335:name",
+        "row-000819:date",
+        "row-000458:phone",
+        "row-000919:code",
+        "row-001223:note"
+      ],
+      "returnedCount": 19991,
+      "topMatches": [
+        {
+          "id": "row-000617:date",
+          "score": null
+        },
+        {
+          "id": "row-001232:phone",
+          "score": null
+        },
+        {
+          "id": "row-000583:note",
+          "score": null
+        },
+        {
+          "id": "row-001319:address",
+          "score": null
+        },
+        {
+          "id": "row-001468:email",
+          "score": null
+        },
+        {
+          "id": "row-000869:code",
+          "score": null
+        },
+        {
+          "id": "row-001272:url",
+          "score": null
+        },
+        {
+          "id": "row-001335:name",
+          "score": null
+        },
+        {
+          "id": "row-000819:date",
+          "score": null
+        },
+        {
+          "id": "row-000458:phone",
+          "score": null
+        },
+        {
+          "id": "row-000919:code",
+          "score": null
+        },
+        {
+          "id": "row-001223:note",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-holdout-contrast-fr-2",
+      "language": "fr",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "perte",
+      "mutated": "verte",
+      "sourceIds": [
+        "r2-holdout-contrast-fr-2-b0",
+        "r2-holdout-contrast-fr-2-b1",
+        "r2-holdout-contrast-fr-2-both"
+      ],
+      "id": "r2-holdout-contrast-fr-2-1-substitution-negative",
+      "query": "registre NOT verte",
+      "negativeQuery": "verte",
+      "expectedIds": [
+        "r2-holdout-contrast-fr-2-a0",
+        "r2-holdout-contrast-fr-2-a1",
+        "r2-holdout-contrast-fr-2-context",
+        "r2-holdout-contrast-fr-2-symbol"
+      ],
+      "blockedIds": [
+        "r2-holdout-contrast-fr-2-b0",
+        "r2-holdout-contrast-fr-2-b1",
+        "r2-holdout-contrast-fr-2-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-fr-2-a0",
+        "r2-holdout-contrast-fr-2-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-holdout-contrast-fr-0-both",
+        "r2-holdout-contrast-fr-3-b1",
+        "r2-holdout-reorder-1-target",
+        "r2-holdout-contrast-fr-3-both",
+        "r2-holdout-contrast-fr-2-symbol",
+        "r2-holdout-reorder-17-target",
+        "r2-holdout-contrast-fr-1-symbol",
+        "r2-holdout-reorder-1-near",
+        "r2-holdout-contrast-fr-1-a0",
+        "r2-holdout-contrast-fr-2-context",
+        "r2-holdout-contrast-fr-2-a1",
+        "r2-holdout-contrast-fr-0-symbol"
+      ],
+      "returnedCount": 32,
+      "topMatches": [
+        {
+          "id": "r2-holdout-contrast-fr-0-both",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-contrast-fr-3-b1",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-reorder-1-target",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-contrast-fr-3-both",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-contrast-fr-2-symbol",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-reorder-17-target",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-contrast-fr-1-symbol",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-reorder-1-near",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-contrast-fr-1-a0",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-contrast-fr-2-context",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-contrast-fr-2-a1",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-contrast-fr-0-symbol",
+          "score": 0.9686276529687304
+        }
+      ],
+      "topScore": 0.9686276529687304,
+      "topTieIds": [
+        "r2-holdout-contrast-fr-0-both",
+        "r2-holdout-contrast-fr-3-b1",
+        "r2-holdout-reorder-1-target",
+        "r2-holdout-contrast-fr-3-both",
+        "r2-holdout-contrast-fr-2-symbol",
+        "r2-holdout-reorder-17-target",
+        "r2-holdout-contrast-fr-1-symbol",
+        "r2-holdout-reorder-1-near",
+        "r2-holdout-contrast-fr-1-a0",
+        "r2-holdout-contrast-fr-2-context",
+        "r2-holdout-contrast-fr-2-a1",
+        "r2-holdout-contrast-fr-0-symbol",
+        "r2-holdout-contrast-fr-2-both",
+        "r2-holdout-contrast-fr-0-context",
+        "r2-holdout-contrast-fr-0-b1",
+        "r2-holdout-reorder-17-scaffold",
+        "r2-holdout-contrast-fr-2-b1",
+        "r2-holdout-reorder-17-multi",
+        "r2-holdout-contrast-fr-2-a0",
+        "r2-holdout-contrast-fr-3-context",
+        "r2-holdout-contrast-fr-0-b0",
+        "r2-holdout-contrast-fr-3-a0",
+        "r2-holdout-contrast-fr-0-a0",
+        "r2-holdout-contrast-fr-2-b0",
+        "r2-holdout-contrast-fr-1-a1",
+        "r2-holdout-reorder-1-multi",
+        "r2-holdout-contrast-fr-3-symbol",
+        "r2-holdout-reorder-1-scaffold",
+        "r2-holdout-contrast-fr-3-a1",
+        "r2-holdout-contrast-fr-1-context",
+        "r2-holdout-contrast-fr-3-b0",
+        "r2-holdout-contrast-fr-0-a1"
+      ]
+    },
+    {
+      "family": "r2-holdout-contrast-fr-3",
+      "language": "fr",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "caisse",
+      "mutated": "waisse",
+      "sourceIds": [
+        "r2-holdout-contrast-fr-3-a0",
+        "r2-holdout-contrast-fr-3-a1",
+        "r2-holdout-contrast-fr-3-both"
+      ],
+      "id": "r2-holdout-contrast-fr-3-0-substitution-negative",
+      "query": "NOT waisse",
+      "negativeQuery": "waisse",
+      "blockedIds": [
+        "r2-holdout-contrast-fr-3-a0",
+        "r2-holdout-contrast-fr-3-a1",
+        "r2-holdout-contrast-fr-3-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-fr-3-b0",
+        "r2-holdout-contrast-fr-3-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000617:date",
+        "row-001232:phone",
+        "row-000583:note",
+        "row-001319:address",
+        "row-001468:email",
+        "row-000869:code",
+        "row-001272:url",
+        "row-001335:name",
+        "row-000819:date",
+        "row-000458:phone",
+        "row-000919:code",
+        "row-001223:note"
+      ],
+      "returnedCount": 19995,
+      "topMatches": [
+        {
+          "id": "row-000617:date",
+          "score": null
+        },
+        {
+          "id": "row-001232:phone",
+          "score": null
+        },
+        {
+          "id": "row-000583:note",
+          "score": null
+        },
+        {
+          "id": "row-001319:address",
+          "score": null
+        },
+        {
+          "id": "row-001468:email",
+          "score": null
+        },
+        {
+          "id": "row-000869:code",
+          "score": null
+        },
+        {
+          "id": "row-001272:url",
+          "score": null
+        },
+        {
+          "id": "row-001335:name",
+          "score": null
+        },
+        {
+          "id": "row-000819:date",
+          "score": null
+        },
+        {
+          "id": "row-000458:phone",
+          "score": null
+        },
+        {
+          "id": "row-000919:code",
+          "score": null
+        },
+        {
+          "id": "row-001223:note",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-holdout-contrast-id-0",
+      "language": "id",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "satu",
+      "mutated": "saeu",
+      "sourceIds": [
+        "r2-holdout-contrast-id-0-b0",
+        "r2-holdout-contrast-id-0-b1",
+        "r2-holdout-contrast-id-0-both"
+      ],
+      "id": "r2-holdout-contrast-id-0-1-substitution-negative",
+      "query": "barang NOT saeu",
+      "negativeQuery": "saeu",
+      "expectedIds": [
+        "r2-holdout-contrast-id-0-a0",
+        "r2-holdout-contrast-id-0-a1",
+        "r2-holdout-contrast-id-0-context",
+        "r2-holdout-contrast-id-0-symbol"
+      ],
+      "blockedIds": [
+        "r2-holdout-contrast-id-0-b0",
+        "r2-holdout-contrast-id-0-b1",
+        "r2-holdout-contrast-id-0-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-id-0-a0",
+        "r2-holdout-contrast-id-0-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-holdout-contrast-id-2-b1",
+        "r2-holdout-contrast-id-1-both",
+        "r2-holdout-contrast-id-1-a0",
+        "r2-holdout-contrast-id-2-a0",
+        "r2-holdout-contrast-id-2-a1",
+        "r2-holdout-contrast-id-0-symbol",
+        "r2-holdout-contrast-id-2-b0",
+        "r2-holdout-contrast-id-3-b0",
+        "r2-holdout-contrast-id-1-b1",
+        "r2-holdout-reorder-2-scaffold",
+        "r2-holdout-contrast-id-1-context",
+        "r2-holdout-contrast-id-3-context"
+      ],
+      "returnedCount": 28,
+      "topMatches": [
+        {
+          "id": "r2-holdout-contrast-id-2-b1",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-id-1-both",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-id-1-a0",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-id-2-a0",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-id-2-a1",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-id-0-symbol",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-id-2-b0",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-id-3-b0",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-id-1-b1",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-reorder-2-scaffold",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-id-1-context",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-id-3-context",
+          "score": 0.958390465520947
+        }
+      ],
+      "topScore": 0.958390465520947,
+      "topTieIds": [
+        "r2-holdout-contrast-id-2-b1",
+        "r2-holdout-contrast-id-1-both",
+        "r2-holdout-contrast-id-1-a0",
+        "r2-holdout-contrast-id-2-a0",
+        "r2-holdout-contrast-id-2-a1",
+        "r2-holdout-contrast-id-0-symbol",
+        "r2-holdout-contrast-id-2-b0",
+        "r2-holdout-contrast-id-3-b0",
+        "r2-holdout-contrast-id-1-b1",
+        "r2-holdout-reorder-2-scaffold",
+        "r2-holdout-contrast-id-1-context",
+        "r2-holdout-contrast-id-3-context",
+        "r2-holdout-contrast-id-1-b0",
+        "r2-holdout-reorder-18-multi",
+        "r2-holdout-contrast-id-3-b1",
+        "r2-holdout-contrast-id-3-a0",
+        "r2-holdout-contrast-id-1-a1",
+        "r2-holdout-contrast-id-3-symbol",
+        "r2-holdout-contrast-id-2-context",
+        "r2-holdout-contrast-id-2-both",
+        "r2-holdout-contrast-id-2-symbol",
+        "r2-holdout-contrast-id-1-symbol",
+        "r2-holdout-reorder-18-near",
+        "r2-holdout-contrast-id-3-both",
+        "r2-holdout-reorder-18-target",
+        "r2-holdout-reorder-18-scaffold",
+        "r2-holdout-contrast-id-0-context",
+        "r2-holdout-contrast-id-3-a1"
+      ]
+    },
+    {
+      "family": "r2-holdout-contrast-id-1",
+      "language": "id",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "pipa",
+      "mutated": "piia",
+      "sourceIds": [
+        "r2-holdout-contrast-id-1-b0",
+        "r2-holdout-contrast-id-1-b1",
+        "r2-holdout-contrast-id-1-both"
+      ],
+      "id": "r2-holdout-contrast-id-1-1-substitution-negative",
+      "query": "barang NOT piia",
+      "negativeQuery": "piia",
+      "expectedIds": [
+        "r2-holdout-contrast-id-1-a0",
+        "r2-holdout-contrast-id-1-a1",
+        "r2-holdout-contrast-id-1-context",
+        "r2-holdout-contrast-id-1-symbol"
+      ],
+      "blockedIds": [
+        "r2-holdout-contrast-id-1-b0",
+        "r2-holdout-contrast-id-1-b1",
+        "r2-holdout-contrast-id-1-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-id-1-a0",
+        "r2-holdout-contrast-id-1-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-holdout-contrast-id-0-b0",
+        "r2-holdout-contrast-id-2-b1",
+        "r2-holdout-contrast-id-1-both",
+        "r2-holdout-contrast-id-0-b1",
+        "r2-holdout-contrast-id-0-a1",
+        "r2-holdout-contrast-id-1-a0",
+        "r2-holdout-contrast-id-2-a0",
+        "r2-holdout-contrast-id-2-a1",
+        "r2-holdout-contrast-id-0-symbol",
+        "r2-holdout-contrast-id-2-b0",
+        "r2-holdout-contrast-id-3-b0",
+        "r2-holdout-contrast-id-1-b1"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-holdout-contrast-id-0-b0",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-id-2-b1",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-id-1-both",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-id-0-b1",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-id-0-a1",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-id-1-a0",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-id-2-a0",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-id-2-a1",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-id-0-symbol",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-id-2-b0",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-id-3-b0",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-id-1-b1",
+          "score": 0.958390465520947
+        }
+      ],
+      "topScore": 0.958390465520947,
+      "topTieIds": [
+        "r2-holdout-contrast-id-0-b0",
+        "r2-holdout-contrast-id-2-b1",
+        "r2-holdout-contrast-id-1-both",
+        "r2-holdout-contrast-id-0-b1",
+        "r2-holdout-contrast-id-0-a1",
+        "r2-holdout-contrast-id-1-a0",
+        "r2-holdout-contrast-id-2-a0",
+        "r2-holdout-contrast-id-2-a1",
+        "r2-holdout-contrast-id-0-symbol",
+        "r2-holdout-contrast-id-2-b0",
+        "r2-holdout-contrast-id-3-b0",
+        "r2-holdout-contrast-id-1-b1",
+        "r2-holdout-reorder-2-scaffold",
+        "r2-holdout-contrast-id-1-context",
+        "r2-holdout-contrast-id-3-context",
+        "r2-holdout-contrast-id-1-b0",
+        "r2-holdout-reorder-18-multi",
+        "r2-holdout-contrast-id-3-b1",
+        "r2-holdout-contrast-id-0-both",
+        "r2-holdout-contrast-id-3-a0",
+        "r2-holdout-contrast-id-1-a1",
+        "r2-holdout-contrast-id-3-symbol",
+        "r2-holdout-contrast-id-2-context",
+        "r2-holdout-contrast-id-2-both",
+        "r2-holdout-reorder-2-near",
+        "r2-holdout-contrast-id-2-symbol",
+        "r2-holdout-contrast-id-1-symbol",
+        "r2-holdout-reorder-18-near",
+        "r2-holdout-contrast-id-3-both",
+        "r2-holdout-reorder-2-target",
+        "r2-holdout-reorder-18-target",
+        "r2-holdout-reorder-18-scaffold",
+        "r2-holdout-reorder-2-multi",
+        "r2-holdout-contrast-id-0-a0",
+        "r2-holdout-contrast-id-0-context",
+        "r2-holdout-contrast-id-3-a1"
+      ]
+    },
+    {
+      "family": "r2-holdout-contrast-nl-0",
+      "language": "nl",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "lamp",
+      "mutated": "lama",
+      "sourceIds": [
+        "r2-holdout-contrast-nl-0-a0",
+        "r2-holdout-contrast-nl-0-a1",
+        "r2-holdout-contrast-nl-0-both"
+      ],
+      "id": "r2-holdout-contrast-nl-0-0-substitution-negative",
+      "query": "NOT lama",
+      "negativeQuery": "lama",
+      "blockedIds": [
+        "r2-holdout-contrast-nl-0-a0",
+        "r2-holdout-contrast-nl-0-a1",
+        "r2-holdout-contrast-nl-0-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-nl-0-b0",
+        "r2-holdout-contrast-nl-0-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000617:date",
+        "row-001232:phone",
+        "row-000583:note",
+        "row-001319:address",
+        "row-001468:email",
+        "row-000869:code",
+        "row-001272:url",
+        "row-001335:name",
+        "row-000819:date",
+        "row-000458:phone",
+        "row-000919:code",
+        "row-001223:note"
+      ],
+      "returnedCount": 19997,
+      "topMatches": [
+        {
+          "id": "row-000617:date",
+          "score": null
+        },
+        {
+          "id": "row-001232:phone",
+          "score": null
+        },
+        {
+          "id": "row-000583:note",
+          "score": null
+        },
+        {
+          "id": "row-001319:address",
+          "score": null
+        },
+        {
+          "id": "row-001468:email",
+          "score": null
+        },
+        {
+          "id": "row-000869:code",
+          "score": null
+        },
+        {
+          "id": "row-001272:url",
+          "score": null
+        },
+        {
+          "id": "row-001335:name",
+          "score": null
+        },
+        {
+          "id": "row-000819:date",
+          "score": null
+        },
+        {
+          "id": "row-000458:phone",
+          "score": null
+        },
+        {
+          "id": "row-000919:code",
+          "score": null
+        },
+        {
+          "id": "row-001223:note",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-holdout-contrast-nl-0",
+      "language": "nl",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "ramp",
+      "mutated": "wamp",
+      "sourceIds": [
+        "r2-holdout-contrast-nl-0-b0",
+        "r2-holdout-contrast-nl-0-b1",
+        "r2-holdout-contrast-nl-0-both"
+      ],
+      "id": "r2-holdout-contrast-nl-0-1-substitution-negative",
+      "query": "voorraad NOT wamp",
+      "negativeQuery": "wamp",
+      "expectedIds": [
+        "r2-holdout-contrast-nl-0-a0",
+        "r2-holdout-contrast-nl-0-a1",
+        "r2-holdout-contrast-nl-0-context",
+        "r2-holdout-contrast-nl-0-symbol"
+      ],
+      "blockedIds": [
+        "r2-holdout-contrast-nl-0-b0",
+        "r2-holdout-contrast-nl-0-b1",
+        "r2-holdout-contrast-nl-0-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-nl-0-a0",
+        "r2-holdout-contrast-nl-0-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-holdout-contrast-nl-3-context",
+        "r2-holdout-reorder-6-scaffold",
+        "r2-holdout-contrast-nl-2-both",
+        "r2-holdout-contrast-nl-2-a0",
+        "r2-holdout-contrast-nl-2-b0",
+        "r2-holdout-contrast-nl-3-b0",
+        "r2-holdout-reorder-22-target",
+        "r2-holdout-contrast-nl-3-both",
+        "r2-holdout-reorder-22-scaffold",
+        "r2-holdout-contrast-nl-3-a1",
+        "r2-holdout-contrast-nl-1-b0",
+        "r2-holdout-contrast-nl-1-a0"
+      ],
+      "returnedCount": 28,
+      "topMatches": [
+        {
+          "id": "r2-holdout-contrast-nl-3-context",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-reorder-6-scaffold",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-contrast-nl-2-both",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-contrast-nl-2-a0",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-contrast-nl-2-b0",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-contrast-nl-3-b0",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-reorder-22-target",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-contrast-nl-3-both",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-reorder-22-scaffold",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-contrast-nl-3-a1",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-contrast-nl-1-b0",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-contrast-nl-1-a0",
+          "score": 0.9686276529687304
+        }
+      ],
+      "topScore": 0.9686276529687304,
+      "topTieIds": [
+        "r2-holdout-contrast-nl-3-context",
+        "r2-holdout-reorder-6-scaffold",
+        "r2-holdout-contrast-nl-2-both",
+        "r2-holdout-contrast-nl-2-a0",
+        "r2-holdout-contrast-nl-2-b0",
+        "r2-holdout-contrast-nl-3-b0",
+        "r2-holdout-reorder-22-target",
+        "r2-holdout-contrast-nl-3-both",
+        "r2-holdout-reorder-22-scaffold",
+        "r2-holdout-contrast-nl-3-a1",
+        "r2-holdout-contrast-nl-1-b0",
+        "r2-holdout-contrast-nl-1-a0",
+        "r2-holdout-contrast-nl-1-symbol",
+        "r2-holdout-contrast-nl-2-context",
+        "r2-holdout-contrast-nl-1-context",
+        "r2-holdout-contrast-nl-2-a1",
+        "r2-holdout-contrast-nl-1-both",
+        "r2-holdout-reorder-22-near",
+        "r2-holdout-contrast-nl-2-symbol",
+        "r2-holdout-contrast-nl-3-symbol",
+        "r2-holdout-contrast-nl-2-b1",
+        "r2-holdout-contrast-nl-1-a1",
+        "r2-holdout-contrast-nl-3-b1",
+        "r2-holdout-reorder-22-multi",
+        "r2-holdout-contrast-nl-0-context",
+        "r2-holdout-contrast-nl-3-a0",
+        "r2-holdout-contrast-nl-1-b1",
+        "r2-holdout-contrast-nl-0-symbol"
+      ]
+    },
+    {
+      "family": "r2-holdout-contrast-nl-1",
+      "language": "nl",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "dak",
+      "mutated": "dyk",
+      "sourceIds": [
+        "r2-holdout-contrast-nl-1-a0",
+        "r2-holdout-contrast-nl-1-a1",
+        "r2-holdout-contrast-nl-1-both"
+      ],
+      "id": "r2-holdout-contrast-nl-1-0-substitution-negative",
+      "query": "NOT dyk",
+      "negativeQuery": "dyk",
+      "blockedIds": [
+        "r2-holdout-contrast-nl-1-a0",
+        "r2-holdout-contrast-nl-1-a1",
+        "r2-holdout-contrast-nl-1-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-nl-1-b0",
+        "r2-holdout-contrast-nl-1-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000617:date",
+        "row-001232:phone",
+        "row-000583:note",
+        "row-001319:address",
+        "row-001468:email",
+        "row-000869:code",
+        "row-001272:url",
+        "row-001335:name",
+        "row-000819:date",
+        "row-000458:phone",
+        "row-000919:code",
+        "row-001223:note"
+      ],
+      "returnedCount": 20000,
+      "topMatches": [
+        {
+          "id": "row-000617:date",
+          "score": null
+        },
+        {
+          "id": "row-001232:phone",
+          "score": null
+        },
+        {
+          "id": "row-000583:note",
+          "score": null
+        },
+        {
+          "id": "row-001319:address",
+          "score": null
+        },
+        {
+          "id": "row-001468:email",
+          "score": null
+        },
+        {
+          "id": "row-000869:code",
+          "score": null
+        },
+        {
+          "id": "row-001272:url",
+          "score": null
+        },
+        {
+          "id": "row-001335:name",
+          "score": null
+        },
+        {
+          "id": "row-000819:date",
+          "score": null
+        },
+        {
+          "id": "row-000458:phone",
+          "score": null
+        },
+        {
+          "id": "row-000919:code",
+          "score": null
+        },
+        {
+          "id": "row-001223:note",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-holdout-contrast-nl-2",
+      "language": "nl",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "bad",
+      "mutated": "fad",
+      "sourceIds": [
+        "r2-holdout-contrast-nl-2-b0",
+        "r2-holdout-contrast-nl-2-b1",
+        "r2-holdout-contrast-nl-2-both"
+      ],
+      "id": "r2-holdout-contrast-nl-2-1-substitution-negative",
+      "query": "voorraad NOT fad",
+      "negativeQuery": "fad",
+      "expectedIds": [
+        "r2-holdout-contrast-nl-2-a0",
+        "r2-holdout-contrast-nl-2-a1",
+        "r2-holdout-contrast-nl-2-context",
+        "r2-holdout-contrast-nl-2-symbol"
+      ],
+      "blockedIds": [
+        "r2-holdout-contrast-nl-2-b0",
+        "r2-holdout-contrast-nl-2-b1",
+        "r2-holdout-contrast-nl-2-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-nl-2-a0",
+        "r2-holdout-contrast-nl-2-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-holdout-contrast-nl-3-context",
+        "r2-holdout-reorder-6-scaffold",
+        "r2-holdout-contrast-nl-2-both",
+        "r2-holdout-contrast-nl-2-a0",
+        "r2-holdout-reorder-6-multi",
+        "r2-holdout-contrast-nl-2-b0",
+        "r2-holdout-contrast-nl-3-b0",
+        "r2-holdout-reorder-22-target",
+        "r2-holdout-contrast-nl-0-both",
+        "r2-holdout-contrast-nl-3-both",
+        "r2-holdout-contrast-nl-0-a0",
+        "r2-holdout-reorder-22-scaffold"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-holdout-contrast-nl-3-context",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-reorder-6-scaffold",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-contrast-nl-2-both",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-contrast-nl-2-a0",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-reorder-6-multi",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-contrast-nl-2-b0",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-contrast-nl-3-b0",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-reorder-22-target",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-contrast-nl-0-both",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-contrast-nl-3-both",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-contrast-nl-0-a0",
+          "score": 0.9686276529687304
+        },
+        {
+          "id": "r2-holdout-reorder-22-scaffold",
+          "score": 0.9686276529687304
+        }
+      ],
+      "topScore": 0.9686276529687304,
+      "topTieIds": [
+        "r2-holdout-contrast-nl-3-context",
+        "r2-holdout-reorder-6-scaffold",
+        "r2-holdout-contrast-nl-2-both",
+        "r2-holdout-contrast-nl-2-a0",
+        "r2-holdout-reorder-6-multi",
+        "r2-holdout-contrast-nl-2-b0",
+        "r2-holdout-contrast-nl-3-b0",
+        "r2-holdout-reorder-22-target",
+        "r2-holdout-contrast-nl-0-both",
+        "r2-holdout-contrast-nl-3-both",
+        "r2-holdout-contrast-nl-0-a0",
+        "r2-holdout-reorder-22-scaffold",
+        "r2-holdout-contrast-nl-3-a1",
+        "r2-holdout-contrast-nl-1-b0",
+        "r2-holdout-contrast-nl-1-a0",
+        "r2-holdout-reorder-6-target",
+        "r2-holdout-contrast-nl-1-symbol",
+        "r2-holdout-contrast-nl-2-context",
+        "r2-holdout-contrast-nl-0-a1",
+        "r2-holdout-contrast-nl-0-b0",
+        "r2-holdout-contrast-nl-1-context",
+        "r2-holdout-contrast-nl-2-a1",
+        "r2-holdout-contrast-nl-1-both",
+        "r2-holdout-reorder-22-near",
+        "r2-holdout-contrast-nl-2-symbol",
+        "r2-holdout-contrast-nl-3-symbol",
+        "r2-holdout-contrast-nl-2-b1",
+        "r2-holdout-reorder-6-near",
+        "r2-holdout-contrast-nl-1-a1",
+        "r2-holdout-contrast-nl-3-b1",
+        "r2-holdout-reorder-22-multi",
+        "r2-holdout-contrast-nl-0-context",
+        "r2-holdout-contrast-nl-3-a0",
+        "r2-holdout-contrast-nl-1-b1",
+        "r2-holdout-contrast-nl-0-b1",
+        "r2-holdout-contrast-nl-0-symbol"
+      ]
+    },
+    {
+      "family": "r2-holdout-contrast-sv-0",
+      "language": "sv",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "bort",
+      "mutated": "bore",
+      "sourceIds": [
+        "r2-holdout-contrast-sv-0-b0",
+        "r2-holdout-contrast-sv-0-b1",
+        "r2-holdout-contrast-sv-0-both"
+      ],
+      "id": "r2-holdout-contrast-sv-0-1-substitution-negative",
+      "query": "lager NOT bore",
+      "negativeQuery": "bore",
+      "expectedIds": [
+        "r2-holdout-contrast-sv-0-a0",
+        "r2-holdout-contrast-sv-0-a1",
+        "r2-holdout-contrast-sv-0-context",
+        "r2-holdout-contrast-sv-0-symbol"
+      ],
+      "blockedIds": [
+        "r2-holdout-contrast-sv-0-b0",
+        "r2-holdout-contrast-sv-0-b1",
+        "r2-holdout-contrast-sv-0-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-sv-0-a0",
+        "r2-holdout-contrast-sv-0-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-holdout-reorder-23-target",
+        "r2-holdout-contrast-sv-1-both",
+        "r2-holdout-contrast-sv-2-context",
+        "r2-holdout-contrast-sv-0-symbol",
+        "r2-holdout-contrast-sv-2-b0",
+        "r2-holdout-reorder-7-scaffold",
+        "r2-holdout-contrast-sv-1-b1",
+        "r2-holdout-contrast-sv-1-b0",
+        "r2-holdout-contrast-sv-1-a1",
+        "r2-holdout-contrast-sv-3-both",
+        "r2-holdout-contrast-sv-1-a0",
+        "r2-holdout-contrast-sv-0-b0"
+      ],
+      "returnedCount": 31,
+      "topMatches": [
+        {
+          "id": "r2-holdout-reorder-23-target",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-sv-1-both",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-sv-2-context",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-sv-0-symbol",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-sv-2-b0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-reorder-7-scaffold",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-sv-1-b1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-sv-1-b0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-sv-1-a1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-sv-3-both",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-sv-1-a0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-sv-0-b0",
+          "score": 0.950278670532427
+        }
+      ],
+      "topScore": 0.950278670532427,
+      "topTieIds": [
+        "r2-holdout-reorder-23-target",
+        "r2-holdout-contrast-sv-1-both",
+        "r2-holdout-contrast-sv-2-context",
+        "r2-holdout-contrast-sv-0-symbol",
+        "r2-holdout-contrast-sv-2-b0",
+        "r2-holdout-reorder-7-scaffold",
+        "r2-holdout-contrast-sv-1-b1",
+        "r2-holdout-contrast-sv-1-b0",
+        "r2-holdout-contrast-sv-1-a1",
+        "r2-holdout-contrast-sv-3-both",
+        "r2-holdout-contrast-sv-1-a0",
+        "r2-holdout-contrast-sv-0-b0",
+        "r2-holdout-contrast-sv-3-b1",
+        "r2-holdout-reorder-7-near",
+        "r2-holdout-contrast-sv-0-context",
+        "r2-holdout-reorder-23-multi",
+        "r2-holdout-contrast-sv-3-symbol",
+        "r2-holdout-contrast-sv-2-both",
+        "r2-holdout-reorder-23-scaffold",
+        "r2-holdout-contrast-sv-2-symbol",
+        "r2-holdout-contrast-sv-3-a1",
+        "r2-holdout-contrast-sv-0-b1",
+        "r2-holdout-contrast-sv-1-symbol",
+        "r2-holdout-contrast-sv-2-a0",
+        "r2-holdout-contrast-sv-3-a0",
+        "r2-holdout-contrast-sv-2-a1",
+        "r2-holdout-contrast-sv-3-context",
+        "r2-holdout-reorder-23-near",
+        "r2-holdout-contrast-sv-3-b0",
+        "r2-holdout-contrast-sv-1-context",
+        "r2-holdout-contrast-sv-2-b1"
+      ]
+    },
+    {
+      "family": "r2-holdout-contrast-sv-3",
+      "language": "sv",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "sila",
+      "mutated": "sima",
+      "sourceIds": [
+        "r2-holdout-contrast-sv-3-b0",
+        "r2-holdout-contrast-sv-3-b1",
+        "r2-holdout-contrast-sv-3-both"
+      ],
+      "id": "r2-holdout-contrast-sv-3-1-substitution-negative",
+      "query": "lager NOT sima",
+      "negativeQuery": "sima",
+      "expectedIds": [
+        "r2-holdout-contrast-sv-3-a0",
+        "r2-holdout-contrast-sv-3-a1",
+        "r2-holdout-contrast-sv-3-context",
+        "r2-holdout-contrast-sv-3-symbol"
+      ],
+      "blockedIds": [
+        "r2-holdout-contrast-sv-3-b0",
+        "r2-holdout-contrast-sv-3-b1",
+        "r2-holdout-contrast-sv-3-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-sv-3-a0",
+        "r2-holdout-contrast-sv-3-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-holdout-reorder-23-target",
+        "r2-holdout-contrast-sv-1-both",
+        "r2-holdout-contrast-sv-2-context",
+        "r2-holdout-contrast-sv-0-symbol",
+        "r2-holdout-contrast-sv-2-b0",
+        "r2-holdout-reorder-7-scaffold",
+        "r2-holdout-contrast-sv-1-b1",
+        "r2-holdout-reorder-7-target",
+        "r2-holdout-contrast-sv-1-b0",
+        "r2-holdout-contrast-sv-0-a1",
+        "r2-holdout-contrast-sv-1-a1",
+        "r2-holdout-contrast-sv-1-a0"
+      ],
+      "returnedCount": 31,
+      "topMatches": [
+        {
+          "id": "r2-holdout-reorder-23-target",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-sv-1-both",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-sv-2-context",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-sv-0-symbol",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-sv-2-b0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-reorder-7-scaffold",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-sv-1-b1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-reorder-7-target",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-sv-1-b0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-sv-0-a1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-sv-1-a1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-sv-1-a0",
+          "score": 0.950278670532427
+        }
+      ],
+      "topScore": 0.950278670532427,
+      "topTieIds": [
+        "r2-holdout-reorder-23-target",
+        "r2-holdout-contrast-sv-1-both",
+        "r2-holdout-contrast-sv-2-context",
+        "r2-holdout-contrast-sv-0-symbol",
+        "r2-holdout-contrast-sv-2-b0",
+        "r2-holdout-reorder-7-scaffold",
+        "r2-holdout-contrast-sv-1-b1",
+        "r2-holdout-reorder-7-target",
+        "r2-holdout-contrast-sv-1-b0",
+        "r2-holdout-contrast-sv-0-a1",
+        "r2-holdout-contrast-sv-1-a1",
+        "r2-holdout-contrast-sv-1-a0",
+        "r2-holdout-contrast-sv-0-b0",
+        "r2-holdout-reorder-7-near",
+        "r2-holdout-contrast-sv-0-context",
+        "r2-holdout-reorder-23-multi",
+        "r2-holdout-contrast-sv-3-symbol",
+        "r2-holdout-reorder-7-multi",
+        "r2-holdout-contrast-sv-2-both",
+        "r2-holdout-reorder-23-scaffold",
+        "r2-holdout-contrast-sv-2-symbol",
+        "r2-holdout-contrast-sv-0-both",
+        "r2-holdout-contrast-sv-0-b1",
+        "r2-holdout-contrast-sv-1-symbol",
+        "r2-holdout-contrast-sv-2-a0",
+        "r2-holdout-contrast-sv-2-a1",
+        "r2-holdout-contrast-sv-3-context",
+        "r2-holdout-reorder-23-near",
+        "r2-holdout-contrast-sv-0-a0",
+        "r2-holdout-contrast-sv-1-context",
+        "r2-holdout-contrast-sv-2-b1"
+      ]
+    },
+    {
+      "family": "r2-holdout-contrast-da-0",
+      "language": "da",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "ånd",
+      "mutated": "ond",
+      "sourceIds": [
+        "r2-holdout-contrast-da-0-a0",
+        "r2-holdout-contrast-da-0-a1",
+        "r2-holdout-contrast-da-0-b0",
+        "r2-holdout-contrast-da-0-b1",
+        "r2-holdout-contrast-da-0-both"
+      ],
+      "id": "r2-holdout-contrast-da-0-1-substitution-negative",
+      "query": "vare NOT ond",
+      "negativeQuery": "ond",
+      "expectedIds": [
+        "r2-holdout-contrast-da-0-context",
+        "r2-holdout-contrast-da-0-symbol"
+      ],
+      "blockedIds": [
+        "r2-holdout-contrast-da-0-a0",
+        "r2-holdout-contrast-da-0-a1",
+        "r2-holdout-contrast-da-0-b0",
+        "r2-holdout-contrast-da-0-b1",
+        "r2-holdout-contrast-da-0-both"
+      ],
+      "protectedIds": [],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-holdout-contrast-da-0-symbol",
+        "r2-holdout-contrast-da-3-both",
+        "r2-holdout-contrast-da-3-b0",
+        "r2-holdout-reorder-24-target",
+        "r2-holdout-contrast-da-3-a1",
+        "r2-holdout-contrast-da-1-b1",
+        "r2-holdout-reorder-8-target",
+        "r2-holdout-contrast-da-2-a0",
+        "r2-holdout-contrast-da-2-context",
+        "r2-holdout-contrast-da-0-b0",
+        "r2-holdout-reorder-8-multi",
+        "r2-holdout-contrast-da-2-both"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-holdout-contrast-da-0-symbol",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-da-3-both",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-da-3-b0",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-reorder-24-target",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-da-3-a1",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-da-1-b1",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-reorder-8-target",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-da-2-a0",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-da-2-context",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-da-0-b0",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-reorder-8-multi",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-da-2-both",
+          "score": 0.9477313428334171
+        }
+      ],
+      "topScore": 0.9477313428334171,
+      "topTieIds": [
+        "r2-holdout-contrast-da-0-symbol",
+        "r2-holdout-contrast-da-3-both",
+        "r2-holdout-contrast-da-3-b0",
+        "r2-holdout-reorder-24-target",
+        "r2-holdout-contrast-da-3-a1",
+        "r2-holdout-contrast-da-1-b1",
+        "r2-holdout-reorder-8-target",
+        "r2-holdout-contrast-da-2-a0",
+        "r2-holdout-contrast-da-2-context",
+        "r2-holdout-contrast-da-0-b0",
+        "r2-holdout-reorder-8-multi",
+        "r2-holdout-contrast-da-2-both",
+        "r2-holdout-reorder-24-near",
+        "r2-holdout-contrast-da-3-b1",
+        "r2-holdout-contrast-da-0-a1",
+        "r2-holdout-reorder-8-scaffold",
+        "r2-holdout-contrast-da-0-context",
+        "r2-holdout-contrast-da-0-a0",
+        "r2-holdout-contrast-da-2-a1",
+        "r2-holdout-contrast-da-2-b0",
+        "r2-holdout-contrast-da-2-b1",
+        "r2-holdout-reorder-8-near",
+        "r2-holdout-contrast-da-1-b0",
+        "r2-holdout-contrast-da-3-a0",
+        "r2-holdout-reorder-24-multi",
+        "r2-holdout-contrast-da-1-symbol",
+        "r2-holdout-contrast-da-1-context",
+        "r2-holdout-contrast-da-0-both",
+        "r2-holdout-contrast-da-1-a1",
+        "r2-holdout-contrast-da-1-a0",
+        "r2-holdout-contrast-da-3-symbol",
+        "r2-holdout-contrast-da-2-symbol",
+        "r2-holdout-contrast-da-0-b1",
+        "r2-holdout-reorder-24-scaffold",
+        "r2-holdout-contrast-da-3-context",
+        "r2-holdout-contrast-da-1-both"
+      ]
+    },
+    {
+      "family": "r2-holdout-contrast-da-1",
+      "language": "da",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "rose",
+      "mutated": "uose",
+      "sourceIds": [
+        "r2-holdout-contrast-da-1-b0",
+        "r2-holdout-contrast-da-1-b1",
+        "r2-holdout-contrast-da-1-both"
+      ],
+      "id": "r2-holdout-contrast-da-1-1-substitution-negative",
+      "query": "vare NOT uose",
+      "negativeQuery": "uose",
+      "expectedIds": [
+        "r2-holdout-contrast-da-1-a0",
+        "r2-holdout-contrast-da-1-a1",
+        "r2-holdout-contrast-da-1-context",
+        "r2-holdout-contrast-da-1-symbol"
+      ],
+      "blockedIds": [
+        "r2-holdout-contrast-da-1-b0",
+        "r2-holdout-contrast-da-1-b1",
+        "r2-holdout-contrast-da-1-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-da-1-a0",
+        "r2-holdout-contrast-da-1-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-holdout-contrast-da-0-symbol",
+        "r2-holdout-contrast-da-3-both",
+        "r2-holdout-contrast-da-3-b0",
+        "r2-holdout-contrast-da-3-a1",
+        "r2-holdout-reorder-8-target",
+        "r2-holdout-contrast-da-2-a0",
+        "r2-holdout-contrast-da-2-context",
+        "r2-holdout-contrast-da-0-b0",
+        "r2-holdout-reorder-8-multi",
+        "r2-holdout-contrast-da-2-both",
+        "r2-holdout-contrast-da-3-b1",
+        "r2-holdout-contrast-da-0-a1"
+      ],
+      "returnedCount": 28,
+      "topMatches": [
+        {
+          "id": "r2-holdout-contrast-da-0-symbol",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-da-3-both",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-da-3-b0",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-da-3-a1",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-reorder-8-target",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-da-2-a0",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-da-2-context",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-da-0-b0",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-reorder-8-multi",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-da-2-both",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-da-3-b1",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-da-0-a1",
+          "score": 0.9477313428334171
+        }
+      ],
+      "topScore": 0.9477313428334171,
+      "topTieIds": [
+        "r2-holdout-contrast-da-0-symbol",
+        "r2-holdout-contrast-da-3-both",
+        "r2-holdout-contrast-da-3-b0",
+        "r2-holdout-contrast-da-3-a1",
+        "r2-holdout-reorder-8-target",
+        "r2-holdout-contrast-da-2-a0",
+        "r2-holdout-contrast-da-2-context",
+        "r2-holdout-contrast-da-0-b0",
+        "r2-holdout-reorder-8-multi",
+        "r2-holdout-contrast-da-2-both",
+        "r2-holdout-contrast-da-3-b1",
+        "r2-holdout-contrast-da-0-a1",
+        "r2-holdout-reorder-8-scaffold",
+        "r2-holdout-contrast-da-0-context",
+        "r2-holdout-contrast-da-0-a0",
+        "r2-holdout-contrast-da-2-a1",
+        "r2-holdout-contrast-da-2-b0",
+        "r2-holdout-contrast-da-2-b1",
+        "r2-holdout-reorder-8-near",
+        "r2-holdout-contrast-da-3-a0",
+        "r2-holdout-contrast-da-1-symbol",
+        "r2-holdout-contrast-da-1-context",
+        "r2-holdout-contrast-da-0-both",
+        "r2-holdout-contrast-da-3-symbol",
+        "r2-holdout-contrast-da-2-symbol",
+        "r2-holdout-contrast-da-0-b1",
+        "r2-holdout-reorder-24-scaffold",
+        "r2-holdout-contrast-da-3-context"
+      ]
+    },
+    {
+      "family": "r2-holdout-contrast-da-2",
+      "language": "da",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "sæk",
+      "mutated": "sdk",
+      "sourceIds": [
+        "r2-holdout-contrast-da-2-a0",
+        "r2-holdout-contrast-da-2-a1",
+        "r2-holdout-contrast-da-2-both"
+      ],
+      "id": "r2-holdout-contrast-da-2-0-substitution-negative",
+      "query": "NOT sdk",
+      "negativeQuery": "sdk",
+      "blockedIds": [
+        "r2-holdout-contrast-da-2-a0",
+        "r2-holdout-contrast-da-2-a1",
+        "r2-holdout-contrast-da-2-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-da-2-b0",
+        "r2-holdout-contrast-da-2-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000617:date",
+        "row-001232:phone",
+        "row-000583:note",
+        "row-001319:address",
+        "row-001468:email",
+        "row-000869:code",
+        "row-001272:url",
+        "row-001335:name",
+        "row-000819:date",
+        "row-000458:phone",
+        "row-000919:code",
+        "row-001223:note"
+      ],
+      "returnedCount": 20000,
+      "topMatches": [
+        {
+          "id": "row-000617:date",
+          "score": null
+        },
+        {
+          "id": "row-001232:phone",
+          "score": null
+        },
+        {
+          "id": "row-000583:note",
+          "score": null
+        },
+        {
+          "id": "row-001319:address",
+          "score": null
+        },
+        {
+          "id": "row-001468:email",
+          "score": null
+        },
+        {
+          "id": "row-000869:code",
+          "score": null
+        },
+        {
+          "id": "row-001272:url",
+          "score": null
+        },
+        {
+          "id": "row-001335:name",
+          "score": null
+        },
+        {
+          "id": "row-000819:date",
+          "score": null
+        },
+        {
+          "id": "row-000458:phone",
+          "score": null
+        },
+        {
+          "id": "row-000919:code",
+          "score": null
+        },
+        {
+          "id": "row-001223:note",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-holdout-contrast-da-3",
+      "language": "da",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "kurs",
+      "mutated": "kurl",
+      "sourceIds": [
+        "r2-holdout-contrast-da-3-b0",
+        "r2-holdout-contrast-da-3-b1",
+        "r2-holdout-contrast-da-3-both"
+      ],
+      "id": "r2-holdout-contrast-da-3-1-substitution-negative",
+      "query": "vare NOT kurl",
+      "negativeQuery": "kurl",
+      "expectedIds": [
+        "r2-holdout-contrast-da-3-a0",
+        "r2-holdout-contrast-da-3-a1",
+        "r2-holdout-contrast-da-3-context",
+        "r2-holdout-contrast-da-3-symbol"
+      ],
+      "blockedIds": [
+        "r2-holdout-contrast-da-3-b0",
+        "r2-holdout-contrast-da-3-b1",
+        "r2-holdout-contrast-da-3-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-da-3-a0",
+        "r2-holdout-contrast-da-3-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-holdout-contrast-da-0-symbol",
+        "r2-holdout-reorder-24-target",
+        "r2-holdout-contrast-da-1-b1",
+        "r2-holdout-reorder-8-target",
+        "r2-holdout-contrast-da-2-a0",
+        "r2-holdout-contrast-da-2-context",
+        "r2-holdout-contrast-da-0-b0",
+        "r2-holdout-reorder-8-multi",
+        "r2-holdout-contrast-da-2-both",
+        "r2-holdout-reorder-24-near",
+        "r2-holdout-contrast-da-0-a1",
+        "r2-holdout-reorder-8-scaffold"
+      ],
+      "returnedCount": 31,
+      "topMatches": [
+        {
+          "id": "r2-holdout-contrast-da-0-symbol",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-reorder-24-target",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-da-1-b1",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-reorder-8-target",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-da-2-a0",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-da-2-context",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-da-0-b0",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-reorder-8-multi",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-da-2-both",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-reorder-24-near",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-da-0-a1",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-reorder-8-scaffold",
+          "score": 0.9477313428334171
+        }
+      ],
+      "topScore": 0.9477313428334171,
+      "topTieIds": [
+        "r2-holdout-contrast-da-0-symbol",
+        "r2-holdout-reorder-24-target",
+        "r2-holdout-contrast-da-1-b1",
+        "r2-holdout-reorder-8-target",
+        "r2-holdout-contrast-da-2-a0",
+        "r2-holdout-contrast-da-2-context",
+        "r2-holdout-contrast-da-0-b0",
+        "r2-holdout-reorder-8-multi",
+        "r2-holdout-contrast-da-2-both",
+        "r2-holdout-reorder-24-near",
+        "r2-holdout-contrast-da-0-a1",
+        "r2-holdout-reorder-8-scaffold",
+        "r2-holdout-contrast-da-0-context",
+        "r2-holdout-contrast-da-0-a0",
+        "r2-holdout-contrast-da-2-a1",
+        "r2-holdout-contrast-da-2-b0",
+        "r2-holdout-contrast-da-2-b1",
+        "r2-holdout-reorder-8-near",
+        "r2-holdout-contrast-da-1-b0",
+        "r2-holdout-reorder-24-multi",
+        "r2-holdout-contrast-da-1-symbol",
+        "r2-holdout-contrast-da-1-context",
+        "r2-holdout-contrast-da-0-both",
+        "r2-holdout-contrast-da-1-a1",
+        "r2-holdout-contrast-da-1-a0",
+        "r2-holdout-contrast-da-3-symbol",
+        "r2-holdout-contrast-da-2-symbol",
+        "r2-holdout-contrast-da-0-b1",
+        "r2-holdout-reorder-24-scaffold",
+        "r2-holdout-contrast-da-3-context",
+        "r2-holdout-contrast-da-1-both"
+      ]
+    },
+    {
+      "family": "r2-holdout-contrast-fi-1",
+      "language": "fi",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "saha",
+      "mutated": "sama",
+      "sourceIds": [
+        "r2-holdout-contrast-fi-1-a0",
+        "r2-holdout-contrast-fi-1-a1",
+        "r2-holdout-contrast-fi-1-both"
+      ],
+      "id": "r2-holdout-contrast-fi-1-0-substitution-negative",
+      "query": "NOT sama",
+      "negativeQuery": "sama",
+      "blockedIds": [
+        "r2-holdout-contrast-fi-1-a0",
+        "r2-holdout-contrast-fi-1-a1",
+        "r2-holdout-contrast-fi-1-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-fi-1-b0",
+        "r2-holdout-contrast-fi-1-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000617:date",
+        "row-001232:phone",
+        "row-000583:note",
+        "row-001319:address",
+        "row-001468:email",
+        "row-000869:code",
+        "row-001272:url",
+        "row-001335:name",
+        "row-000819:date",
+        "row-000458:phone",
+        "row-000919:code",
+        "row-001223:note"
+      ],
+      "returnedCount": 19996,
+      "topMatches": [
+        {
+          "id": "row-000617:date",
+          "score": null
+        },
+        {
+          "id": "row-001232:phone",
+          "score": null
+        },
+        {
+          "id": "row-000583:note",
+          "score": null
+        },
+        {
+          "id": "row-001319:address",
+          "score": null
+        },
+        {
+          "id": "row-001468:email",
+          "score": null
+        },
+        {
+          "id": "row-000869:code",
+          "score": null
+        },
+        {
+          "id": "row-001272:url",
+          "score": null
+        },
+        {
+          "id": "row-001335:name",
+          "score": null
+        },
+        {
+          "id": "row-000819:date",
+          "score": null
+        },
+        {
+          "id": "row-000458:phone",
+          "score": null
+        },
+        {
+          "id": "row-000919:code",
+          "score": null
+        },
+        {
+          "id": "row-001223:note",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-holdout-contrast-fi-1",
+      "language": "fi",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "sana",
+      "mutated": "sant",
+      "sourceIds": [
+        "r2-holdout-contrast-fi-1-b0",
+        "r2-holdout-contrast-fi-1-b1",
+        "r2-holdout-contrast-fi-1-both"
+      ],
+      "id": "r2-holdout-contrast-fi-1-1-substitution-negative",
+      "query": "tuote NOT sant",
+      "negativeQuery": "sant",
+      "expectedIds": [
+        "r2-holdout-contrast-fi-1-a0",
+        "r2-holdout-contrast-fi-1-a1",
+        "r2-holdout-contrast-fi-1-context",
+        "r2-holdout-contrast-fi-1-symbol"
+      ],
+      "blockedIds": [
+        "r2-holdout-contrast-fi-1-b0",
+        "r2-holdout-contrast-fi-1-b1",
+        "r2-holdout-contrast-fi-1-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-fi-1-a0",
+        "r2-holdout-contrast-fi-1-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-holdout-contrast-fi-3-symbol",
+        "r2-holdout-reorder-9-target",
+        "r2-holdout-contrast-fi-3-a1",
+        "r2-holdout-contrast-fi-1-a0",
+        "r2-holdout-contrast-fi-3-b0",
+        "r2-holdout-contrast-fi-2-a1",
+        "r2-holdout-reorder-9-multi",
+        "r2-holdout-reorder-25-multi",
+        "r2-holdout-contrast-fi-2-a0",
+        "r2-holdout-contrast-fi-0-a1",
+        "r2-holdout-contrast-fi-1-both",
+        "r2-holdout-contrast-fi-3-b1"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-holdout-contrast-fi-3-symbol",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-reorder-9-target",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-fi-3-a1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-fi-1-a0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-fi-3-b0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-fi-2-a1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-reorder-9-multi",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-reorder-25-multi",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-fi-2-a0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-fi-0-a1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-fi-1-both",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-fi-3-b1",
+          "score": 0.950278670532427
+        }
+      ],
+      "topScore": 0.950278670532427,
+      "topTieIds": [
+        "r2-holdout-contrast-fi-3-symbol",
+        "r2-holdout-reorder-9-target",
+        "r2-holdout-contrast-fi-3-a1",
+        "r2-holdout-contrast-fi-1-a0",
+        "r2-holdout-contrast-fi-3-b0",
+        "r2-holdout-contrast-fi-2-a1",
+        "r2-holdout-reorder-9-multi",
+        "r2-holdout-reorder-25-multi",
+        "r2-holdout-contrast-fi-2-a0",
+        "r2-holdout-contrast-fi-0-a1",
+        "r2-holdout-contrast-fi-1-both",
+        "r2-holdout-contrast-fi-3-b1",
+        "r2-holdout-reorder-25-near",
+        "r2-holdout-contrast-fi-1-symbol",
+        "r2-holdout-contrast-fi-0-b0",
+        "r2-holdout-contrast-fi-2-b1",
+        "r2-holdout-contrast-fi-0-b1",
+        "r2-holdout-contrast-fi-0-context",
+        "r2-holdout-contrast-fi-0-a0",
+        "r2-holdout-reorder-25-target",
+        "r2-holdout-contrast-fi-1-a1",
+        "r2-holdout-contrast-fi-1-b0",
+        "r2-holdout-contrast-fi-3-context",
+        "r2-holdout-contrast-fi-2-symbol",
+        "r2-holdout-contrast-fi-1-b1",
+        "r2-holdout-contrast-fi-2-context",
+        "r2-holdout-contrast-fi-0-symbol",
+        "r2-holdout-reorder-9-near",
+        "r2-holdout-contrast-fi-2-b0",
+        "r2-holdout-contrast-fi-3-a0",
+        "r2-holdout-contrast-fi-2-both",
+        "r2-holdout-contrast-fi-0-both",
+        "r2-holdout-contrast-fi-1-context",
+        "r2-holdout-reorder-25-scaffold",
+        "r2-holdout-contrast-fi-3-both",
+        "r2-holdout-reorder-9-scaffold"
+      ]
+    },
+    {
+      "family": "r2-holdout-contrast-fi-3",
+      "language": "fi",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "kori",
+      "mutated": "koki",
+      "sourceIds": [
+        "r2-holdout-contrast-fi-3-a0",
+        "r2-holdout-contrast-fi-3-a1",
+        "r2-holdout-contrast-fi-3-both"
+      ],
+      "id": "r2-holdout-contrast-fi-3-0-substitution-negative",
+      "query": "NOT koki",
+      "negativeQuery": "koki",
+      "blockedIds": [
+        "r2-holdout-contrast-fi-3-a0",
+        "r2-holdout-contrast-fi-3-a1",
+        "r2-holdout-contrast-fi-3-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-fi-3-b0",
+        "r2-holdout-contrast-fi-3-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000617:date",
+        "row-001232:phone",
+        "row-000583:note",
+        "row-001319:address",
+        "row-001468:email",
+        "row-000869:code",
+        "row-001272:url",
+        "row-001335:name",
+        "row-000819:date",
+        "row-000458:phone",
+        "row-000919:code",
+        "row-001223:note"
+      ],
+      "returnedCount": 19897,
+      "topMatches": [
+        {
+          "id": "row-000617:date",
+          "score": null
+        },
+        {
+          "id": "row-001232:phone",
+          "score": null
+        },
+        {
+          "id": "row-000583:note",
+          "score": null
+        },
+        {
+          "id": "row-001319:address",
+          "score": null
+        },
+        {
+          "id": "row-001468:email",
+          "score": null
+        },
+        {
+          "id": "row-000869:code",
+          "score": null
+        },
+        {
+          "id": "row-001272:url",
+          "score": null
+        },
+        {
+          "id": "row-001335:name",
+          "score": null
+        },
+        {
+          "id": "row-000819:date",
+          "score": null
+        },
+        {
+          "id": "row-000458:phone",
+          "score": null
+        },
+        {
+          "id": "row-000919:code",
+          "score": null
+        },
+        {
+          "id": "row-001223:note",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-holdout-contrast-fi-3",
+      "language": "fi",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "koti",
+      "mutated": "kotr",
+      "sourceIds": [
+        "r2-holdout-contrast-fi-3-b0",
+        "r2-holdout-contrast-fi-3-b1",
+        "r2-holdout-contrast-fi-3-both"
+      ],
+      "id": "r2-holdout-contrast-fi-3-1-substitution-negative",
+      "query": "tuote NOT kotr",
+      "negativeQuery": "kotr",
+      "expectedIds": [
+        "r2-holdout-contrast-fi-3-a0",
+        "r2-holdout-contrast-fi-3-a1",
+        "r2-holdout-contrast-fi-3-context",
+        "r2-holdout-contrast-fi-3-symbol"
+      ],
+      "blockedIds": [
+        "r2-holdout-contrast-fi-3-b0",
+        "r2-holdout-contrast-fi-3-b1",
+        "r2-holdout-contrast-fi-3-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-fi-3-a0",
+        "r2-holdout-contrast-fi-3-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-holdout-contrast-fi-3-symbol",
+        "r2-holdout-reorder-9-target",
+        "r2-holdout-contrast-fi-1-a0",
+        "r2-holdout-contrast-fi-2-a1",
+        "r2-holdout-reorder-9-multi",
+        "r2-holdout-reorder-25-multi",
+        "r2-holdout-contrast-fi-2-a0",
+        "r2-holdout-contrast-fi-0-a1",
+        "r2-holdout-contrast-fi-1-both",
+        "r2-holdout-reorder-25-near",
+        "r2-holdout-contrast-fi-1-symbol",
+        "r2-holdout-contrast-fi-0-b0"
+      ],
+      "returnedCount": 31,
+      "topMatches": [
+        {
+          "id": "r2-holdout-contrast-fi-3-symbol",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-reorder-9-target",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-fi-1-a0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-fi-2-a1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-reorder-9-multi",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-reorder-25-multi",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-fi-2-a0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-fi-0-a1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-fi-1-both",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-reorder-25-near",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-fi-1-symbol",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-fi-0-b0",
+          "score": 0.950278670532427
+        }
+      ],
+      "topScore": 0.950278670532427,
+      "topTieIds": [
+        "r2-holdout-contrast-fi-3-symbol",
+        "r2-holdout-reorder-9-target",
+        "r2-holdout-contrast-fi-1-a0",
+        "r2-holdout-contrast-fi-2-a1",
+        "r2-holdout-reorder-9-multi",
+        "r2-holdout-reorder-25-multi",
+        "r2-holdout-contrast-fi-2-a0",
+        "r2-holdout-contrast-fi-0-a1",
+        "r2-holdout-contrast-fi-1-both",
+        "r2-holdout-reorder-25-near",
+        "r2-holdout-contrast-fi-1-symbol",
+        "r2-holdout-contrast-fi-0-b0",
+        "r2-holdout-contrast-fi-2-b1",
+        "r2-holdout-contrast-fi-0-b1",
+        "r2-holdout-contrast-fi-0-context",
+        "r2-holdout-contrast-fi-0-a0",
+        "r2-holdout-reorder-25-target",
+        "r2-holdout-contrast-fi-1-a1",
+        "r2-holdout-contrast-fi-1-b0",
+        "r2-holdout-contrast-fi-3-context",
+        "r2-holdout-contrast-fi-2-symbol",
+        "r2-holdout-contrast-fi-1-b1",
+        "r2-holdout-contrast-fi-2-context",
+        "r2-holdout-contrast-fi-0-symbol",
+        "r2-holdout-reorder-9-near",
+        "r2-holdout-contrast-fi-2-b0",
+        "r2-holdout-contrast-fi-2-both",
+        "r2-holdout-contrast-fi-0-both",
+        "r2-holdout-contrast-fi-1-context",
+        "r2-holdout-reorder-25-scaffold",
+        "r2-holdout-reorder-9-scaffold"
+      ]
+    },
+    {
+      "family": "r2-holdout-contrast-cs-0",
+      "language": "cs",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "les",
+      "mutated": "lee",
+      "sourceIds": [
+        "r2-holdout-contrast-cs-0-a0",
+        "r2-holdout-contrast-cs-0-a1",
+        "r2-holdout-contrast-cs-0-both"
+      ],
+      "id": "r2-holdout-contrast-cs-0-0-substitution-negative",
+      "query": "NOT lee",
+      "negativeQuery": "lee",
+      "blockedIds": [
+        "r2-holdout-contrast-cs-0-a0",
+        "r2-holdout-contrast-cs-0-a1",
+        "r2-holdout-contrast-cs-0-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-cs-0-b0",
+        "r2-holdout-contrast-cs-0-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000617:date",
+        "row-001232:phone",
+        "row-000583:note",
+        "row-001319:address",
+        "row-001468:email",
+        "row-000869:code",
+        "row-001272:url",
+        "row-001335:name",
+        "row-000819:date",
+        "row-000458:phone",
+        "row-000919:code",
+        "row-001223:note"
+      ],
+      "returnedCount": 19921,
+      "topMatches": [
+        {
+          "id": "row-000617:date",
+          "score": null
+        },
+        {
+          "id": "row-001232:phone",
+          "score": null
+        },
+        {
+          "id": "row-000583:note",
+          "score": null
+        },
+        {
+          "id": "row-001319:address",
+          "score": null
+        },
+        {
+          "id": "row-001468:email",
+          "score": null
+        },
+        {
+          "id": "row-000869:code",
+          "score": null
+        },
+        {
+          "id": "row-001272:url",
+          "score": null
+        },
+        {
+          "id": "row-001335:name",
+          "score": null
+        },
+        {
+          "id": "row-000819:date",
+          "score": null
+        },
+        {
+          "id": "row-000458:phone",
+          "score": null
+        },
+        {
+          "id": "row-000919:code",
+          "score": null
+        },
+        {
+          "id": "row-001223:note",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-holdout-contrast-cs-0",
+      "language": "cs",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "led",
+      "mutated": "lld",
+      "sourceIds": [
+        "r2-holdout-contrast-cs-0-b0",
+        "r2-holdout-contrast-cs-0-b1",
+        "r2-holdout-contrast-cs-0-both"
+      ],
+      "id": "r2-holdout-contrast-cs-0-1-substitution-negative",
+      "query": "položka NOT lld",
+      "negativeQuery": "lld",
+      "expectedIds": [
+        "r2-holdout-contrast-cs-0-a0",
+        "r2-holdout-contrast-cs-0-a1",
+        "r2-holdout-contrast-cs-0-context",
+        "r2-holdout-contrast-cs-0-symbol"
+      ],
+      "blockedIds": [
+        "r2-holdout-contrast-cs-0-b0",
+        "r2-holdout-contrast-cs-0-b1",
+        "r2-holdout-contrast-cs-0-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-cs-0-a0",
+        "r2-holdout-contrast-cs-0-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-holdout-contrast-cs-3-context",
+        "r2-holdout-reorder-27-near",
+        "r2-holdout-reorder-11-near",
+        "r2-holdout-contrast-cs-2-a1",
+        "r2-holdout-contrast-cs-2-b0",
+        "r2-holdout-contrast-cs-2-both",
+        "r2-holdout-contrast-cs-2-context",
+        "r2-holdout-contrast-cs-3-symbol",
+        "r2-holdout-contrast-cs-0-a1",
+        "r2-holdout-contrast-cs-3-a0",
+        "r2-holdout-contrast-cs-3-b0",
+        "r2-holdout-reorder-27-scaffold"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-holdout-contrast-cs-3-context",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-holdout-reorder-27-near",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-holdout-reorder-11-near",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-holdout-contrast-cs-2-a1",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-holdout-contrast-cs-2-b0",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-holdout-contrast-cs-2-both",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-holdout-contrast-cs-2-context",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-holdout-contrast-cs-3-symbol",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-holdout-contrast-cs-0-a1",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-holdout-contrast-cs-3-a0",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-holdout-contrast-cs-3-b0",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-holdout-reorder-27-scaffold",
+          "score": 0.9642269647912478
+        }
+      ],
+      "topScore": 0.9642269647912478,
+      "topTieIds": [
+        "r2-holdout-contrast-cs-3-context",
+        "r2-holdout-reorder-27-near",
+        "r2-holdout-reorder-11-near",
+        "r2-holdout-contrast-cs-2-a1",
+        "r2-holdout-contrast-cs-2-b0",
+        "r2-holdout-contrast-cs-2-both",
+        "r2-holdout-contrast-cs-2-context",
+        "r2-holdout-contrast-cs-3-symbol",
+        "r2-holdout-contrast-cs-0-a1",
+        "r2-holdout-contrast-cs-3-a0",
+        "r2-holdout-contrast-cs-3-b0",
+        "r2-holdout-reorder-27-scaffold",
+        "r2-holdout-reorder-27-target",
+        "r2-holdout-contrast-cs-1-b1",
+        "r2-holdout-reorder-27-multi",
+        "r2-holdout-contrast-cs-0-a0",
+        "r2-holdout-contrast-cs-3-both",
+        "r2-holdout-contrast-cs-1-both",
+        "r2-holdout-contrast-cs-2-b1",
+        "r2-holdout-contrast-cs-1-a1",
+        "r2-holdout-reorder-11-target",
+        "r2-holdout-reorder-11-multi",
+        "r2-holdout-contrast-cs-0-symbol",
+        "r2-holdout-contrast-cs-0-both",
+        "r2-holdout-contrast-cs-2-a0",
+        "r2-holdout-contrast-cs-1-a0",
+        "r2-holdout-contrast-cs-1-symbol",
+        "r2-holdout-contrast-cs-0-b1",
+        "r2-holdout-contrast-cs-0-context",
+        "r2-holdout-reorder-11-scaffold",
+        "r2-holdout-contrast-cs-0-b0",
+        "r2-holdout-contrast-cs-1-b0",
+        "r2-holdout-contrast-cs-3-b1",
+        "r2-holdout-contrast-cs-2-symbol",
+        "r2-holdout-contrast-cs-1-context",
+        "r2-holdout-contrast-cs-3-a1"
+      ]
+    },
+    {
+      "family": "r2-holdout-contrast-cs-1",
+      "language": "cs",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "sůl",
+      "mutated": "shl",
+      "sourceIds": [
+        "r2-holdout-contrast-cs-1-a0",
+        "r2-holdout-contrast-cs-1-a1",
+        "r2-holdout-contrast-cs-1-both"
+      ],
+      "id": "r2-holdout-contrast-cs-1-0-substitution-negative",
+      "query": "NOT shl",
+      "negativeQuery": "shl",
+      "blockedIds": [
+        "r2-holdout-contrast-cs-1-a0",
+        "r2-holdout-contrast-cs-1-a1",
+        "r2-holdout-contrast-cs-1-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-cs-1-b0",
+        "r2-holdout-contrast-cs-1-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000617:date",
+        "row-001232:phone",
+        "row-000583:note",
+        "row-001319:address",
+        "row-001468:email",
+        "row-000869:code",
+        "row-001272:url",
+        "row-001335:name",
+        "row-000819:date",
+        "row-000458:phone",
+        "row-000919:code",
+        "row-001223:note"
+      ],
+      "returnedCount": 20000,
+      "topMatches": [
+        {
+          "id": "row-000617:date",
+          "score": null
+        },
+        {
+          "id": "row-001232:phone",
+          "score": null
+        },
+        {
+          "id": "row-000583:note",
+          "score": null
+        },
+        {
+          "id": "row-001319:address",
+          "score": null
+        },
+        {
+          "id": "row-001468:email",
+          "score": null
+        },
+        {
+          "id": "row-000869:code",
+          "score": null
+        },
+        {
+          "id": "row-001272:url",
+          "score": null
+        },
+        {
+          "id": "row-001335:name",
+          "score": null
+        },
+        {
+          "id": "row-000819:date",
+          "score": null
+        },
+        {
+          "id": "row-000458:phone",
+          "score": null
+        },
+        {
+          "id": "row-000919:code",
+          "score": null
+        },
+        {
+          "id": "row-001223:note",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-holdout-contrast-ro-0",
+      "language": "ro",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "pat",
+      "mutated": "pst",
+      "sourceIds": [
+        "r2-holdout-contrast-ro-0-a0",
+        "r2-holdout-contrast-ro-0-a1",
+        "r2-holdout-contrast-ro-0-both"
+      ],
+      "id": "r2-holdout-contrast-ro-0-0-substitution-negative",
+      "query": "NOT pst",
+      "negativeQuery": "pst",
+      "blockedIds": [
+        "r2-holdout-contrast-ro-0-a0",
+        "r2-holdout-contrast-ro-0-a1",
+        "r2-holdout-contrast-ro-0-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-ro-0-b0",
+        "r2-holdout-contrast-ro-0-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000617:date",
+        "row-001232:phone",
+        "row-000583:note",
+        "row-001319:address",
+        "row-001468:email",
+        "row-000869:code",
+        "row-001272:url",
+        "row-001335:name",
+        "row-000819:date",
+        "row-000458:phone",
+        "row-000919:code",
+        "row-001223:note"
+      ],
+      "returnedCount": 19999,
+      "topMatches": [
+        {
+          "id": "row-000617:date",
+          "score": null
+        },
+        {
+          "id": "row-001232:phone",
+          "score": null
+        },
+        {
+          "id": "row-000583:note",
+          "score": null
+        },
+        {
+          "id": "row-001319:address",
+          "score": null
+        },
+        {
+          "id": "row-001468:email",
+          "score": null
+        },
+        {
+          "id": "row-000869:code",
+          "score": null
+        },
+        {
+          "id": "row-001272:url",
+          "score": null
+        },
+        {
+          "id": "row-001335:name",
+          "score": null
+        },
+        {
+          "id": "row-000819:date",
+          "score": null
+        },
+        {
+          "id": "row-000458:phone",
+          "score": null
+        },
+        {
+          "id": "row-000919:code",
+          "score": null
+        },
+        {
+          "id": "row-001223:note",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-holdout-contrast-ro-0",
+      "language": "ro",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "sat",
+      "mutated": "zat",
+      "sourceIds": [
+        "r2-holdout-contrast-ro-0-b0",
+        "r2-holdout-contrast-ro-0-b1",
+        "r2-holdout-contrast-ro-0-both"
+      ],
+      "id": "r2-holdout-contrast-ro-0-1-substitution-negative",
+      "query": "produs NOT zat",
+      "negativeQuery": "zat",
+      "expectedIds": [
+        "r2-holdout-contrast-ro-0-a0",
+        "r2-holdout-contrast-ro-0-a1",
+        "r2-holdout-contrast-ro-0-context",
+        "r2-holdout-contrast-ro-0-symbol"
+      ],
+      "blockedIds": [
+        "r2-holdout-contrast-ro-0-b0",
+        "r2-holdout-contrast-ro-0-b1",
+        "r2-holdout-contrast-ro-0-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-ro-0-a0",
+        "r2-holdout-contrast-ro-0-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-holdout-contrast-ro-3-symbol",
+        "r2-holdout-contrast-ro-1-symbol",
+        "r2-holdout-contrast-ro-0-a0",
+        "r2-holdout-contrast-ro-0-symbol",
+        "r2-holdout-contrast-ro-0-context",
+        "r2-holdout-contrast-ro-2-context",
+        "r2-holdout-reorder-12-near",
+        "r2-holdout-contrast-ro-0-both",
+        "r2-holdout-reorder-28-near",
+        "r2-holdout-contrast-ro-1-b0",
+        "r2-holdout-contrast-ro-1-b1",
+        "r2-holdout-contrast-ro-0-a1"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-holdout-contrast-ro-3-symbol",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-ro-1-symbol",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-ro-0-a0",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-ro-0-symbol",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-ro-0-context",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-ro-2-context",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-reorder-12-near",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-ro-0-both",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-reorder-28-near",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-ro-1-b0",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-ro-1-b1",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-ro-0-a1",
+          "score": 0.958390465520947
+        }
+      ],
+      "topScore": 0.958390465520947,
+      "topTieIds": [
+        "r2-holdout-contrast-ro-3-symbol",
+        "r2-holdout-contrast-ro-1-symbol",
+        "r2-holdout-contrast-ro-0-a0",
+        "r2-holdout-contrast-ro-0-symbol",
+        "r2-holdout-contrast-ro-0-context",
+        "r2-holdout-contrast-ro-2-context",
+        "r2-holdout-reorder-12-near",
+        "r2-holdout-contrast-ro-0-both",
+        "r2-holdout-reorder-28-near",
+        "r2-holdout-contrast-ro-1-b0",
+        "r2-holdout-contrast-ro-1-b1",
+        "r2-holdout-contrast-ro-0-a1",
+        "r2-holdout-contrast-ro-1-both",
+        "r2-holdout-contrast-ro-0-b0",
+        "r2-holdout-contrast-ro-3-a1",
+        "r2-holdout-contrast-ro-2-both",
+        "r2-holdout-reorder-12-scaffold",
+        "r2-holdout-reorder-12-target",
+        "r2-holdout-contrast-ro-1-context",
+        "r2-holdout-contrast-ro-3-a0",
+        "r2-holdout-contrast-ro-2-a1",
+        "r2-holdout-reorder-28-scaffold",
+        "r2-holdout-contrast-ro-3-context",
+        "r2-holdout-contrast-ro-2-b1",
+        "r2-holdout-contrast-ro-1-a1",
+        "r2-holdout-reorder-28-multi",
+        "r2-holdout-contrast-ro-1-a0",
+        "r2-holdout-contrast-ro-2-a0",
+        "r2-holdout-contrast-ro-2-b0",
+        "r2-holdout-contrast-ro-3-b1",
+        "r2-holdout-contrast-ro-0-b1",
+        "r2-holdout-contrast-ro-2-symbol",
+        "r2-holdout-reorder-12-multi",
+        "r2-holdout-contrast-ro-3-both",
+        "r2-holdout-reorder-28-target",
+        "r2-holdout-contrast-ro-3-b0"
+      ]
+    },
+    {
+      "family": "r2-holdout-contrast-ro-1",
+      "language": "ro",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "mâine",
+      "mutated": "xâine",
+      "sourceIds": [
+        "r2-holdout-contrast-ro-1-b0",
+        "r2-holdout-contrast-ro-1-b1",
+        "r2-holdout-contrast-ro-1-both"
+      ],
+      "id": "r2-holdout-contrast-ro-1-1-substitution-negative",
+      "query": "produs NOT xâine",
+      "negativeQuery": "xâine",
+      "expectedIds": [
+        "r2-holdout-contrast-ro-1-a0",
+        "r2-holdout-contrast-ro-1-a1",
+        "r2-holdout-contrast-ro-1-context",
+        "r2-holdout-contrast-ro-1-symbol"
+      ],
+      "blockedIds": [
+        "r2-holdout-contrast-ro-1-b0",
+        "r2-holdout-contrast-ro-1-b1",
+        "r2-holdout-contrast-ro-1-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-ro-1-a0",
+        "r2-holdout-contrast-ro-1-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-holdout-contrast-ro-3-symbol",
+        "r2-holdout-contrast-ro-1-symbol",
+        "r2-holdout-contrast-ro-0-a0",
+        "r2-holdout-contrast-ro-0-symbol",
+        "r2-holdout-contrast-ro-0-context",
+        "r2-holdout-contrast-ro-2-context",
+        "r2-holdout-reorder-12-near",
+        "r2-holdout-contrast-ro-0-both",
+        "r2-holdout-contrast-ro-0-a1",
+        "r2-holdout-contrast-ro-0-b0",
+        "r2-holdout-contrast-ro-3-a1",
+        "r2-holdout-contrast-ro-2-both"
+      ],
+      "returnedCount": 28,
+      "topMatches": [
+        {
+          "id": "r2-holdout-contrast-ro-3-symbol",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-ro-1-symbol",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-ro-0-a0",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-ro-0-symbol",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-ro-0-context",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-ro-2-context",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-reorder-12-near",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-ro-0-both",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-ro-0-a1",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-ro-0-b0",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-ro-3-a1",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-holdout-contrast-ro-2-both",
+          "score": 0.958390465520947
+        }
+      ],
+      "topScore": 0.958390465520947,
+      "topTieIds": [
+        "r2-holdout-contrast-ro-3-symbol",
+        "r2-holdout-contrast-ro-1-symbol",
+        "r2-holdout-contrast-ro-0-a0",
+        "r2-holdout-contrast-ro-0-symbol",
+        "r2-holdout-contrast-ro-0-context",
+        "r2-holdout-contrast-ro-2-context",
+        "r2-holdout-reorder-12-near",
+        "r2-holdout-contrast-ro-0-both",
+        "r2-holdout-contrast-ro-0-a1",
+        "r2-holdout-contrast-ro-0-b0",
+        "r2-holdout-contrast-ro-3-a1",
+        "r2-holdout-contrast-ro-2-both",
+        "r2-holdout-reorder-12-scaffold",
+        "r2-holdout-reorder-12-target",
+        "r2-holdout-contrast-ro-1-context",
+        "r2-holdout-contrast-ro-3-a0",
+        "r2-holdout-contrast-ro-2-a1",
+        "r2-holdout-reorder-28-scaffold",
+        "r2-holdout-contrast-ro-3-context",
+        "r2-holdout-contrast-ro-2-b1",
+        "r2-holdout-contrast-ro-2-a0",
+        "r2-holdout-contrast-ro-2-b0",
+        "r2-holdout-contrast-ro-3-b1",
+        "r2-holdout-contrast-ro-0-b1",
+        "r2-holdout-contrast-ro-2-symbol",
+        "r2-holdout-reorder-12-multi",
+        "r2-holdout-contrast-ro-3-both",
+        "r2-holdout-contrast-ro-3-b0"
+      ]
+    },
+    {
+      "family": "r2-holdout-contrast-tr-1",
+      "language": "tr",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "dal",
+      "mutated": "das",
+      "sourceIds": [
+        "r2-holdout-contrast-tr-1-a0",
+        "r2-holdout-contrast-tr-1-a1",
+        "r2-holdout-contrast-tr-1-both"
+      ],
+      "id": "r2-holdout-contrast-tr-1-0-substitution-negative",
+      "query": "NOT das",
+      "negativeQuery": "das",
+      "blockedIds": [
+        "r2-holdout-contrast-tr-1-a0",
+        "r2-holdout-contrast-tr-1-a1",
+        "r2-holdout-contrast-tr-1-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-tr-1-b0",
+        "r2-holdout-contrast-tr-1-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000617:date",
+        "row-001232:phone",
+        "row-000583:note",
+        "row-001319:address",
+        "row-001468:email",
+        "row-000869:code",
+        "row-001272:url",
+        "row-001335:name",
+        "row-000819:date",
+        "row-000458:phone",
+        "row-000919:code",
+        "row-001223:note"
+      ],
+      "returnedCount": 20000,
+      "topMatches": [
+        {
+          "id": "row-000617:date",
+          "score": null
+        },
+        {
+          "id": "row-001232:phone",
+          "score": null
+        },
+        {
+          "id": "row-000583:note",
+          "score": null
+        },
+        {
+          "id": "row-001319:address",
+          "score": null
+        },
+        {
+          "id": "row-001468:email",
+          "score": null
+        },
+        {
+          "id": "row-000869:code",
+          "score": null
+        },
+        {
+          "id": "row-001272:url",
+          "score": null
+        },
+        {
+          "id": "row-001335:name",
+          "score": null
+        },
+        {
+          "id": "row-000819:date",
+          "score": null
+        },
+        {
+          "id": "row-000458:phone",
+          "score": null
+        },
+        {
+          "id": "row-000919:code",
+          "score": null
+        },
+        {
+          "id": "row-001223:note",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-holdout-contrast-tr-1",
+      "language": "tr",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "bal",
+      "mutated": "bzl",
+      "sourceIds": [
+        "r2-holdout-contrast-tr-1-b0",
+        "r2-holdout-contrast-tr-1-b1",
+        "r2-holdout-contrast-tr-1-both"
+      ],
+      "id": "r2-holdout-contrast-tr-1-1-substitution-negative",
+      "query": "ürün NOT bzl",
+      "negativeQuery": "bzl",
+      "expectedIds": [
+        "r2-holdout-contrast-tr-1-a0",
+        "r2-holdout-contrast-tr-1-a1",
+        "r2-holdout-contrast-tr-1-context",
+        "r2-holdout-contrast-tr-1-symbol"
+      ],
+      "blockedIds": [
+        "r2-holdout-contrast-tr-1-b0",
+        "r2-holdout-contrast-tr-1-b1",
+        "r2-holdout-contrast-tr-1-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-tr-1-a0",
+        "r2-holdout-contrast-tr-1-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-holdout-contrast-tr-1-a1",
+        "r2-holdout-contrast-tr-0-a0",
+        "r2-holdout-contrast-tr-3-a0",
+        "r2-holdout-reorder-29-multi",
+        "r2-holdout-reorder-13-scaffold",
+        "r2-holdout-contrast-tr-0-both",
+        "r2-holdout-contrast-tr-3-context",
+        "r2-holdout-reorder-13-target",
+        "r2-holdout-contrast-tr-2-b0",
+        "r2-holdout-contrast-tr-1-b1",
+        "r2-holdout-contrast-tr-1-symbol",
+        "r2-holdout-contrast-tr-0-symbol"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-holdout-contrast-tr-1-a1",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-tr-0-a0",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-tr-3-a0",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-reorder-29-multi",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-reorder-13-scaffold",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-tr-0-both",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-tr-3-context",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-reorder-13-target",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-tr-2-b0",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-tr-1-b1",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-tr-1-symbol",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-tr-0-symbol",
+          "score": 0.9477313428334171
+        }
+      ],
+      "topScore": 0.9477313428334171,
+      "topTieIds": [
+        "r2-holdout-contrast-tr-1-a1",
+        "r2-holdout-contrast-tr-0-a0",
+        "r2-holdout-contrast-tr-3-a0",
+        "r2-holdout-reorder-29-multi",
+        "r2-holdout-reorder-13-scaffold",
+        "r2-holdout-contrast-tr-0-both",
+        "r2-holdout-contrast-tr-3-context",
+        "r2-holdout-reorder-13-target",
+        "r2-holdout-contrast-tr-2-b0",
+        "r2-holdout-contrast-tr-1-b1",
+        "r2-holdout-contrast-tr-1-symbol",
+        "r2-holdout-contrast-tr-0-symbol",
+        "r2-holdout-contrast-tr-2-symbol",
+        "r2-holdout-contrast-tr-3-both",
+        "r2-holdout-reorder-13-near",
+        "r2-holdout-contrast-tr-0-a1",
+        "r2-holdout-contrast-tr-3-b1",
+        "r2-holdout-contrast-tr-2-a1",
+        "r2-holdout-reorder-13-multi",
+        "r2-holdout-contrast-tr-2-b1",
+        "r2-holdout-contrast-tr-1-context",
+        "r2-holdout-contrast-tr-3-a1",
+        "r2-holdout-contrast-tr-0-b0",
+        "r2-holdout-contrast-tr-2-context",
+        "r2-holdout-contrast-tr-1-both",
+        "r2-holdout-contrast-tr-1-b0",
+        "r2-holdout-reorder-29-target",
+        "r2-holdout-contrast-tr-2-both",
+        "r2-holdout-contrast-tr-3-symbol",
+        "r2-holdout-reorder-29-scaffold",
+        "r2-holdout-contrast-tr-3-b0",
+        "r2-holdout-contrast-tr-0-context",
+        "r2-holdout-contrast-tr-0-b1",
+        "r2-holdout-reorder-29-near",
+        "r2-holdout-contrast-tr-2-a0",
+        "r2-holdout-contrast-tr-1-a0"
+      ]
+    },
+    {
+      "family": "r2-holdout-contrast-tr-2",
+      "language": "tr",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "tuz",
+      "mutated": "tuj",
+      "sourceIds": [
+        "r2-holdout-contrast-tr-2-a0",
+        "r2-holdout-contrast-tr-2-a1",
+        "r2-holdout-contrast-tr-2-both"
+      ],
+      "id": "r2-holdout-contrast-tr-2-0-substitution-negative",
+      "query": "NOT tuj",
+      "negativeQuery": "tuj",
+      "blockedIds": [
+        "r2-holdout-contrast-tr-2-a0",
+        "r2-holdout-contrast-tr-2-a1",
+        "r2-holdout-contrast-tr-2-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-tr-2-b0",
+        "r2-holdout-contrast-tr-2-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000617:date",
+        "row-001232:phone",
+        "row-000583:note",
+        "row-001319:address",
+        "row-001468:email",
+        "row-000869:code",
+        "row-001272:url",
+        "row-001335:name",
+        "row-000819:date",
+        "row-000458:phone",
+        "row-000919:code",
+        "row-001223:note"
+      ],
+      "returnedCount": 20000,
+      "topMatches": [
+        {
+          "id": "row-000617:date",
+          "score": null
+        },
+        {
+          "id": "row-001232:phone",
+          "score": null
+        },
+        {
+          "id": "row-000583:note",
+          "score": null
+        },
+        {
+          "id": "row-001319:address",
+          "score": null
+        },
+        {
+          "id": "row-001468:email",
+          "score": null
+        },
+        {
+          "id": "row-000869:code",
+          "score": null
+        },
+        {
+          "id": "row-001272:url",
+          "score": null
+        },
+        {
+          "id": "row-001335:name",
+          "score": null
+        },
+        {
+          "id": "row-000819:date",
+          "score": null
+        },
+        {
+          "id": "row-000458:phone",
+          "score": null
+        },
+        {
+          "id": "row-000919:code",
+          "score": null
+        },
+        {
+          "id": "row-001223:note",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-holdout-contrast-tr-2",
+      "language": "tr",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "muz",
+      "mutated": "mqz",
+      "sourceIds": [
+        "r2-holdout-contrast-tr-2-b0",
+        "r2-holdout-contrast-tr-2-b1",
+        "r2-holdout-contrast-tr-2-both"
+      ],
+      "id": "r2-holdout-contrast-tr-2-1-substitution-negative",
+      "query": "ürün NOT mqz",
+      "negativeQuery": "mqz",
+      "expectedIds": [
+        "r2-holdout-contrast-tr-2-a0",
+        "r2-holdout-contrast-tr-2-a1",
+        "r2-holdout-contrast-tr-2-context",
+        "r2-holdout-contrast-tr-2-symbol"
+      ],
+      "blockedIds": [
+        "r2-holdout-contrast-tr-2-b0",
+        "r2-holdout-contrast-tr-2-b1",
+        "r2-holdout-contrast-tr-2-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-tr-2-a0",
+        "r2-holdout-contrast-tr-2-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-holdout-contrast-tr-1-a1",
+        "r2-holdout-contrast-tr-0-a0",
+        "r2-holdout-contrast-tr-3-a0",
+        "r2-holdout-reorder-29-multi",
+        "r2-holdout-reorder-13-scaffold",
+        "r2-holdout-contrast-tr-0-both",
+        "r2-holdout-contrast-tr-3-context",
+        "r2-holdout-reorder-13-target",
+        "r2-holdout-contrast-tr-2-b0",
+        "r2-holdout-contrast-tr-1-b1",
+        "r2-holdout-contrast-tr-1-symbol",
+        "r2-holdout-contrast-tr-0-symbol"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-holdout-contrast-tr-1-a1",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-tr-0-a0",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-tr-3-a0",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-reorder-29-multi",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-reorder-13-scaffold",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-tr-0-both",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-tr-3-context",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-reorder-13-target",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-tr-2-b0",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-tr-1-b1",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-tr-1-symbol",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-tr-0-symbol",
+          "score": 0.9477313428334171
+        }
+      ],
+      "topScore": 0.9477313428334171,
+      "topTieIds": [
+        "r2-holdout-contrast-tr-1-a1",
+        "r2-holdout-contrast-tr-0-a0",
+        "r2-holdout-contrast-tr-3-a0",
+        "r2-holdout-reorder-29-multi",
+        "r2-holdout-reorder-13-scaffold",
+        "r2-holdout-contrast-tr-0-both",
+        "r2-holdout-contrast-tr-3-context",
+        "r2-holdout-reorder-13-target",
+        "r2-holdout-contrast-tr-2-b0",
+        "r2-holdout-contrast-tr-1-b1",
+        "r2-holdout-contrast-tr-1-symbol",
+        "r2-holdout-contrast-tr-0-symbol",
+        "r2-holdout-contrast-tr-2-symbol",
+        "r2-holdout-contrast-tr-3-both",
+        "r2-holdout-reorder-13-near",
+        "r2-holdout-contrast-tr-0-a1",
+        "r2-holdout-contrast-tr-3-b1",
+        "r2-holdout-contrast-tr-2-a1",
+        "r2-holdout-reorder-13-multi",
+        "r2-holdout-contrast-tr-2-b1",
+        "r2-holdout-contrast-tr-1-context",
+        "r2-holdout-contrast-tr-3-a1",
+        "r2-holdout-contrast-tr-0-b0",
+        "r2-holdout-contrast-tr-2-context",
+        "r2-holdout-contrast-tr-1-both",
+        "r2-holdout-contrast-tr-1-b0",
+        "r2-holdout-reorder-29-target",
+        "r2-holdout-contrast-tr-2-both",
+        "r2-holdout-contrast-tr-3-symbol",
+        "r2-holdout-reorder-29-scaffold",
+        "r2-holdout-contrast-tr-3-b0",
+        "r2-holdout-contrast-tr-0-context",
+        "r2-holdout-contrast-tr-0-b1",
+        "r2-holdout-reorder-29-near",
+        "r2-holdout-contrast-tr-2-a0",
+        "r2-holdout-contrast-tr-1-a0"
+      ]
+    },
+    {
+      "family": "r2-holdout-contrast-tr-3",
+      "language": "tr",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "söz",
+      "mutated": "söd",
+      "sourceIds": [
+        "r2-holdout-contrast-tr-3-a0",
+        "r2-holdout-contrast-tr-3-a1",
+        "r2-holdout-contrast-tr-3-both"
+      ],
+      "id": "r2-holdout-contrast-tr-3-0-substitution-negative",
+      "query": "NOT söd",
+      "negativeQuery": "söd",
+      "blockedIds": [
+        "r2-holdout-contrast-tr-3-a0",
+        "r2-holdout-contrast-tr-3-a1",
+        "r2-holdout-contrast-tr-3-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-tr-3-b0",
+        "r2-holdout-contrast-tr-3-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000617:date",
+        "row-001232:phone",
+        "row-000583:note",
+        "row-001319:address",
+        "row-001468:email",
+        "row-000869:code",
+        "row-001272:url",
+        "row-001335:name",
+        "row-000819:date",
+        "row-000458:phone",
+        "row-000919:code",
+        "row-001223:note"
+      ],
+      "returnedCount": 20000,
+      "topMatches": [
+        {
+          "id": "row-000617:date",
+          "score": null
+        },
+        {
+          "id": "row-001232:phone",
+          "score": null
+        },
+        {
+          "id": "row-000583:note",
+          "score": null
+        },
+        {
+          "id": "row-001319:address",
+          "score": null
+        },
+        {
+          "id": "row-001468:email",
+          "score": null
+        },
+        {
+          "id": "row-000869:code",
+          "score": null
+        },
+        {
+          "id": "row-001272:url",
+          "score": null
+        },
+        {
+          "id": "row-001335:name",
+          "score": null
+        },
+        {
+          "id": "row-000819:date",
+          "score": null
+        },
+        {
+          "id": "row-000458:phone",
+          "score": null
+        },
+        {
+          "id": "row-000919:code",
+          "score": null
+        },
+        {
+          "id": "row-001223:note",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-holdout-contrast-tr-3",
+      "language": "tr",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "göz",
+      "mutated": "gkz",
+      "sourceIds": [
+        "r2-holdout-contrast-tr-3-b0",
+        "r2-holdout-contrast-tr-3-b1",
+        "r2-holdout-contrast-tr-3-both"
+      ],
+      "id": "r2-holdout-contrast-tr-3-1-substitution-negative",
+      "query": "ürün NOT gkz",
+      "negativeQuery": "gkz",
+      "expectedIds": [
+        "r2-holdout-contrast-tr-3-a0",
+        "r2-holdout-contrast-tr-3-a1",
+        "r2-holdout-contrast-tr-3-context",
+        "r2-holdout-contrast-tr-3-symbol"
+      ],
+      "blockedIds": [
+        "r2-holdout-contrast-tr-3-b0",
+        "r2-holdout-contrast-tr-3-b1",
+        "r2-holdout-contrast-tr-3-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-tr-3-a0",
+        "r2-holdout-contrast-tr-3-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-holdout-contrast-tr-1-a1",
+        "r2-holdout-contrast-tr-0-a0",
+        "r2-holdout-contrast-tr-3-a0",
+        "r2-holdout-reorder-29-multi",
+        "r2-holdout-reorder-13-scaffold",
+        "r2-holdout-contrast-tr-0-both",
+        "r2-holdout-contrast-tr-3-context",
+        "r2-holdout-reorder-13-target",
+        "r2-holdout-contrast-tr-2-b0",
+        "r2-holdout-contrast-tr-1-b1",
+        "r2-holdout-contrast-tr-1-symbol",
+        "r2-holdout-contrast-tr-0-symbol"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-holdout-contrast-tr-1-a1",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-tr-0-a0",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-tr-3-a0",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-reorder-29-multi",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-reorder-13-scaffold",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-tr-0-both",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-tr-3-context",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-reorder-13-target",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-tr-2-b0",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-tr-1-b1",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-tr-1-symbol",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-holdout-contrast-tr-0-symbol",
+          "score": 0.9477313428334171
+        }
+      ],
+      "topScore": 0.9477313428334171,
+      "topTieIds": [
+        "r2-holdout-contrast-tr-1-a1",
+        "r2-holdout-contrast-tr-0-a0",
+        "r2-holdout-contrast-tr-3-a0",
+        "r2-holdout-reorder-29-multi",
+        "r2-holdout-reorder-13-scaffold",
+        "r2-holdout-contrast-tr-0-both",
+        "r2-holdout-contrast-tr-3-context",
+        "r2-holdout-reorder-13-target",
+        "r2-holdout-contrast-tr-2-b0",
+        "r2-holdout-contrast-tr-1-b1",
+        "r2-holdout-contrast-tr-1-symbol",
+        "r2-holdout-contrast-tr-0-symbol",
+        "r2-holdout-contrast-tr-2-symbol",
+        "r2-holdout-contrast-tr-3-both",
+        "r2-holdout-reorder-13-near",
+        "r2-holdout-contrast-tr-0-a1",
+        "r2-holdout-contrast-tr-3-b1",
+        "r2-holdout-contrast-tr-2-a1",
+        "r2-holdout-reorder-13-multi",
+        "r2-holdout-contrast-tr-2-b1",
+        "r2-holdout-contrast-tr-1-context",
+        "r2-holdout-contrast-tr-3-a1",
+        "r2-holdout-contrast-tr-0-b0",
+        "r2-holdout-contrast-tr-2-context",
+        "r2-holdout-contrast-tr-1-both",
+        "r2-holdout-contrast-tr-1-b0",
+        "r2-holdout-reorder-29-target",
+        "r2-holdout-contrast-tr-2-both",
+        "r2-holdout-contrast-tr-3-symbol",
+        "r2-holdout-reorder-29-scaffold",
+        "r2-holdout-contrast-tr-3-b0",
+        "r2-holdout-contrast-tr-0-context",
+        "r2-holdout-contrast-tr-0-b1",
+        "r2-holdout-reorder-29-near",
+        "r2-holdout-contrast-tr-2-a0",
+        "r2-holdout-contrast-tr-1-a0"
+      ]
+    },
+    {
+      "family": "r2-holdout-contrast-vi-0",
+      "language": "vi",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "cây",
+      "mutated": "câa",
+      "sourceIds": [
+        "r2-holdout-contrast-vi-0-a0",
+        "r2-holdout-contrast-vi-0-a1",
+        "r2-holdout-contrast-vi-0-both"
+      ],
+      "id": "r2-holdout-contrast-vi-0-0-substitution-negative",
+      "query": "NOT câa",
+      "negativeQuery": "câa",
+      "blockedIds": [
+        "r2-holdout-contrast-vi-0-a0",
+        "r2-holdout-contrast-vi-0-a1",
+        "r2-holdout-contrast-vi-0-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-vi-0-b0",
+        "r2-holdout-contrast-vi-0-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000617:date",
+        "row-001232:phone",
+        "row-000583:note",
+        "row-001319:address",
+        "row-001468:email",
+        "row-000869:code",
+        "row-001272:url",
+        "row-001335:name",
+        "row-000819:date",
+        "row-000458:phone",
+        "row-000919:code",
+        "row-001223:note"
+      ],
+      "returnedCount": 20000,
+      "topMatches": [
+        {
+          "id": "row-000617:date",
+          "score": null
+        },
+        {
+          "id": "row-001232:phone",
+          "score": null
+        },
+        {
+          "id": "row-000583:note",
+          "score": null
+        },
+        {
+          "id": "row-001319:address",
+          "score": null
+        },
+        {
+          "id": "row-001468:email",
+          "score": null
+        },
+        {
+          "id": "row-000869:code",
+          "score": null
+        },
+        {
+          "id": "row-001272:url",
+          "score": null
+        },
+        {
+          "id": "row-001335:name",
+          "score": null
+        },
+        {
+          "id": "row-000819:date",
+          "score": null
+        },
+        {
+          "id": "row-000458:phone",
+          "score": null
+        },
+        {
+          "id": "row-000919:code",
+          "score": null
+        },
+        {
+          "id": "row-001223:note",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-holdout-contrast-vi-0",
+      "language": "vi",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "cày",
+      "mutated": "chy",
+      "sourceIds": [
+        "r2-holdout-contrast-vi-0-b0",
+        "r2-holdout-contrast-vi-0-b1",
+        "r2-holdout-contrast-vi-0-both"
+      ],
+      "id": "r2-holdout-contrast-vi-0-1-substitution-negative",
+      "query": "mục NOT chy",
+      "negativeQuery": "chy",
+      "expectedIds": [
+        "r2-holdout-contrast-vi-0-a0",
+        "r2-holdout-contrast-vi-0-a1",
+        "r2-holdout-contrast-vi-0-context",
+        "r2-holdout-contrast-vi-0-symbol"
+      ],
+      "blockedIds": [
+        "r2-holdout-contrast-vi-0-b0",
+        "r2-holdout-contrast-vi-0-b1",
+        "r2-holdout-contrast-vi-0-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-vi-0-a0",
+        "r2-holdout-contrast-vi-0-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-holdout-contrast-vi-0-a1",
+        "r2-holdout-reorder-30-multi",
+        "r2-holdout-contrast-vi-2-b0",
+        "r2-holdout-contrast-vi-0-both",
+        "r2-holdout-contrast-vi-3-b1",
+        "r2-holdout-contrast-vi-1-both",
+        "r2-holdout-contrast-vi-3-both",
+        "r2-holdout-contrast-vi-1-context",
+        "r2-holdout-contrast-vi-3-b0",
+        "r2-holdout-reorder-30-target",
+        "r2-holdout-reorder-14-multi",
+        "r2-holdout-contrast-vi-1-a0"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-holdout-contrast-vi-0-a1",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-reorder-30-multi",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-2-b0",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-0-both",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-3-b1",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-1-both",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-3-both",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-1-context",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-3-b0",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-reorder-30-target",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-reorder-14-multi",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-1-a0",
+          "score": 0.9185122844014574
+        }
+      ],
+      "topScore": 0.9185122844014574,
+      "topTieIds": [
+        "r2-holdout-contrast-vi-0-a1",
+        "r2-holdout-reorder-30-multi",
+        "r2-holdout-contrast-vi-2-b0",
+        "r2-holdout-contrast-vi-0-both",
+        "r2-holdout-contrast-vi-3-b1",
+        "r2-holdout-contrast-vi-1-both",
+        "r2-holdout-contrast-vi-3-both",
+        "r2-holdout-contrast-vi-1-context",
+        "r2-holdout-contrast-vi-3-b0",
+        "r2-holdout-reorder-30-target",
+        "r2-holdout-reorder-14-multi",
+        "r2-holdout-contrast-vi-1-a0",
+        "r2-holdout-reorder-14-scaffold",
+        "r2-holdout-contrast-vi-1-b0",
+        "r2-holdout-contrast-vi-0-b0",
+        "r2-holdout-contrast-vi-3-a0",
+        "r2-holdout-contrast-vi-0-context",
+        "r2-holdout-reorder-14-target",
+        "r2-holdout-contrast-vi-1-a1",
+        "r2-holdout-contrast-vi-2-both",
+        "r2-holdout-contrast-vi-3-context",
+        "r2-holdout-reorder-30-near",
+        "r2-holdout-contrast-vi-3-a1",
+        "r2-holdout-contrast-vi-2-b1",
+        "r2-holdout-contrast-vi-2-context",
+        "r2-holdout-contrast-vi-1-b1",
+        "r2-holdout-contrast-vi-0-symbol",
+        "r2-holdout-contrast-vi-2-symbol",
+        "r2-holdout-contrast-vi-0-b1",
+        "r2-holdout-contrast-vi-1-symbol",
+        "r2-holdout-reorder-30-scaffold",
+        "r2-holdout-contrast-vi-3-symbol",
+        "r2-holdout-reorder-14-near",
+        "r2-holdout-contrast-vi-0-a0",
+        "r2-holdout-contrast-vi-2-a1",
+        "r2-holdout-contrast-vi-2-a0"
+      ]
+    },
+    {
+      "family": "r2-holdout-contrast-vi-1",
+      "language": "vi",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "mũ",
+      "mutated": "ml",
+      "sourceIds": [
+        "r2-holdout-contrast-vi-1-a0",
+        "r2-holdout-contrast-vi-1-a1",
+        "r2-holdout-contrast-vi-1-both"
+      ],
+      "id": "r2-holdout-contrast-vi-1-0-substitution-negative",
+      "query": "NOT ml",
+      "negativeQuery": "ml",
+      "blockedIds": [
+        "r2-holdout-contrast-vi-1-a0",
+        "r2-holdout-contrast-vi-1-a1",
+        "r2-holdout-contrast-vi-1-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-vi-1-b0",
+        "r2-holdout-contrast-vi-1-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000617:date",
+        "row-001232:phone",
+        "row-000583:note",
+        "row-001319:address",
+        "row-001468:email",
+        "row-000869:code",
+        "row-001272:url",
+        "row-001335:name",
+        "row-000819:date",
+        "row-000458:phone",
+        "row-000919:code",
+        "row-001223:note"
+      ],
+      "returnedCount": 19736,
+      "topMatches": [
+        {
+          "id": "row-000617:date",
+          "score": null
+        },
+        {
+          "id": "row-001232:phone",
+          "score": null
+        },
+        {
+          "id": "row-000583:note",
+          "score": null
+        },
+        {
+          "id": "row-001319:address",
+          "score": null
+        },
+        {
+          "id": "row-001468:email",
+          "score": null
+        },
+        {
+          "id": "row-000869:code",
+          "score": null
+        },
+        {
+          "id": "row-001272:url",
+          "score": null
+        },
+        {
+          "id": "row-001335:name",
+          "score": null
+        },
+        {
+          "id": "row-000819:date",
+          "score": null
+        },
+        {
+          "id": "row-000458:phone",
+          "score": null
+        },
+        {
+          "id": "row-000919:code",
+          "score": null
+        },
+        {
+          "id": "row-001223:note",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-holdout-contrast-vi-1",
+      "language": "vi",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "mủ",
+      "mutated": "sủ",
+      "sourceIds": [
+        "r2-holdout-contrast-vi-1-b0",
+        "r2-holdout-contrast-vi-1-b1",
+        "r2-holdout-contrast-vi-1-both"
+      ],
+      "id": "r2-holdout-contrast-vi-1-1-substitution-negative",
+      "query": "mục NOT sủ",
+      "negativeQuery": "sủ",
+      "expectedIds": [
+        "r2-holdout-contrast-vi-1-a0",
+        "r2-holdout-contrast-vi-1-a1",
+        "r2-holdout-contrast-vi-1-context",
+        "r2-holdout-contrast-vi-1-symbol"
+      ],
+      "blockedIds": [
+        "r2-holdout-contrast-vi-1-b0",
+        "r2-holdout-contrast-vi-1-b1",
+        "r2-holdout-contrast-vi-1-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-vi-1-a0",
+        "r2-holdout-contrast-vi-1-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-holdout-contrast-vi-0-a1",
+        "r2-holdout-reorder-30-multi",
+        "r2-holdout-contrast-vi-2-b0",
+        "r2-holdout-contrast-vi-0-both",
+        "r2-holdout-contrast-vi-3-b1",
+        "r2-holdout-contrast-vi-1-both",
+        "r2-holdout-contrast-vi-3-both",
+        "r2-holdout-contrast-vi-1-context",
+        "r2-holdout-contrast-vi-3-b0",
+        "r2-holdout-reorder-30-target",
+        "r2-holdout-reorder-14-multi",
+        "r2-holdout-contrast-vi-1-a0"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-holdout-contrast-vi-0-a1",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-reorder-30-multi",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-2-b0",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-0-both",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-3-b1",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-1-both",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-3-both",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-1-context",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-3-b0",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-reorder-30-target",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-reorder-14-multi",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-1-a0",
+          "score": 0.9185122844014574
+        }
+      ],
+      "topScore": 0.9185122844014574,
+      "topTieIds": [
+        "r2-holdout-contrast-vi-0-a1",
+        "r2-holdout-reorder-30-multi",
+        "r2-holdout-contrast-vi-2-b0",
+        "r2-holdout-contrast-vi-0-both",
+        "r2-holdout-contrast-vi-3-b1",
+        "r2-holdout-contrast-vi-1-both",
+        "r2-holdout-contrast-vi-3-both",
+        "r2-holdout-contrast-vi-1-context",
+        "r2-holdout-contrast-vi-3-b0",
+        "r2-holdout-reorder-30-target",
+        "r2-holdout-reorder-14-multi",
+        "r2-holdout-contrast-vi-1-a0",
+        "r2-holdout-reorder-14-scaffold",
+        "r2-holdout-contrast-vi-1-b0",
+        "r2-holdout-contrast-vi-0-b0",
+        "r2-holdout-contrast-vi-3-a0",
+        "r2-holdout-contrast-vi-0-context",
+        "r2-holdout-reorder-14-target",
+        "r2-holdout-contrast-vi-1-a1",
+        "r2-holdout-contrast-vi-2-both",
+        "r2-holdout-contrast-vi-3-context",
+        "r2-holdout-reorder-30-near",
+        "r2-holdout-contrast-vi-3-a1",
+        "r2-holdout-contrast-vi-2-b1",
+        "r2-holdout-contrast-vi-2-context",
+        "r2-holdout-contrast-vi-1-b1",
+        "r2-holdout-contrast-vi-0-symbol",
+        "r2-holdout-contrast-vi-2-symbol",
+        "r2-holdout-contrast-vi-0-b1",
+        "r2-holdout-contrast-vi-1-symbol",
+        "r2-holdout-reorder-30-scaffold",
+        "r2-holdout-contrast-vi-3-symbol",
+        "r2-holdout-reorder-14-near",
+        "r2-holdout-contrast-vi-0-a0",
+        "r2-holdout-contrast-vi-2-a1",
+        "r2-holdout-contrast-vi-2-a0"
+      ]
+    },
+    {
+      "family": "r2-holdout-contrast-vi-2",
+      "language": "vi",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "gỗ",
+      "mutated": "gj",
+      "sourceIds": [
+        "r2-holdout-contrast-vi-2-a0",
+        "r2-holdout-contrast-vi-2-a1",
+        "r2-holdout-contrast-vi-2-both"
+      ],
+      "id": "r2-holdout-contrast-vi-2-0-substitution-negative",
+      "query": "NOT gj",
+      "negativeQuery": "gj",
+      "blockedIds": [
+        "r2-holdout-contrast-vi-2-a0",
+        "r2-holdout-contrast-vi-2-a1",
+        "r2-holdout-contrast-vi-2-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-vi-2-b0",
+        "r2-holdout-contrast-vi-2-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000617:date",
+        "row-001232:phone",
+        "row-000583:note",
+        "row-001319:address",
+        "row-001468:email",
+        "row-000869:code",
+        "row-001272:url",
+        "row-001335:name",
+        "row-000819:date",
+        "row-000458:phone",
+        "row-000919:code",
+        "row-001223:note"
+      ],
+      "returnedCount": 20000,
+      "topMatches": [
+        {
+          "id": "row-000617:date",
+          "score": null
+        },
+        {
+          "id": "row-001232:phone",
+          "score": null
+        },
+        {
+          "id": "row-000583:note",
+          "score": null
+        },
+        {
+          "id": "row-001319:address",
+          "score": null
+        },
+        {
+          "id": "row-001468:email",
+          "score": null
+        },
+        {
+          "id": "row-000869:code",
+          "score": null
+        },
+        {
+          "id": "row-001272:url",
+          "score": null
+        },
+        {
+          "id": "row-001335:name",
+          "score": null
+        },
+        {
+          "id": "row-000819:date",
+          "score": null
+        },
+        {
+          "id": "row-000458:phone",
+          "score": null
+        },
+        {
+          "id": "row-000919:code",
+          "score": null
+        },
+        {
+          "id": "row-001223:note",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-holdout-contrast-vi-2",
+      "language": "vi",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "gõ",
+      "mutated": "qõ",
+      "sourceIds": [
+        "r2-holdout-contrast-vi-2-b0",
+        "r2-holdout-contrast-vi-2-b1",
+        "r2-holdout-contrast-vi-2-both"
+      ],
+      "id": "r2-holdout-contrast-vi-2-1-substitution-negative",
+      "query": "mục NOT qõ",
+      "negativeQuery": "qõ",
+      "expectedIds": [
+        "r2-holdout-contrast-vi-2-a0",
+        "r2-holdout-contrast-vi-2-a1",
+        "r2-holdout-contrast-vi-2-context",
+        "r2-holdout-contrast-vi-2-symbol"
+      ],
+      "blockedIds": [
+        "r2-holdout-contrast-vi-2-b0",
+        "r2-holdout-contrast-vi-2-b1",
+        "r2-holdout-contrast-vi-2-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-vi-2-a0",
+        "r2-holdout-contrast-vi-2-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-holdout-contrast-vi-0-a1",
+        "r2-holdout-reorder-30-multi",
+        "r2-holdout-contrast-vi-2-b0",
+        "r2-holdout-contrast-vi-0-both",
+        "r2-holdout-contrast-vi-3-b1",
+        "r2-holdout-contrast-vi-1-both",
+        "r2-holdout-contrast-vi-3-both",
+        "r2-holdout-contrast-vi-1-context",
+        "r2-holdout-contrast-vi-3-b0",
+        "r2-holdout-reorder-30-target",
+        "r2-holdout-reorder-14-multi",
+        "r2-holdout-contrast-vi-1-a0"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-holdout-contrast-vi-0-a1",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-reorder-30-multi",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-2-b0",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-0-both",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-3-b1",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-1-both",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-3-both",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-1-context",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-3-b0",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-reorder-30-target",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-reorder-14-multi",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-1-a0",
+          "score": 0.9185122844014574
+        }
+      ],
+      "topScore": 0.9185122844014574,
+      "topTieIds": [
+        "r2-holdout-contrast-vi-0-a1",
+        "r2-holdout-reorder-30-multi",
+        "r2-holdout-contrast-vi-2-b0",
+        "r2-holdout-contrast-vi-0-both",
+        "r2-holdout-contrast-vi-3-b1",
+        "r2-holdout-contrast-vi-1-both",
+        "r2-holdout-contrast-vi-3-both",
+        "r2-holdout-contrast-vi-1-context",
+        "r2-holdout-contrast-vi-3-b0",
+        "r2-holdout-reorder-30-target",
+        "r2-holdout-reorder-14-multi",
+        "r2-holdout-contrast-vi-1-a0",
+        "r2-holdout-reorder-14-scaffold",
+        "r2-holdout-contrast-vi-1-b0",
+        "r2-holdout-contrast-vi-0-b0",
+        "r2-holdout-contrast-vi-3-a0",
+        "r2-holdout-contrast-vi-0-context",
+        "r2-holdout-reorder-14-target",
+        "r2-holdout-contrast-vi-1-a1",
+        "r2-holdout-contrast-vi-2-both",
+        "r2-holdout-contrast-vi-3-context",
+        "r2-holdout-reorder-30-near",
+        "r2-holdout-contrast-vi-3-a1",
+        "r2-holdout-contrast-vi-2-b1",
+        "r2-holdout-contrast-vi-2-context",
+        "r2-holdout-contrast-vi-1-b1",
+        "r2-holdout-contrast-vi-0-symbol",
+        "r2-holdout-contrast-vi-2-symbol",
+        "r2-holdout-contrast-vi-0-b1",
+        "r2-holdout-contrast-vi-1-symbol",
+        "r2-holdout-reorder-30-scaffold",
+        "r2-holdout-contrast-vi-3-symbol",
+        "r2-holdout-reorder-14-near",
+        "r2-holdout-contrast-vi-0-a0",
+        "r2-holdout-contrast-vi-2-a1",
+        "r2-holdout-contrast-vi-2-a0"
+      ]
+    },
+    {
+      "family": "r2-holdout-contrast-vi-3",
+      "language": "vi",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "sơn",
+      "mutated": "sơw",
+      "sourceIds": [
+        "r2-holdout-contrast-vi-3-a0",
+        "r2-holdout-contrast-vi-3-a1",
+        "r2-holdout-contrast-vi-3-both"
+      ],
+      "id": "r2-holdout-contrast-vi-3-0-substitution-negative",
+      "query": "NOT sơw",
+      "negativeQuery": "sơw",
+      "blockedIds": [
+        "r2-holdout-contrast-vi-3-a0",
+        "r2-holdout-contrast-vi-3-a1",
+        "r2-holdout-contrast-vi-3-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-vi-3-b0",
+        "r2-holdout-contrast-vi-3-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000617:date",
+        "row-001232:phone",
+        "row-000583:note",
+        "row-001319:address",
+        "row-001468:email",
+        "row-000869:code",
+        "row-001272:url",
+        "row-001335:name",
+        "row-000819:date",
+        "row-000458:phone",
+        "row-000919:code",
+        "row-001223:note"
+      ],
+      "returnedCount": 20000,
+      "topMatches": [
+        {
+          "id": "row-000617:date",
+          "score": null
+        },
+        {
+          "id": "row-001232:phone",
+          "score": null
+        },
+        {
+          "id": "row-000583:note",
+          "score": null
+        },
+        {
+          "id": "row-001319:address",
+          "score": null
+        },
+        {
+          "id": "row-001468:email",
+          "score": null
+        },
+        {
+          "id": "row-000869:code",
+          "score": null
+        },
+        {
+          "id": "row-001272:url",
+          "score": null
+        },
+        {
+          "id": "row-001335:name",
+          "score": null
+        },
+        {
+          "id": "row-000819:date",
+          "score": null
+        },
+        {
+          "id": "row-000458:phone",
+          "score": null
+        },
+        {
+          "id": "row-000919:code",
+          "score": null
+        },
+        {
+          "id": "row-001223:note",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-holdout-contrast-vi-3",
+      "language": "vi",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "sân",
+      "mutated": "sdn",
+      "sourceIds": [
+        "r2-holdout-contrast-vi-3-b0",
+        "r2-holdout-contrast-vi-3-b1",
+        "r2-holdout-contrast-vi-3-both"
+      ],
+      "id": "r2-holdout-contrast-vi-3-1-substitution-negative",
+      "query": "mục NOT sdn",
+      "negativeQuery": "sdn",
+      "expectedIds": [
+        "r2-holdout-contrast-vi-3-a0",
+        "r2-holdout-contrast-vi-3-a1",
+        "r2-holdout-contrast-vi-3-context",
+        "r2-holdout-contrast-vi-3-symbol"
+      ],
+      "blockedIds": [
+        "r2-holdout-contrast-vi-3-b0",
+        "r2-holdout-contrast-vi-3-b1",
+        "r2-holdout-contrast-vi-3-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-vi-3-a0",
+        "r2-holdout-contrast-vi-3-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-holdout-contrast-vi-0-a1",
+        "r2-holdout-reorder-30-multi",
+        "r2-holdout-contrast-vi-2-b0",
+        "r2-holdout-contrast-vi-0-both",
+        "r2-holdout-contrast-vi-3-b1",
+        "r2-holdout-contrast-vi-1-both",
+        "r2-holdout-contrast-vi-3-both",
+        "r2-holdout-contrast-vi-1-context",
+        "r2-holdout-contrast-vi-3-b0",
+        "r2-holdout-reorder-30-target",
+        "r2-holdout-reorder-14-multi",
+        "r2-holdout-contrast-vi-1-a0"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-holdout-contrast-vi-0-a1",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-reorder-30-multi",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-2-b0",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-0-both",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-3-b1",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-1-both",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-3-both",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-1-context",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-3-b0",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-reorder-30-target",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-reorder-14-multi",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-holdout-contrast-vi-1-a0",
+          "score": 0.9185122844014574
+        }
+      ],
+      "topScore": 0.9185122844014574,
+      "topTieIds": [
+        "r2-holdout-contrast-vi-0-a1",
+        "r2-holdout-reorder-30-multi",
+        "r2-holdout-contrast-vi-2-b0",
+        "r2-holdout-contrast-vi-0-both",
+        "r2-holdout-contrast-vi-3-b1",
+        "r2-holdout-contrast-vi-1-both",
+        "r2-holdout-contrast-vi-3-both",
+        "r2-holdout-contrast-vi-1-context",
+        "r2-holdout-contrast-vi-3-b0",
+        "r2-holdout-reorder-30-target",
+        "r2-holdout-reorder-14-multi",
+        "r2-holdout-contrast-vi-1-a0",
+        "r2-holdout-reorder-14-scaffold",
+        "r2-holdout-contrast-vi-1-b0",
+        "r2-holdout-contrast-vi-0-b0",
+        "r2-holdout-contrast-vi-3-a0",
+        "r2-holdout-contrast-vi-0-context",
+        "r2-holdout-reorder-14-target",
+        "r2-holdout-contrast-vi-1-a1",
+        "r2-holdout-contrast-vi-2-both",
+        "r2-holdout-contrast-vi-3-context",
+        "r2-holdout-reorder-30-near",
+        "r2-holdout-contrast-vi-3-a1",
+        "r2-holdout-contrast-vi-2-b1",
+        "r2-holdout-contrast-vi-2-context",
+        "r2-holdout-contrast-vi-1-b1",
+        "r2-holdout-contrast-vi-0-symbol",
+        "r2-holdout-contrast-vi-2-symbol",
+        "r2-holdout-contrast-vi-0-b1",
+        "r2-holdout-contrast-vi-1-symbol",
+        "r2-holdout-reorder-30-scaffold",
+        "r2-holdout-contrast-vi-3-symbol",
+        "r2-holdout-reorder-14-near",
+        "r2-holdout-contrast-vi-0-a0",
+        "r2-holdout-contrast-vi-2-a1",
+        "r2-holdout-contrast-vi-2-a0"
+      ]
+    },
+    {
+      "family": "r2-holdout-contrast-hu-1",
+      "language": "hu",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "por",
+      "mutated": "aor",
+      "sourceIds": [
+        "r2-holdout-contrast-hu-1-a0",
+        "r2-holdout-contrast-hu-1-a1",
+        "r2-holdout-contrast-hu-1-both"
+      ],
+      "id": "r2-holdout-contrast-hu-1-0-substitution-negative",
+      "query": "NOT aor",
+      "negativeQuery": "aor",
+      "blockedIds": [
+        "r2-holdout-contrast-hu-1-a0",
+        "r2-holdout-contrast-hu-1-a1",
+        "r2-holdout-contrast-hu-1-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-hu-1-b0",
+        "r2-holdout-contrast-hu-1-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000617:date",
+        "row-001232:phone",
+        "row-000583:note",
+        "row-001319:address",
+        "row-001468:email",
+        "row-000869:code",
+        "row-001272:url",
+        "row-001335:name",
+        "row-000819:date",
+        "row-000458:phone",
+        "row-000919:code",
+        "row-001223:note"
+      ],
+      "returnedCount": 20000,
+      "topMatches": [
+        {
+          "id": "row-000617:date",
+          "score": null
+        },
+        {
+          "id": "row-001232:phone",
+          "score": null
+        },
+        {
+          "id": "row-000583:note",
+          "score": null
+        },
+        {
+          "id": "row-001319:address",
+          "score": null
+        },
+        {
+          "id": "row-001468:email",
+          "score": null
+        },
+        {
+          "id": "row-000869:code",
+          "score": null
+        },
+        {
+          "id": "row-001272:url",
+          "score": null
+        },
+        {
+          "id": "row-001335:name",
+          "score": null
+        },
+        {
+          "id": "row-000819:date",
+          "score": null
+        },
+        {
+          "id": "row-000458:phone",
+          "score": null
+        },
+        {
+          "id": "row-000919:code",
+          "score": null
+        },
+        {
+          "id": "row-001223:note",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-holdout-contrast-hu-1",
+      "language": "hu",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "bor",
+      "mutated": "bow",
+      "sourceIds": [
+        "r2-holdout-contrast-hu-1-b0",
+        "r2-holdout-contrast-hu-1-b1",
+        "r2-holdout-contrast-hu-1-both"
+      ],
+      "id": "r2-holdout-contrast-hu-1-1-substitution-negative",
+      "query": "tétel NOT bow",
+      "negativeQuery": "bow",
+      "expectedIds": [
+        "r2-holdout-contrast-hu-1-a0",
+        "r2-holdout-contrast-hu-1-a1",
+        "r2-holdout-contrast-hu-1-context",
+        "r2-holdout-contrast-hu-1-symbol"
+      ],
+      "blockedIds": [
+        "r2-holdout-contrast-hu-1-b0",
+        "r2-holdout-contrast-hu-1-b1",
+        "r2-holdout-contrast-hu-1-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-hu-1-a0",
+        "r2-holdout-contrast-hu-1-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-holdout-contrast-hu-1-context",
+        "r2-holdout-contrast-hu-3-a1",
+        "r2-holdout-contrast-hu-2-b0",
+        "r2-holdout-contrast-hu-3-both",
+        "r2-holdout-contrast-hu-2-b1",
+        "r2-holdout-contrast-hu-3-symbol",
+        "r2-holdout-contrast-hu-1-a1",
+        "r2-holdout-contrast-hu-2-a0",
+        "r2-holdout-contrast-hu-0-b1",
+        "r2-holdout-reorder-31-near",
+        "r2-holdout-reorder-31-target",
+        "r2-holdout-reorder-15-multi"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-holdout-contrast-hu-1-context",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-hu-3-a1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-hu-2-b0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-hu-3-both",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-hu-2-b1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-hu-3-symbol",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-hu-1-a1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-hu-2-a0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-hu-0-b1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-reorder-31-near",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-reorder-31-target",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-reorder-15-multi",
+          "score": 0.950278670532427
+        }
+      ],
+      "topScore": 0.950278670532427,
+      "topTieIds": [
+        "r2-holdout-contrast-hu-1-context",
+        "r2-holdout-contrast-hu-3-a1",
+        "r2-holdout-contrast-hu-2-b0",
+        "r2-holdout-contrast-hu-3-both",
+        "r2-holdout-contrast-hu-2-b1",
+        "r2-holdout-contrast-hu-3-symbol",
+        "r2-holdout-contrast-hu-1-a1",
+        "r2-holdout-contrast-hu-2-a0",
+        "r2-holdout-contrast-hu-0-b1",
+        "r2-holdout-reorder-31-near",
+        "r2-holdout-reorder-31-target",
+        "r2-holdout-reorder-15-multi",
+        "r2-holdout-contrast-hu-0-a1",
+        "r2-holdout-reorder-31-scaffold",
+        "r2-holdout-contrast-hu-0-symbol",
+        "r2-holdout-contrast-hu-2-context",
+        "r2-holdout-contrast-hu-0-both",
+        "r2-holdout-contrast-hu-0-a0",
+        "r2-holdout-contrast-hu-1-a0",
+        "r2-holdout-contrast-hu-0-b0",
+        "r2-holdout-contrast-hu-1-symbol",
+        "r2-holdout-contrast-hu-3-context",
+        "r2-holdout-contrast-hu-1-b0",
+        "r2-holdout-contrast-hu-3-b1",
+        "r2-holdout-reorder-15-scaffold",
+        "r2-holdout-reorder-15-near",
+        "r2-holdout-reorder-15-target",
+        "r2-holdout-contrast-hu-2-both",
+        "r2-holdout-contrast-hu-3-b0",
+        "r2-holdout-contrast-hu-2-symbol",
+        "r2-holdout-contrast-hu-2-a1",
+        "r2-holdout-contrast-hu-3-a0",
+        "r2-holdout-contrast-hu-0-context",
+        "r2-holdout-reorder-31-multi",
+        "r2-holdout-contrast-hu-1-b1",
+        "r2-holdout-contrast-hu-1-both"
+      ]
+    },
+    {
+      "family": "r2-holdout-contrast-hu-2",
+      "language": "hu",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "lap",
+      "mutated": "pap",
+      "sourceIds": [
+        "r2-holdout-contrast-hu-2-a0",
+        "r2-holdout-contrast-hu-2-a1",
+        "r2-holdout-contrast-hu-2-both"
+      ],
+      "id": "r2-holdout-contrast-hu-2-0-substitution-negative",
+      "query": "NOT pap",
+      "negativeQuery": "pap",
+      "blockedIds": [
+        "r2-holdout-contrast-hu-2-a0",
+        "r2-holdout-contrast-hu-2-a1",
+        "r2-holdout-contrast-hu-2-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-hu-2-b0",
+        "r2-holdout-contrast-hu-2-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000617:date",
+        "row-001232:phone",
+        "row-000583:note",
+        "row-001319:address",
+        "row-001468:email",
+        "row-000869:code",
+        "row-001272:url",
+        "row-001335:name",
+        "row-000819:date",
+        "row-000458:phone",
+        "row-000919:code",
+        "row-001223:note"
+      ],
+      "returnedCount": 19950,
+      "topMatches": [
+        {
+          "id": "row-000617:date",
+          "score": null
+        },
+        {
+          "id": "row-001232:phone",
+          "score": null
+        },
+        {
+          "id": "row-000583:note",
+          "score": null
+        },
+        {
+          "id": "row-001319:address",
+          "score": null
+        },
+        {
+          "id": "row-001468:email",
+          "score": null
+        },
+        {
+          "id": "row-000869:code",
+          "score": null
+        },
+        {
+          "id": "row-001272:url",
+          "score": null
+        },
+        {
+          "id": "row-001335:name",
+          "score": null
+        },
+        {
+          "id": "row-000819:date",
+          "score": null
+        },
+        {
+          "id": "row-000458:phone",
+          "score": null
+        },
+        {
+          "id": "row-000919:code",
+          "score": null
+        },
+        {
+          "id": "row-001223:note",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-holdout-contrast-hu-2",
+      "language": "hu",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "láb",
+      "mutated": "láw",
+      "sourceIds": [
+        "r2-holdout-contrast-hu-2-b0",
+        "r2-holdout-contrast-hu-2-b1",
+        "r2-holdout-contrast-hu-2-both"
+      ],
+      "id": "r2-holdout-contrast-hu-2-1-substitution-negative",
+      "query": "tétel NOT láw",
+      "negativeQuery": "láw",
+      "expectedIds": [
+        "r2-holdout-contrast-hu-2-a0",
+        "r2-holdout-contrast-hu-2-a1",
+        "r2-holdout-contrast-hu-2-context",
+        "r2-holdout-contrast-hu-2-symbol"
+      ],
+      "blockedIds": [
+        "r2-holdout-contrast-hu-2-b0",
+        "r2-holdout-contrast-hu-2-b1",
+        "r2-holdout-contrast-hu-2-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-hu-2-a0",
+        "r2-holdout-contrast-hu-2-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-holdout-contrast-hu-1-context",
+        "r2-holdout-contrast-hu-3-a1",
+        "r2-holdout-contrast-hu-2-b0",
+        "r2-holdout-contrast-hu-3-both",
+        "r2-holdout-contrast-hu-2-b1",
+        "r2-holdout-contrast-hu-3-symbol",
+        "r2-holdout-contrast-hu-1-a1",
+        "r2-holdout-contrast-hu-2-a0",
+        "r2-holdout-contrast-hu-0-b1",
+        "r2-holdout-reorder-31-near",
+        "r2-holdout-reorder-31-target",
+        "r2-holdout-reorder-15-multi"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-holdout-contrast-hu-1-context",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-hu-3-a1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-hu-2-b0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-hu-3-both",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-hu-2-b1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-hu-3-symbol",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-hu-1-a1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-hu-2-a0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-contrast-hu-0-b1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-reorder-31-near",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-reorder-31-target",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-holdout-reorder-15-multi",
+          "score": 0.950278670532427
+        }
+      ],
+      "topScore": 0.950278670532427,
+      "topTieIds": [
+        "r2-holdout-contrast-hu-1-context",
+        "r2-holdout-contrast-hu-3-a1",
+        "r2-holdout-contrast-hu-2-b0",
+        "r2-holdout-contrast-hu-3-both",
+        "r2-holdout-contrast-hu-2-b1",
+        "r2-holdout-contrast-hu-3-symbol",
+        "r2-holdout-contrast-hu-1-a1",
+        "r2-holdout-contrast-hu-2-a0",
+        "r2-holdout-contrast-hu-0-b1",
+        "r2-holdout-reorder-31-near",
+        "r2-holdout-reorder-31-target",
+        "r2-holdout-reorder-15-multi",
+        "r2-holdout-contrast-hu-0-a1",
+        "r2-holdout-reorder-31-scaffold",
+        "r2-holdout-contrast-hu-0-symbol",
+        "r2-holdout-contrast-hu-2-context",
+        "r2-holdout-contrast-hu-0-both",
+        "r2-holdout-contrast-hu-0-a0",
+        "r2-holdout-contrast-hu-1-a0",
+        "r2-holdout-contrast-hu-0-b0",
+        "r2-holdout-contrast-hu-1-symbol",
+        "r2-holdout-contrast-hu-3-context",
+        "r2-holdout-contrast-hu-1-b0",
+        "r2-holdout-contrast-hu-3-b1",
+        "r2-holdout-reorder-15-scaffold",
+        "r2-holdout-reorder-15-near",
+        "r2-holdout-reorder-15-target",
+        "r2-holdout-contrast-hu-2-both",
+        "r2-holdout-contrast-hu-3-b0",
+        "r2-holdout-contrast-hu-2-symbol",
+        "r2-holdout-contrast-hu-2-a1",
+        "r2-holdout-contrast-hu-3-a0",
+        "r2-holdout-contrast-hu-0-context",
+        "r2-holdout-reorder-31-multi",
+        "r2-holdout-contrast-hu-1-b1",
+        "r2-holdout-contrast-hu-1-both"
+      ]
+    },
+    {
+      "family": "r2-holdout-contrast-hu-3",
+      "language": "hu",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "tér",
+      "mutated": "téx",
+      "sourceIds": [
+        "r2-holdout-contrast-hu-3-a0",
+        "r2-holdout-contrast-hu-3-a1",
+        "r2-holdout-contrast-hu-3-both"
+      ],
+      "id": "r2-holdout-contrast-hu-3-0-substitution-negative",
+      "query": "NOT téx",
+      "negativeQuery": "téx",
+      "blockedIds": [
+        "r2-holdout-contrast-hu-3-a0",
+        "r2-holdout-contrast-hu-3-a1",
+        "r2-holdout-contrast-hu-3-both"
+      ],
+      "protectedIds": [
+        "r2-holdout-contrast-hu-3-b0",
+        "r2-holdout-contrast-hu-3-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000617:date",
+        "row-001232:phone",
+        "row-000583:note",
+        "row-001319:address",
+        "row-001468:email",
+        "row-000869:code",
+        "row-001272:url",
+        "row-001335:name",
+        "row-000819:date",
+        "row-000458:phone",
+        "row-000919:code",
+        "row-001223:note"
+      ],
+      "returnedCount": 20000,
+      "topMatches": [
+        {
+          "id": "row-000617:date",
+          "score": null
+        },
+        {
+          "id": "row-001232:phone",
+          "score": null
+        },
+        {
+          "id": "row-000583:note",
+          "score": null
+        },
+        {
+          "id": "row-001319:address",
+          "score": null
+        },
+        {
+          "id": "row-001468:email",
+          "score": null
+        },
+        {
+          "id": "row-000869:code",
+          "score": null
+        },
+        {
+          "id": "row-001272:url",
+          "score": null
+        },
+        {
+          "id": "row-001335:name",
+          "score": null
+        },
+        {
+          "id": "row-000819:date",
+          "score": null
+        },
+        {
+          "id": "row-000458:phone",
+          "score": null
+        },
+        {
+          "id": "row-000919:code",
+          "score": null
+        },
+        {
+          "id": "row-001223:note",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-holdout-amounts-0",
+      "category": "amounts",
+      "language": "structured",
+      "typo": "absent-value",
+      "id": "r2-holdout-amounts-0-absent-independent-identity",
+      "query": "kg 483219.91",
+      "expectedIds": [],
+      "kind": "declared-no-answer",
+      "absence": "independent-identity",
+      "modes": [
+        "nearfind",
+        "combined"
+      ],
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-001294:amount"
+      ],
+      "returnedCount": 1,
+      "topMatches": [
+        {
+          "id": "row-001294:amount",
+          "score": 0.5413144338821002
+        }
+      ],
+      "topScore": 0.5413144338821002,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-holdout-files-4",
+      "category": "files",
+      "language": "structured",
+      "typo": "three-edits",
+      "target": "./records/21ub3a0/3nsipgu.json",
+      "modes": [
+        "nearfind",
+        "combined"
+      ],
+      "id": "r2-holdout-files-4-three-edits",
+      "query": "./records/21ub3a0/3nsiprgu.som",
+      "expectedIds": [
+        "r2-holdout-files-4"
+      ],
+      "kind": "structured-positive",
+      "pack": "r2-holdout-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [],
+      "returnedCount": 0,
+      "topMatches": [],
+      "topScore": null,
+      "topTieIds": []
+    }
+  ],
+  "details": [
+    {
+      "id": "r2-holdout-large-20000",
+      "cohort": "large",
+      "rows": 20000,
+      "cases": 267,
+      "preparationMs": 1286.811552,
+      "elapsedMs": 11864.408859
+    }
+  ],
+  "elapsedMs": 13419.865746,
+  "caveats": [
+    "Synthetic conditional source intent, not observed-user relevance.",
+    "Catalog rows are shuffled using a frozen seed; top1 ties are separately credited fractionally.",
+    "Many queries share families and templates; case count is not independent population sample size.",
+    "Exact literal collisions are declared ambiguity diagnostics before outcomes; old round1 failures remain unchanged in regression reports.",
+    "No target count cap, no score-based relabeling and no thresholds used to define relevance.",
+    "The large cohort reuses selected existing cases with distractors; it is not a fresh holdout by itself."
+  ]
+}

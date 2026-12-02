@@ -1,0 +1,169 @@
+{
+  "date": "2026-11-27T14:05:54.581Z",
+  "description": "ABI6 removes redundant fast-mode scan arrays and caches only reusable components, with separate scoring profiles. Same frozen 0.5.2 preparation/model in both engines.",
+  "baseline": "/workspace/scratch/c5a1cc86b1b2/unified-round1-baseline",
+  "rounds": 2,
+  "hashes": {
+    "beforeWasm": "b937662efa37a99067716118637ae5662fb5469681b84f984924e1ddfc3f7d2f",
+    "afterWasm": "54467f7f0125e3e6bcbd877c6c27af15dbce0a13420fcce150fea0377fe402e4",
+    "beforeModel": "188debb9f93c454b0909a1abe013d567277919290617b50f0460a0100efa607b",
+    "afterModel": "188debb9f93c454b0909a1abe013d567277919290617b50f0460a0100efa607b"
+  },
+  "cases": [
+    {
+      "layout": "records",
+      "size": 500,
+      "queries": 60,
+      "rounds": 2,
+      "parityComparisons": 120,
+      "before": {
+        "preparationMs": 630.654502,
+        "memoryAfterPreparation": {
+          "wasmCommittedBytes": 11468800,
+          "retainedJsTypedArrayBytes": 388304,
+          "nearfindNativeBytes": 8634348,
+          "unifiedDataBytes": 865196,
+          "queryWorkspaceBytes": 5354,
+          "bridgeBufferBytes": 0,
+          "note": "WASM committed bytes are a high-water allocation, not live heap. Native and typed-array counters exclude JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation."
+        },
+        "search": {
+          "samples": 120,
+          "meanMs": 21.866809416666662,
+          "stdMs": 14.913997454120166,
+          "medianMs": 19.256032000000232,
+          "p95Ms": 50.92011700000012
+        },
+        "native": {
+          "samples": 120,
+          "meanMs": 19.949765683333318,
+          "stdMs": 14.066018042076054,
+          "medianMs": 16.708443999999872,
+          "p95Ms": 47.69225099999949
+        },
+        "memoryAfterSearch": {
+          "wasmCommittedBytes": 15204352,
+          "retainedJsTypedArrayBytes": 388304,
+          "nearfindNativeBytes": 11158576,
+          "unifiedDataBytes": 865196,
+          "queryWorkspaceBytes": 29674,
+          "bridgeBufferBytes": 409376,
+          "note": "WASM committed bytes are a high-water allocation, not live heap. Native and typed-array counters exclude JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation."
+        }
+      },
+      "after": {
+        "preparationMs": 608.5142430000001,
+        "memoryAfterPreparation": {
+          "wasmCommittedBytes": 9502720,
+          "retainedJsTypedArrayBytes": 388304,
+          "nearfindNativeBytes": 6611800,
+          "unifiedDataBytes": 865196,
+          "queryWorkspaceBytes": 5354,
+          "bridgeBufferBytes": 0,
+          "note": "WASM committed bytes are a high-water allocation, not live heap. Native and typed-array counters exclude JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation."
+        },
+        "search": {
+          "samples": 120,
+          "meanMs": 22.001114358333304,
+          "stdMs": 16.00271351599235,
+          "medianMs": 17.94239099999959,
+          "p95Ms": 53.67401699999982
+        },
+        "native": {
+          "samples": 120,
+          "meanMs": 19.99458494999999,
+          "stdMs": 14.95813253693524,
+          "medianMs": 15.949350000000095,
+          "p95Ms": 48.688636000000315
+        },
+        "memoryAfterSearch": {
+          "wasmCommittedBytes": 10027008,
+          "retainedJsTypedArrayBytes": 388304,
+          "nearfindNativeBytes": 7164828,
+          "unifiedDataBytes": 865196,
+          "queryWorkspaceBytes": 29674,
+          "bridgeBufferBytes": 409376,
+          "note": "WASM committed bytes are a high-water allocation, not live heap. Native and typed-array counters exclude JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation."
+        }
+      }
+    },
+    {
+      "layout": "mixed",
+      "size": 20000,
+      "queries": 60,
+      "rounds": 2,
+      "parityComparisons": 120,
+      "before": {
+        "preparationMs": 1638.0205059999998,
+        "memoryAfterPreparation": {
+          "wasmCommittedBytes": 35848192,
+          "retainedJsTypedArrayBytes": 679836,
+          "nearfindNativeBytes": 28743089,
+          "unifiedDataBytes": 2996712,
+          "queryWorkspaceBytes": 18321,
+          "bridgeBufferBytes": 0,
+          "note": "WASM committed bytes are a high-water allocation, not live heap. Native and typed-array counters exclude JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation."
+        },
+        "search": {
+          "samples": 120,
+          "meanMs": 52.956698666666625,
+          "stdMs": 44.704176124409095,
+          "medianMs": 40.78511100000105,
+          "p95Ms": 134.657921
+        },
+        "native": {
+          "samples": 120,
+          "meanMs": 49.39473340833324,
+          "stdMs": 42.25310501953983,
+          "medianMs": 38.40575899999749,
+          "p95Ms": 119.21535199999926
+        },
+        "memoryAfterSearch": {
+          "wasmCommittedBytes": 47251456,
+          "retainedJsTypedArrayBytes": 679836,
+          "nearfindNativeBytes": 36345921,
+          "unifiedDataBytes": 2996712,
+          "queryWorkspaceBytes": 1182737,
+          "bridgeBufferBytes": 856048,
+          "note": "WASM committed bytes are a high-water allocation, not live heap. Native and typed-array counters exclude JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation."
+        }
+      },
+      "after": {
+        "preparationMs": 1427.311474,
+        "memoryAfterPreparation": {
+          "wasmCommittedBytes": 28835840,
+          "retainedJsTypedArrayBytes": 679836,
+          "nearfindNativeBytes": 21754409,
+          "unifiedDataBytes": 2996712,
+          "queryWorkspaceBytes": 18321,
+          "bridgeBufferBytes": 0,
+          "note": "WASM committed bytes are a high-water allocation, not live heap. Native and typed-array counters exclude JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation."
+        },
+        "search": {
+          "samples": 120,
+          "meanMs": 50.98347014999998,
+          "stdMs": 42.2577751650689,
+          "medianMs": 39.42821900000126,
+          "p95Ms": 124.71483199999966
+        },
+        "native": {
+          "samples": 120,
+          "meanMs": 47.39530460833335,
+          "stdMs": 40.59480427164601,
+          "medianMs": 35.19925299999886,
+          "p95Ms": 111.64941200000067
+        },
+        "memoryAfterSearch": {
+          "wasmCommittedBytes": 30801920,
+          "retainedJsTypedArrayBytes": 679836,
+          "nearfindNativeBytes": 23128601,
+          "unifiedDataBytes": 2996712,
+          "queryWorkspaceBytes": 1182737,
+          "bridgeBufferBytes": 856048,
+          "note": "WASM committed bytes are a high-water allocation, not live heap. Native and typed-array counters exclude JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation."
+        }
+      }
+    }
+  ],
+  "notes": "Interleaved paired queries and exact result/score equality. Descriptive timing across diverse queries, not a statistical-significance claim. Other work may share this host; final isolated benchmarks remain necessary."
+}

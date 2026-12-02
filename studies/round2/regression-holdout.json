@@ -1,0 +1,2882 @@
+{
+  "version": 1,
+  "date": "2026-11-27T14:45:05.142Z",
+  "runtime": "v24.22.3",
+  "platform": "linux/x64",
+  "split": "holdout",
+  "memory": "fast",
+  "fixtureHash": "b9687a8ea3ac295389dfea969d48c461fc472cc333d93802059b6ce8684c1c48",
+  "wasmHash": "5963f4f34c6d4a1eeb21b8038247f7d7ffe0affe00b998205f22c40e3fda3d7d",
+  "scorerSourceHash": "6566c0a3e87467eb8f3d394df4203ef7f3dd067241199f630072491aaed4d992",
+  "coreSourceHash": "abcaaf06ba940ddd29947626d359b9e4e76f8fab6cb6c583285189720db1891b",
+  "protocol": {
+    "version": "combined-1",
+    "splits": {
+      "development": {
+        "families": 96,
+        "challengeFamilies": 12,
+        "packs": 26,
+        "cases": 3578,
+        "challengeCases": 369,
+        "ambiguous": 115,
+        "stress": 96,
+        "categories": 12,
+        "languages": 8
+      },
+      "holdout": {
+        "families": 96,
+        "challengeFamilies": 12,
+        "packs": 26,
+        "cases": 3594,
+        "challengeCases": 384,
+        "ambiguous": 108,
+        "stress": 96,
+        "categories": 12,
+        "languages": 8
+      }
+    },
+    "contractCases": 1635,
+    "categoryLabels": {
+      "products": "Products and inventory",
+      "names": "Names",
+      "phones": "Phone numbers",
+      "emails": "Email addresses",
+      "urls": "Web and repository addresses",
+      "codes": "Exact product codes",
+      "addresses": "Postal addresses",
+      "files": "Paths and filenames",
+      "organizations": "Organizations",
+      "numbers": "Amounts and measurements",
+      "dates": "Dates and timestamps",
+      "phrases": "Notes and everyday phrases"
+    },
+    "groundTruth": "Authored source identities and declarative Boolean contracts; never derived from Nearfind scores or a relevance threshold.",
+    "caveats": [
+      "Synthetic queries are not observed user behavior.",
+      "A planted source identity is a conditional intent label, not the only possible interpretation of a typo.",
+      "Exact-other-identity collisions and underspecified fragments are separate diagnostics.",
+      "All-character corruption is separate stress testing; the source often cannot be identified from the input.",
+      "Averaged queries are correlated within families; percentages are descriptive, not population estimates.",
+      "Codes deliberately reject typos and use exact case-sensitive whole-field matching."
+    ]
+  },
+  "contract": {
+    "count": 1635,
+    "passed": 1635,
+    "failed": 0,
+    "details": [
+      {
+        "pack": "logical-independent-contract",
+        "count": 1616,
+        "elapsedMs": 99.09693999999999
+      },
+      {
+        "pack": "authored-edge-cases",
+        "count": 19,
+        "elapsedMs": 1.5789659999999799
+      }
+    ],
+    "failures": []
+  },
+  "plainParity": {
+    "count": 1514,
+    "failed": 0,
+    "failures": []
+  },
+  "summary": {
+    "combined": {
+      "count": 3210,
+      "retrievalQueries": 2493,
+      "targetRecall": 0.9959887685519454,
+      "anyTargetRecall": 0.9967910148415564,
+      "top1": 0.9959887685519454,
+      "top5": 0.9967910148415564,
+      "mrr": 0.9963898916967509,
+      "noAnswerQueries": 269,
+      "noAnswerRejection": 0.9962825278810409,
+      "exclusionQueries": 992,
+      "intendedExclusion": 0.9919354838709677,
+      "protectedQueries": 992,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 4.1781931464174455,
+      "invalidQueries": 0
+    },
+    "logical": {
+      "count": 3210,
+      "retrievalQueries": 2493,
+      "targetRecall": 0.49498596068993184,
+      "anyTargetRecall": 0.5639791415964701,
+      "top1": 0.5631768953068592,
+      "top5": 0.5639791415964701,
+      "mrr": 0.5635780184516647,
+      "noAnswerQueries": 269,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 992,
+      "intendedExclusion": 0.3064516129032258,
+      "protectedQueries": 992,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 3.7875389408099687,
+      "invalidQueries": 0
+    },
+    "nearfind": {
+      "count": 1514,
+      "retrievalQueries": 1333,
+      "targetRecall": 0.9939984996249063,
+      "anyTargetRecall": 0.9939984996249063,
+      "top1": 0.9939984996249063,
+      "top5": 0.9939984996249063,
+      "mrr": 0.9939984996249063,
+      "noAnswerQueries": 181,
+      "noAnswerRejection": 0.994475138121547,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 0.9689564068692206,
+      "invalidQueries": 0
+    }
+  },
+  "challengeSummary": {
+    "combined": {
+      "count": 384,
+      "retrievalQueries": 288,
+      "targetRecall": 0.9681712962962963,
+      "anyTargetRecall": 0.9722222222222222,
+      "top1": 0.9479166666666666,
+      "top5": 0.9722222222222222,
+      "mrr": 0.9560185185185185,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 216,
+      "intendedExclusion": 0.9351851851851852,
+      "protectedQueries": 216,
+      "protectedRetention": 0.9953703703703703,
+      "falseExclusionRate": 0.004629629629629629,
+      "completeQueryProtectedRetention": 0.9953703703703703,
+      "meanReturned": 2.9973958333333335,
+      "invalidQueries": 0
+    },
+    "logical": {
+      "count": 384,
+      "retrievalQueries": 288,
+      "targetRecall": 0.578125,
+      "anyTargetRecall": 0.5902777777777778,
+      "top1": 0.3194444444444444,
+      "top5": 0.5902777777777778,
+      "mrr": 0.4108796296296293,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 216,
+      "intendedExclusion": 0.24074074074074073,
+      "protectedQueries": 216,
+      "protectedRetention": 0.9953703703703703,
+      "falseExclusionRate": 0.004629629629629629,
+      "completeQueryProtectedRetention": 0.9444444444444444,
+      "meanReturned": 3.2369791666666665,
+      "invalidQueries": 0
+    }
+  },
+  "combinedByCategory": {
+    "addresses": {
+      "count": 285,
+      "retrievalQueries": 229,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 16,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 88,
+      "intendedExclusion": 1,
+      "protectedQueries": 88,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 4.2631578947368425,
+      "invalidQueries": 0
+    },
+    "codes": {
+      "count": 165,
+      "retrievalQueries": 56,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 101,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 24,
+      "intendedExclusion": 1,
+      "protectedQueries": 24,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 1.503030303030303,
+      "invalidQueries": 0
+    },
+    "dates": {
+      "count": 280,
+      "retrievalQueries": 224,
+      "targetRecall": 0.9910714285714286,
+      "anyTargetRecall": 0.9910714285714286,
+      "top1": 0.9910714285714286,
+      "top5": 0.9910714285714286,
+      "mrr": 0.9910714285714286,
+      "noAnswerQueries": 16,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 88,
+      "intendedExclusion": 1,
+      "protectedQueries": 88,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 4.321428571428571,
+      "invalidQueries": 0
+    },
+    "emails": {
+      "count": 280,
+      "retrievalQueries": 224,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 16,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 88,
+      "intendedExclusion": 1,
+      "protectedQueries": 88,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 4.228571428571429,
+      "invalidQueries": 0
+    },
+    "files": {
+      "count": 280,
+      "retrievalQueries": 224,
+      "targetRecall": 0.9933035714285714,
+      "anyTargetRecall": 0.9955357142857143,
+      "top1": 0.9910714285714286,
+      "top5": 0.9955357142857143,
+      "mrr": 0.9933035714285714,
+      "noAnswerQueries": 16,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 88,
+      "intendedExclusion": 0.9772727272727273,
+      "protectedQueries": 88,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 4.257142857142857,
+      "invalidQueries": 0
+    },
+    "names": {
+      "count": 342,
+      "retrievalQueries": 270,
+      "targetRecall": 0.9925925925925926,
+      "anyTargetRecall": 0.9925925925925926,
+      "top1": 0.9851851851851852,
+      "top5": 0.9925925925925926,
+      "mrr": 0.9876543209876544,
+      "noAnswerQueries": 16,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 124,
+      "intendedExclusion": 0.967741935483871,
+      "protectedQueries": 124,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 4.067251461988304,
+      "invalidQueries": 0
+    },
+    "numbers": {
+      "count": 279,
+      "retrievalQueries": 223,
+      "targetRecall": 0.9865470852017937,
+      "anyTargetRecall": 0.9865470852017937,
+      "top1": 0.9865470852017937,
+      "top5": 0.9865470852017937,
+      "mrr": 0.9865470852017937,
+      "noAnswerQueries": 16,
+      "noAnswerRejection": 0.9375,
+      "exclusionQueries": 88,
+      "intendedExclusion": 1,
+      "protectedQueries": 88,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 4.336917562724015,
+      "invalidQueries": 0
+    },
+    "organizations": {
+      "count": 277,
+      "retrievalQueries": 221,
+      "targetRecall": 0.997737556561086,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 16,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 88,
+      "intendedExclusion": 0.9772727272727273,
+      "protectedQueries": 88,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 4.310469314079422,
+      "invalidQueries": 0
+    },
+    "phones": {
+      "count": 278,
+      "retrievalQueries": 222,
+      "targetRecall": 0.9887387387387387,
+      "anyTargetRecall": 0.990990990990991,
+      "top1": 0.990990990990991,
+      "top5": 0.990990990990991,
+      "mrr": 0.990990990990991,
+      "noAnswerQueries": 16,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 88,
+      "intendedExclusion": 0.9772727272727273,
+      "protectedQueries": 88,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 4.341726618705036,
+      "invalidQueries": 0
+    },
+    "phrases": {
+      "count": 252,
+      "retrievalQueries": 204,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 8,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 88,
+      "intendedExclusion": 1,
+      "protectedQueries": 88,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 4.670634920634921,
+      "invalidQueries": 0
+    },
+    "products": {
+      "count": 596,
+      "retrievalQueries": 460,
+      "targetRecall": 0.9844202898550725,
+      "anyTargetRecall": 0.9869565217391304,
+      "top1": 0.9760869565217392,
+      "top5": 0.9869565217391304,
+      "mrr": 0.9797101449275362,
+      "noAnswerQueries": 16,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 268,
+      "intendedExclusion": 0.9626865671641791,
+      "protectedQueries": 268,
+      "protectedRetention": 0.996268656716418,
+      "falseExclusionRate": 0.0037313432835820895,
+      "completeQueryProtectedRetention": 0.996268656716418,
+      "meanReturned": 3.6073825503355703,
+      "invalidQueries": 0
+    },
+    "urls": {
+      "count": 280,
+      "retrievalQueries": 224,
+      "targetRecall": 0.9977678571428571,
+      "anyTargetRecall": 1,
+      "top1": 0.9955357142857143,
+      "top5": 1,
+      "mrr": 0.9977678571428571,
+      "noAnswerQueries": 16,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 88,
+      "intendedExclusion": 0.9772727272727273,
+      "protectedQueries": 88,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 4.232142857142857,
+      "invalidQueries": 0
+    }
+  },
+  "combinedByTypo": {
+    "absent-value": {
+      "count": 96,
+      "retrievalQueries": 0,
+      "targetRecall": null,
+      "anyTargetRecall": null,
+      "top1": null,
+      "top5": null,
+      "mrr": null,
+      "noAnswerQueries": 96,
+      "noAnswerRejection": 0.9895833333333334,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 0.010416666666666666,
+      "invalidQueries": 0
+    },
+    "accidental-shift": {
+      "count": 64,
+      "retrievalQueries": 56,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 8,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 1.03125,
+      "invalidQueries": 0
+    },
+    "deletion": {
+      "count": 484,
+      "retrievalQueries": 376,
+      "targetRecall": 0.9946808510638298,
+      "anyTargetRecall": 0.9946808510638298,
+      "top1": 0.9946808510638298,
+      "top5": 0.9946808510638298,
+      "mrr": 0.9946808510638298,
+      "noAnswerQueries": 8,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 200,
+      "intendedExclusion": 1,
+      "protectedQueries": 200,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 5.400826446280992,
+      "invalidQueries": 0
+    },
+    "exact": {
+      "count": 920,
+      "retrievalQueries": 724,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 88,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 324,
+      "intendedExclusion": 1,
+      "protectedQueries": 324,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 3.4782608695652173,
+      "invalidQueries": 0
+    },
+    "insertion": {
+      "count": 132,
+      "retrievalQueries": 112,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 8,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 24,
+      "intendedExclusion": 1,
+      "protectedQueries": 24,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 1.606060606060606,
+      "invalidQueries": 0
+    },
+    "keyboard-neighbor": {
+      "count": 132,
+      "retrievalQueries": 112,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 8,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 24,
+      "intendedExclusion": 1,
+      "protectedQueries": 24,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 1.5833333333333333,
+      "invalidQueries": 0
+    },
+    "repetition": {
+      "count": 132,
+      "retrievalQueries": 112,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 8,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 24,
+      "intendedExclusion": 1,
+      "protectedQueries": 24,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 1.553030303030303,
+      "invalidQueries": 0
+    },
+    "separator-change": {
+      "count": 96,
+      "retrievalQueries": 88,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 8,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 0.9375,
+      "invalidQueries": 0
+    },
+    "several-misspelled-clauses": {
+      "count": 36,
+      "retrievalQueries": 36,
+      "targetRecall": 0.9490740740740742,
+      "anyTargetRecall": 0.9722222222222222,
+      "top1": 0.9722222222222222,
+      "top5": 0.9722222222222222,
+      "mrr": 0.9722222222222222,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 12,
+      "intendedExclusion": 1,
+      "protectedQueries": 12,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 2.861111111111111,
+      "invalidQueries": 0
+    },
+    "substitution": {
+      "count": 396,
+      "retrievalQueries": 288,
+      "targetRecall": 0.9947916666666666,
+      "anyTargetRecall": 1,
+      "top1": 0.9930555555555556,
+      "top5": 1,
+      "mrr": 0.9965277777777778,
+      "noAnswerQueries": 8,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 200,
+      "intendedExclusion": 0.97,
+      "protectedQueries": 200,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 6.320707070707071,
+      "invalidQueries": 0
+    },
+    "three-edits": {
+      "count": 96,
+      "retrievalQueries": 88,
+      "targetRecall": 0.9431818181818182,
+      "anyTargetRecall": 0.9431818181818182,
+      "top1": 0.9431818181818182,
+      "top5": 0.9431818181818182,
+      "mrr": 0.9431818181818182,
+      "noAnswerQueries": 8,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 1.03125,
+      "invalidQueries": 0
+    },
+    "transposition": {
+      "count": 476,
+      "retrievalQueries": 368,
+      "targetRecall": 0.996376811594203,
+      "anyTargetRecall": 0.9972826086956522,
+      "top1": 0.9945652173913043,
+      "top5": 0.9972826086956522,
+      "mrr": 0.9954710144927535,
+      "noAnswerQueries": 8,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 200,
+      "intendedExclusion": 0.99,
+      "protectedQueries": 200,
+      "protectedRetention": 0.995,
+      "falseExclusionRate": 0.005,
+      "completeQueryProtectedRetention": 0.995,
+      "meanReturned": 5.420168067226891,
+      "invalidQueries": 0
+    },
+    "two-edits": {
+      "count": 396,
+      "retrievalQueries": 288,
+      "targetRecall": 0.9739583333333334,
+      "anyTargetRecall": 0.9756944444444444,
+      "top1": 0.9548611111111112,
+      "top5": 0.9756944444444444,
+      "mrr": 0.9618055555555551,
+      "noAnswerQueries": 8,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 200,
+      "intendedExclusion": 0.93,
+      "protectedQueries": 200,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 6.356060606060606,
+      "invalidQueries": 0
+    },
+    "unfinished-word": {
+      "count": 12,
+      "retrievalQueries": 12,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 2,
+      "invalidQueries": 0
+    },
+    "unicode-presentation": {
+      "count": 25,
+      "retrievalQueries": 25,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 1,
+      "invalidQueries": 0
+    },
+    "visual-confusion": {
+      "count": 89,
+      "retrievalQueries": 84,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 5,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 1.0224719101123596,
+      "invalidQueries": 0
+    },
+    "word-order": {
+      "count": 12,
+      "retrievalQueries": 12,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 2,
+      "invalidQueries": 0
+    }
+  },
+  "combinedByLayout": {
+    "challenge": {
+      "count": 384,
+      "retrievalQueries": 288,
+      "targetRecall": 0.9681712962962963,
+      "anyTargetRecall": 0.9722222222222222,
+      "top1": 0.9479166666666666,
+      "top5": 0.9722222222222222,
+      "mrr": 0.9560185185185185,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 216,
+      "intendedExclusion": 0.9351851851851852,
+      "protectedQueries": 216,
+      "protectedRetention": 0.9953703703703703,
+      "falseExclusionRate": 0.004629629629629629,
+      "completeQueryProtectedRetention": 0.9953703703703703,
+      "meanReturned": 2.9973958333333335,
+      "invalidQueries": 0
+    },
+    "mixed": {
+      "count": 280,
+      "retrievalQueries": 280,
+      "targetRecall": 0.9964285714285714,
+      "anyTargetRecall": 0.9964285714285714,
+      "top1": 0.9964285714285714,
+      "top5": 0.9964285714285714,
+      "mrr": 0.9964285714285714,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 96,
+      "intendedExclusion": 1,
+      "protectedQueries": 96,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 1.1035714285714286,
+      "invalidQueries": 0
+    },
+    "records": {
+      "count": 352,
+      "retrievalQueries": 264,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 88,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 0.75,
+      "invalidQueries": 0
+    },
+    "separate": {
+      "count": 2578,
+      "retrievalQueries": 1949,
+      "targetRecall": 0.995382247306311,
+      "anyTargetRecall": 0.9964084145715751,
+      "top1": 0.995382247306311,
+      "top5": 0.9964084145715751,
+      "mrr": 0.995895330938943,
+      "noAnswerQueries": 181,
+      "noAnswerRejection": 0.994475138121547,
+      "exclusionQueries": 896,
+      "intendedExclusion": 0.9910714285714286,
+      "protectedQueries": 896,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 4.98021722265322,
+      "invalidQueries": 0
+    }
+  },
+  "combinedByKind": {
+    "affix-with-exclusion": {
+      "count": 24,
+      "retrievalQueries": 24,
+      "targetRecall": 0.986111111111111,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 24,
+      "intendedExclusion": 1,
+      "protectedQueries": 24,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 2.9583333333333335,
+      "invalidQueries": 0
+    },
+    "cross-field-and": {
+      "count": 168,
+      "retrievalQueries": 168,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 1,
+      "invalidQueries": 0
+    },
+    "cross-field-exclusion": {
+      "count": 88,
+      "retrievalQueries": 0,
+      "targetRecall": null,
+      "anyTargetRecall": null,
+      "top1": null,
+      "top5": null,
+      "mrr": null,
+      "noAnswerQueries": 88,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 0,
+      "invalidQueries": 0
+    },
+    "declared-no-answer": {
+      "count": 96,
+      "retrievalQueries": 0,
+      "targetRecall": null,
+      "anyTargetRecall": null,
+      "top1": null,
+      "top5": null,
+      "mrr": null,
+      "noAnswerQueries": 96,
+      "noAnswerRejection": 0.9895833333333334,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 0.010416666666666666,
+      "invalidQueries": 0
+    },
+    "exact-field-rejection": {
+      "count": 85,
+      "retrievalQueries": 0,
+      "targetRecall": null,
+      "anyTargetRecall": null,
+      "top1": null,
+      "top5": null,
+      "mrr": null,
+      "noAnswerQueries": 85,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 0,
+      "invalidQueries": 0
+    },
+    "exclusion": {
+      "count": 448,
+      "retrievalQueries": 0,
+      "targetRecall": null,
+      "anyTargetRecall": null,
+      "top1": null,
+      "top5": null,
+      "mrr": null,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 448,
+      "intendedExclusion": 0.9910714285714286,
+      "protectedQueries": 448,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 22.823660714285715,
+      "invalidQueries": 0
+    },
+    "long-chain": {
+      "count": 24,
+      "retrievalQueries": 24,
+      "targetRecall": 0.9583333333333334,
+      "anyTargetRecall": 0.9583333333333334,
+      "top1": 0.9583333333333334,
+      "top5": 0.9583333333333334,
+      "mrr": 0.9583333333333334,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 1.9166666666666667,
+      "invalidQueries": 0
+    },
+    "phrase-affix": {
+      "count": 24,
+      "retrievalQueries": 24,
+      "targetRecall": 0.9791666666666666,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 3.9166666666666665,
+      "invalidQueries": 0
+    },
+    "positive-alternative": {
+      "count": 448,
+      "retrievalQueries": 448,
+      "targetRecall": 0.9955357142857143,
+      "anyTargetRecall": 1,
+      "top1": 0.9955357142857143,
+      "top5": 1,
+      "mrr": 0.9977678571428571,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 2.2098214285714284,
+      "invalidQueries": 0
+    },
+    "positive-with-exclusion": {
+      "count": 544,
+      "retrievalQueries": 544,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 544,
+      "intendedExclusion": 0.9926470588235294,
+      "protectedQueries": 544,
+      "protectedRetention": 1,
+      "falseExclusionRate": 0,
+      "completeQueryProtectedRetention": 1,
+      "meanReturned": 1.0330882352941178,
+      "invalidQueries": 0
+    },
+    "reordered-phrase": {
+      "count": 12,
+      "retrievalQueries": 12,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 2,
+      "invalidQueries": 0
+    },
+    "retrieval": {
+      "count": 1333,
+      "retrievalQueries": 1333,
+      "targetRecall": 0.9939984996249063,
+      "anyTargetRecall": 0.9939984996249063,
+      "top1": 0.9939984996249063,
+      "top5": 0.9939984996249063,
+      "mrr": 0.9939984996249063,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 1.0997749437359339,
+      "invalidQueries": 0
+    },
+    "short-negative": {
+      "count": 96,
+      "retrievalQueries": 0,
+      "targetRecall": null,
+      "anyTargetRecall": null,
+      "top1": null,
+      "top5": null,
+      "mrr": null,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 96,
+      "intendedExclusion": 0.9270833333333334,
+      "protectedQueries": 96,
+      "protectedRetention": 0.9947916666666666,
+      "falseExclusionRate": 0.005208333333333333,
+      "completeQueryProtectedRetention": 0.9947916666666666,
+      "meanReturned": 4.208333333333333,
+      "invalidQueries": 0
+    },
+    "short-positive-and": {
+      "count": 96,
+      "retrievalQueries": 96,
+      "targetRecall": 0.9270833333333334,
+      "anyTargetRecall": 0.9270833333333334,
+      "top1": 0.9270833333333334,
+      "top5": 0.9270833333333334,
+      "mrr": 0.9270833333333334,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 1.8645833333333333,
+      "invalidQueries": 0
+    },
+    "short-positive-with-exclusion": {
+      "count": 96,
+      "retrievalQueries": 96,
+      "targetRecall": 0.9965277777777778,
+      "anyTargetRecall": 1,
+      "top1": 0.9270833333333334,
+      "top5": 1,
+      "mrr": 0.9513888888888888,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 96,
+      "intendedExclusion": 0.9270833333333334,
+      "protectedQueries": 96,
+      "protectedRetention": 0.9947916666666666,
+      "falseExclusionRate": 0.005208333333333333,
+      "completeQueryProtectedRetention": 0.9947916666666666,
+      "meanReturned": 3.21875,
+      "invalidQueries": 0
+    },
+    "typing-prefix": {
+      "count": 12,
+      "retrievalQueries": 12,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "top5": 1,
+      "mrr": 1,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 2,
+      "invalidQueries": 0
+    }
+  },
+  "ambiguity": {
+    "count": 108,
+    "examples": [
+      {
+        "id": "holdout-products-0-fragment",
+        "category": "products",
+        "language": "vi",
+        "typo": "short-fragment",
+        "family": "holdout-products-0",
+        "query": "tay",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "holdout-separate-products",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 0,
+            "score": 0.9185122844014574,
+            "id": "holdout-products-0"
+          },
+          {
+            "index": 1,
+            "score": 0.9185122844014574,
+            "id": "holdout-products-0-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "holdout-products-1-fragment",
+        "category": "products",
+        "language": "sv",
+        "typo": "short-fragment",
+        "family": "holdout-products-1",
+        "query": "liten",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "holdout-separate-products",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 3,
+            "score": 0.950278670532427,
+            "id": "holdout-products-1"
+          },
+          {
+            "index": 4,
+            "score": 0.950278670532427,
+            "id": "holdout-products-1-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "holdout-products-2-fragment",
+        "category": "products",
+        "language": "ro",
+        "typo": "short-fragment",
+        "family": "holdout-products-2",
+        "query": "caiet",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "holdout-separate-products",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 6,
+            "score": 0.950278670532427,
+            "id": "holdout-products-2"
+          }
+        ],
+        "returnedCount": 1
+      },
+      {
+        "id": "holdout-products-3-fragment",
+        "category": "products",
+        "language": "hu",
+        "typo": "short-fragment",
+        "family": "holdout-products-3",
+        "query": "kis",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "holdout-separate-products",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 9,
+            "score": 0.9185122844014574,
+            "id": "holdout-products-3"
+          },
+          {
+            "index": 10,
+            "score": 0.9185122844014574,
+            "id": "holdout-products-3-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "holdout-products-4-fragment",
+        "category": "products",
+        "language": "fi",
+        "typo": "short-fragment",
+        "family": "holdout-products-4",
+        "query": "pieni",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "holdout-separate-products",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 12,
+            "score": 0.950278670532427,
+            "id": "holdout-products-4"
+          },
+          {
+            "index": 13,
+            "score": 0.950278670532427,
+            "id": "holdout-products-4-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "holdout-products-5-fragment",
+        "category": "products",
+        "language": "cy",
+        "typo": "short-fragment",
+        "family": "holdout-products-5",
+        "query": "llyfr",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "holdout-separate-products",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 15,
+            "score": 0.950278670532427,
+            "id": "holdout-products-5"
+          }
+        ],
+        "returnedCount": 1
+      },
+      {
+        "id": "holdout-products-6-fragment",
+        "category": "products",
+        "language": "ga",
+        "typo": "short-fragment",
+        "family": "holdout-products-6",
+        "query": "leabhar",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "holdout-separate-products",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 18,
+            "score": 0.9642269647912478,
+            "id": "holdout-products-6"
+          }
+        ],
+        "returnedCount": 1
+      },
+      {
+        "id": "holdout-products-7-fragment",
+        "category": "products",
+        "language": "en",
+        "typo": "short-fragment",
+        "family": "holdout-products-7",
+        "query": "linen",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "holdout-separate-products",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 21,
+            "score": 0.950278670532427,
+            "id": "holdout-products-7"
+          },
+          {
+            "index": 22,
+            "score": 0.950278670532427,
+            "id": "holdout-products-7-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "holdout-names-0-fragment",
+        "category": "names",
+        "language": "vi",
+        "typo": "short-fragment",
+        "family": "holdout-names-0",
+        "query": "Ngọc",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "holdout-separate-names",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 0,
+            "score": 0.9477313428334171,
+            "id": "holdout-names-0"
+          },
+          {
+            "index": 1,
+            "score": 0.9477313428334171,
+            "id": "holdout-names-0-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "holdout-names-1-fragment",
+        "category": "names",
+        "language": "sv",
+        "typo": "short-fragment",
+        "family": "holdout-names-1",
+        "query": "Göran",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "holdout-separate-names",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 3,
+            "score": 0.950278670532427,
+            "id": "holdout-names-1"
+          }
+        ],
+        "returnedCount": 1
+      },
+      {
+        "id": "holdout-names-2-fragment",
+        "category": "names",
+        "language": "ro",
+        "typo": "short-fragment",
+        "family": "holdout-names-2",
+        "query": "Cătălin",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "holdout-separate-names",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 6,
+            "score": 0.9642269647912478,
+            "id": "holdout-names-2"
+          },
+          {
+            "index": 7,
+            "score": 0.9642269647912478,
+            "id": "holdout-names-2-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "holdout-names-3-fragment",
+        "category": "names",
+        "language": "hu",
+        "typo": "short-fragment",
+        "family": "holdout-names-3",
+        "query": "Ágnes",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "holdout-separate-names",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 9,
+            "score": 0.950278670532427,
+            "id": "holdout-names-3"
+          },
+          {
+            "index": 10,
+            "score": 0.950278670532427,
+            "id": "holdout-names-3-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "holdout-names-4-fragment",
+        "category": "names",
+        "language": "fi",
+        "typo": "short-fragment",
+        "family": "holdout-names-4",
+        "query": "Väinö",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "holdout-separate-names",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 12,
+            "score": 0.950278670532427,
+            "id": "holdout-names-4"
+          },
+          {
+            "index": 13,
+            "score": 0.950278670532427,
+            "id": "holdout-names-4-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "holdout-names-5-fragment",
+        "category": "names",
+        "language": "cy",
+        "typo": "short-fragment",
+        "family": "holdout-names-5",
+        "query": "Bethan",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "holdout-separate-names",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 15,
+            "score": 0.958390465520947,
+            "id": "holdout-names-5"
+          },
+          {
+            "index": 16,
+            "score": 0.958390465520947,
+            "id": "holdout-names-5-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "holdout-names-6-fragment",
+        "category": "names",
+        "language": "ga",
+        "typo": "short-fragment",
+        "family": "holdout-names-6",
+        "query": "Aoife",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "holdout-separate-names",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 18,
+            "score": 0.950278670532427,
+            "id": "holdout-names-6"
+          }
+        ],
+        "returnedCount": 1
+      },
+      {
+        "id": "holdout-names-7-fragment",
+        "category": "names",
+        "language": "en",
+        "typo": "short-fragment",
+        "family": "holdout-names-7",
+        "query": "Elinor",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "holdout-separate-names",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 21,
+            "score": 0.958390465520947,
+            "id": "holdout-names-7"
+          },
+          {
+            "index": 22,
+            "score": 0.958390465520947,
+            "id": "holdout-names-7-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "holdout-phones-0-fragment",
+        "category": "phones",
+        "language": "vi",
+        "typo": "short-fragment",
+        "family": "holdout-phones-0",
+        "query": "+62",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "holdout-separate-phones",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 0,
+            "score": 0.9185122844014574,
+            "id": "holdout-phones-0"
+          },
+          {
+            "index": 1,
+            "score": 0.9185122844014574,
+            "id": "holdout-phones-0-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "holdout-phones-1-fragment",
+        "category": "phones",
+        "language": "sv",
+        "typo": "short-fragment",
+        "family": "holdout-phones-1",
+        "query": "+33",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "holdout-separate-phones",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 3,
+            "score": 0.9185122844014574,
+            "id": "holdout-phones-1"
+          }
+        ],
+        "returnedCount": 1
+      },
+      {
+        "id": "holdout-phones-2-fragment",
+        "category": "phones",
+        "language": "ro",
+        "typo": "short-fragment",
+        "family": "holdout-phones-2",
+        "query": "+34",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "holdout-separate-phones",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 6,
+            "score": 0.9185122844014574,
+            "id": "holdout-phones-2"
+          }
+        ],
+        "returnedCount": 1
+      },
+      {
+        "id": "holdout-phones-3-fragment",
+        "category": "phones",
+        "language": "hu",
+        "typo": "short-fragment",
+        "family": "holdout-phones-3",
+        "query": "+351",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "holdout-separate-phones",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 9,
+            "score": 0.9477313428334171,
+            "id": "holdout-phones-3"
+          },
+          {
+            "index": 10,
+            "score": 0.9477313428334171,
+            "id": "holdout-phones-3-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "holdout-phones-4-fragment",
+        "category": "phones",
+        "language": "fi",
+        "typo": "short-fragment",
+        "family": "holdout-phones-4",
+        "query": "+49",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "holdout-separate-phones",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 12,
+            "score": 0.9185122844014574,
+            "id": "holdout-phones-4"
+          },
+          {
+            "index": 13,
+            "score": 0.9185122844014574,
+            "id": "holdout-phones-4-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "holdout-phones-5-fragment",
+        "category": "phones",
+        "language": "cy",
+        "typo": "short-fragment",
+        "family": "holdout-phones-5",
+        "query": "+90",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "holdout-separate-phones",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 15,
+            "score": 0.9185122844014574,
+            "id": "holdout-phones-5"
+          }
+        ],
+        "returnedCount": 1
+      },
+      {
+        "id": "holdout-phones-6-fragment",
+        "category": "phones",
+        "language": "ga",
+        "typo": "short-fragment",
+        "family": "holdout-phones-6",
+        "query": "+48",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "holdout-separate-phones",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 18,
+            "score": 0.9185122844014574,
+            "id": "holdout-phones-6"
+          },
+          {
+            "index": 19,
+            "score": 0.9185122844014574,
+            "id": "holdout-phones-6-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      },
+      {
+        "id": "holdout-phones-7-fragment",
+        "category": "phones",
+        "language": "en",
+        "typo": "short-fragment",
+        "family": "holdout-phones-7",
+        "query": "+420",
+        "kind": "underspecified",
+        "reason": "Several values may be relevant; there is no complete relevance label.",
+        "pack": "holdout-separate-phones",
+        "status": "valid",
+        "returned": [
+          {
+            "index": 21,
+            "score": 0.9477313428334171,
+            "id": "holdout-phones-7"
+          },
+          {
+            "index": 22,
+            "score": 0.9477313428334171,
+            "id": "holdout-phones-7-neighbor"
+          }
+        ],
+        "returnedCount": 2
+      }
+    ]
+  },
+  "stress": {
+    "count": 96,
+    "summary": {
+      "count": 96,
+      "retrievalQueries": 96,
+      "targetRecall": 0,
+      "anyTargetRecall": 0,
+      "top1": 0,
+      "top5": 0,
+      "mrr": 0,
+      "noAnswerQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "falseExclusionRate": null,
+      "completeQueryProtectedRetention": null,
+      "meanReturned": 0,
+      "invalidQueries": 0
+    },
+    "examples": [
+      {
+        "id": "holdout-products-0-all-corrupt",
+        "category": "products",
+        "language": "vi",
+        "typo": "all-character-corruption",
+        "family": "holdout-products-0",
+        "query": "ib ngz lex jcvohatm",
+        "expectedIds": [
+          "holdout-products-0"
+        ],
+        "kind": "stress",
+        "pack": "holdout-separate-products",
+        "status": "valid",
+        "returnedIds": []
+      },
+      {
+        "id": "holdout-products-1-all-corrupt",
+        "category": "products",
+        "language": "sv",
+        "typo": "all-character-corruption",
+        "family": "holdout-products-1",
+        "query": "ibung slexqjcvohatmf ckdwpi",
+        "expectedIds": [
+          "holdout-products-1"
+        ],
+        "kind": "stress",
+        "pack": "holdout-separate-products",
+        "status": "valid",
+        "returnedIds": []
+      },
+      {
+        "id": "holdout-products-2-all-corrupt",
+        "category": "products",
+        "language": "ro",
+        "typo": "all-character-corruption",
+        "family": "holdout-products-2",
+        "query": "atmfy kd pibung slexqjcv",
+        "expectedIds": [
+          "holdout-products-2"
+        ],
+        "kind": "stress",
+        "pack": "holdout-separate-products",
+        "status": "valid",
+        "returnedIds": []
+      },
+      {
+        "id": "holdout-products-3-all-corrupt",
+        "category": "products",
+        "language": "hu",
+        "typo": "all-character-corruption",
+        "family": "holdout-products-3",
+        "query": "ngz lpxqjcvohatm yckdwpi",
+        "expectedIds": [
+          "holdout-products-3"
+        ],
+        "kind": "stress",
+        "pack": "holdout-separate-products",
+        "status": "valid",
+        "returnedIds": []
+      },
+      {
+        "id": "holdout-products-4-all-corrupt",
+        "category": "products",
+        "language": "fi",
+        "typo": "all-character-corruption",
+        "family": "holdout-products-4",
+        "query": "bungz lexqjcvohat fyckdwpi",
+        "expectedIds": [
+          "holdout-products-4"
+        ],
+        "kind": "stress",
+        "pack": "holdout-separate-products",
+        "status": "valid",
+        "returnedIds": []
+      },
+      {
+        "id": "holdout-products-5-all-corrupt",
+        "category": "products",
+        "language": "cy",
+        "typo": "all-character-corruption",
+        "family": "holdout-products-5",
+        "query": "dwpib ygzslexq cvohat",
+        "expectedIds": [
+          "holdout-products-5"
+        ],
+        "kind": "stress",
+        "pack": "holdout-separate-products",
+        "status": "valid",
+        "returnedIds": []
+      },
+      {
+        "id": "holdout-products-6-all-corrupt",
+        "category": "products",
+        "language": "ga",
+        "typo": "all-character-corruption",
+        "family": "holdout-products-6",
+        "query": "mfyrkdw ibung slexqjcv",
+        "expectedIds": [
+          "holdout-products-6"
+        ],
+        "kind": "stress",
+        "pack": "holdout-separate-products",
+        "status": "valid",
+        "returnedIds": []
+      },
+      {
+        "id": "holdout-products-7-all-corrupt",
+        "category": "products",
+        "language": "en",
+        "typo": "all-character-corruption",
+        "family": "holdout-products-7",
+        "query": "ungzs exqjcvzh tmfyrkd",
+        "expectedIds": [
+          "holdout-products-7"
+        ],
+        "kind": "stress",
+        "pack": "holdout-separate-products",
+        "status": "valid",
+        "returnedIds": []
+      },
+      {
+        "id": "holdout-names-0-all-corrupt",
+        "category": "names",
+        "language": "vi",
+        "typo": "all-character-corruption",
+        "family": "holdout-names-0",
+        "query": "Cv Hatm Yrk Wpibuy",
+        "expectedIds": [
+          "holdout-names-0"
+        ],
+        "kind": "stress",
+        "pack": "holdout-separate-names",
+        "status": "valid",
+        "returnedIds": []
+      },
+      {
+        "id": "holdout-names-1-all-corrupt",
+        "category": "names",
+        "language": "sv",
+        "typo": "all-character-corruption",
+        "family": "holdout-names-1",
+        "query": "Zslex Jcvohatmf Rkdwpi",
+        "expectedIds": [
+          "holdout-names-1"
+        ],
+        "kind": "stress",
+        "pack": "holdout-separate-names",
+        "status": "valid",
+        "returnedIds": []
+      },
+      {
+        "id": "holdout-names-2-all-corrupt",
+        "category": "names",
+        "language": "ro",
+        "typo": "all-character-corruption",
+        "family": "holdout-names-2",
+        "query": "Exqjcvo Atmfyrk Wpibun",
+        "expectedIds": [
+          "holdout-names-2"
+        ],
+        "kind": "stress",
+        "pack": "holdout-separate-names",
+        "status": "valid",
+        "returnedIds": []
+      },
+      {
+        "id": "holdout-names-3-all-corrupt",
+        "category": "names",
+        "language": "hu",
+        "typo": "all-character-corruption",
+        "family": "holdout-names-3",
+        "query": "Slexq Cvohat Fyrkdwpi",
+        "expectedIds": [
+          "holdout-names-3"
+        ],
+        "kind": "stress",
+        "pack": "holdout-separate-names",
+        "status": "valid",
+        "returnedIds": []
+      }
+    ]
+  },
+  "failures": [
+    {
+      "id": "holdout-phones-0-three-edits",
+      "category": "phones",
+      "typo": "three-edits",
+      "kind": "retrieval",
+      "query": "+62 175 151 4178",
+      "expectedIds": [
+        "holdout-phones-0"
+      ],
+      "returnedIds": [
+        "holdout-phones-0-neighbor"
+      ],
+      "returnedCount": 1,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "holdout-phones-0-not-two-edits",
+      "category": "phones",
+      "typo": "two-edits",
+      "kind": "exclusion",
+      "query": "NOT +62 735 915 4148",
+      "protectedIds": [
+        "holdout-phones-3"
+      ],
+      "blockedIds": [
+        "holdout-phones-0"
+      ],
+      "returnedIds": [
+        "holdout-phones-0",
+        "holdout-phones-0-absent-distractor",
+        "holdout-phones-1",
+        "holdout-phones-1-neighbor",
+        "holdout-phones-1-absent-distractor",
+        "holdout-phones-2",
+        "holdout-phones-2-neighbor",
+        "holdout-phones-2-absent-distractor",
+        "holdout-phones-3",
+        "holdout-phones-3-neighbor"
+      ],
+      "returnedCount": 23,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "holdout-phones-1-three-edits",
+      "category": "phones",
+      "typo": "three-edits",
+      "kind": "retrieval",
+      "query": "+433 358 236 233",
+      "expectedIds": [
+        "holdout-phones-1"
+      ],
+      "returnedIds": [
+        "holdout-phones-1-neighbor"
+      ],
+      "returnedCount": 1,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "holdout-urls-4-not-substitution",
+      "category": "urls",
+      "typo": "substitution",
+      "kind": "exclusion",
+      "query": "NOT https://koivu-turku.example/catalog/pieni-muiltikirja/1tmivb6",
+      "protectedIds": [
+        "holdout-urls-7"
+      ],
+      "blockedIds": [
+        "holdout-urls-4"
+      ],
+      "returnedIds": [
+        "holdout-urls-0",
+        "holdout-urls-0-neighbor",
+        "holdout-urls-0-absent-distractor",
+        "holdout-urls-1",
+        "holdout-urls-1-neighbor",
+        "holdout-urls-1-absent-distractor",
+        "holdout-urls-2",
+        "holdout-urls-2-neighbor",
+        "holdout-urls-2-absent-distractor",
+        "holdout-urls-3"
+      ],
+      "returnedCount": 23,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "holdout-files-1-two-edits",
+      "category": "files",
+      "typo": "two-edits",
+      "kind": "retrieval",
+      "query": "./documents/bjork/liten-anteckningsbok-47tg18.ucv",
+      "expectedIds": [
+        "holdout-files-1"
+      ],
+      "returnedIds": [],
+      "returnedCount": 0,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "holdout-files-2-not-substitution",
+      "category": "files",
+      "typo": "substitution",
+      "kind": "exclusion",
+      "query": "NOT /var/data/mesteacap/caiet-de-notite-1hlft6m.pdf",
+      "protectedIds": [
+        "holdout-files-5"
+      ],
+      "blockedIds": [
+        "holdout-files-2"
+      ],
+      "returnedIds": [
+        "holdout-files-0",
+        "holdout-files-0-neighbor",
+        "holdout-files-0-absent-distractor",
+        "holdout-files-1",
+        "holdout-files-1-neighbor",
+        "holdout-files-1-absent-distractor",
+        "holdout-files-2",
+        "holdout-files-2-absent-distractor",
+        "holdout-files-3",
+        "holdout-files-3-neighbor"
+      ],
+      "returnedCount": 23,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "holdout-organizations-5-not-substitution",
+      "category": "organizations",
+      "typo": "substitution",
+      "kind": "exclusion",
+      "query": "NOT Bedwen Goöperatie Caernarfon",
+      "protectedIds": [
+        "holdout-organizations-0"
+      ],
+      "blockedIds": [
+        "holdout-organizations-5"
+      ],
+      "returnedIds": [
+        "holdout-organizations-0",
+        "holdout-organizations-0-neighbor",
+        "holdout-organizations-0-absent-distractor",
+        "holdout-organizations-1",
+        "holdout-organizations-1-neighbor",
+        "holdout-organizations-1-absent-distractor",
+        "holdout-organizations-2",
+        "holdout-organizations-2-neighbor",
+        "holdout-organizations-2-absent-distractor",
+        "holdout-organizations-3"
+      ],
+      "returnedCount": 23,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "holdout-numbers-1-three-edits",
+      "category": "numbers",
+      "typo": "three-edits",
+      "kind": "retrieval",
+      "query": "REUR 3234.64",
+      "expectedIds": [
+        "holdout-numbers-1"
+      ],
+      "returnedIds": [],
+      "returnedCount": 0,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "holdout-numbers-4-missing",
+      "category": "numbers",
+      "typo": "absent-value",
+      "kind": "declared-no-answer",
+      "query": "CHF 952684.73",
+      "expectedIds": [],
+      "returnedIds": [
+        "holdout-numbers-2-absent-distractor"
+      ],
+      "returnedCount": 1,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "holdout-numbers-5-three-edits",
+      "category": "numbers",
+      "typo": "three-edits",
+      "kind": "retrieval",
+      "query": "IR 49632.342",
+      "expectedIds": [
+        "holdout-numbers-5"
+      ],
+      "returnedIds": [
+        "holdout-numbers-5-neighbor"
+      ],
+      "returnedCount": 1,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "holdout-dates-4-deletion",
+      "category": "dates",
+      "typo": "deletion",
+      "kind": "retrieval",
+      "query": "2032-01-1T12:28:00Z",
+      "expectedIds": [
+        "holdout-dates-4"
+      ],
+      "returnedIds": [
+        "holdout-dates-4-neighbor"
+      ],
+      "returnedCount": 1,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "holdout-dates-5-three-edits",
+      "category": "dates",
+      "typo": "three-edits",
+      "kind": "retrieval",
+      "query": "50133-01-04T15:5:00+07:00",
+      "expectedIds": [
+        "holdout-dates-5"
+      ],
+      "returnedIds": [
+        "holdout-dates-5-neighbor"
+      ],
+      "returnedCount": 1,
+      "status": "valid",
+      "layout": "separate"
+    },
+    {
+      "id": "holdout-numbers-6-mixed-delete",
+      "category": "numbers",
+      "typo": "deletion",
+      "kind": "retrieval",
+      "query": "cm 6824.24",
+      "expectedIds": [
+        "holdout-numbers-6"
+      ],
+      "returnedIds": [
+        "holdout-numbers-6-neighbor"
+      ],
+      "returnedCount": 1,
+      "status": "valid",
+      "layout": "mixed"
+    },
+    {
+      "id": "holdout-challenge-0-15",
+      "category": "products",
+      "typo": "transposition",
+      "kind": "short-negative",
+      "query": "NOT oast",
+      "protectedIds": [
+        "holdout-challenge-0-b0",
+        "holdout-challenge-0-b1"
+      ],
+      "blockedIds": [
+        "holdout-challenge-0-a0",
+        "holdout-challenge-0-a1",
+        "holdout-challenge-0-d0"
+      ],
+      "returnedIds": [
+        "holdout-challenge-0-a0",
+        "holdout-challenge-0-a1",
+        "holdout-challenge-0-b0",
+        "holdout-challenge-0-c0",
+        "holdout-challenge-0-c1",
+        "holdout-challenge-0-d0"
+      ],
+      "returnedCount": 6,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "holdout-challenge-0-16",
+      "category": "products",
+      "typo": "transposition",
+      "kind": "short-positive-with-exclusion",
+      "query": "flour NOT oast",
+      "expectedIds": [
+        "holdout-challenge-0-b0",
+        "holdout-challenge-0-b1",
+        "holdout-challenge-0-c1"
+      ],
+      "protectedIds": [
+        "holdout-challenge-0-b0",
+        "holdout-challenge-0-b1"
+      ],
+      "blockedIds": [
+        "holdout-challenge-0-a0",
+        "holdout-challenge-0-a1"
+      ],
+      "returnedIds": [
+        "holdout-challenge-0-a0",
+        "holdout-challenge-0-a1",
+        "holdout-challenge-0-b0",
+        "holdout-challenge-0-c1"
+      ],
+      "returnedCount": 4,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "holdout-challenge-0-17",
+      "category": "products",
+      "typo": "transposition",
+      "kind": "short-positive-and",
+      "query": "oast AND flour",
+      "expectedIds": [
+        "holdout-challenge-0-a0",
+        "holdout-challenge-0-a1"
+      ],
+      "returnedIds": [
+        "holdout-challenge-0-b1"
+      ],
+      "returnedCount": 1,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "holdout-challenge-1-21",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-negative",
+      "query": "NOT eper",
+      "protectedIds": [
+        "holdout-challenge-1-b0",
+        "holdout-challenge-1-b1"
+      ],
+      "blockedIds": [
+        "holdout-challenge-1-a0",
+        "holdout-challenge-1-a1",
+        "holdout-challenge-1-d0"
+      ],
+      "returnedIds": [
+        "holdout-challenge-1-a0",
+        "holdout-challenge-1-a1",
+        "holdout-challenge-1-b0",
+        "holdout-challenge-1-b1",
+        "holdout-challenge-1-c0",
+        "holdout-challenge-1-c1",
+        "holdout-challenge-1-d0"
+      ],
+      "returnedCount": 7,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "holdout-challenge-1-22",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-positive-with-exclusion",
+      "query": "juice NOT eper",
+      "expectedIds": [
+        "holdout-challenge-1-b0",
+        "holdout-challenge-1-b1",
+        "holdout-challenge-1-c1"
+      ],
+      "protectedIds": [
+        "holdout-challenge-1-b0",
+        "holdout-challenge-1-b1"
+      ],
+      "blockedIds": [
+        "holdout-challenge-1-a0",
+        "holdout-challenge-1-a1"
+      ],
+      "returnedIds": [
+        "holdout-challenge-1-a0",
+        "holdout-challenge-1-a1",
+        "holdout-challenge-1-b0",
+        "holdout-challenge-1-b1",
+        "holdout-challenge-1-c1"
+      ],
+      "returnedCount": 5,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "holdout-challenge-1-23",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-positive-and",
+      "query": "eper AND juice",
+      "expectedIds": [
+        "holdout-challenge-1-a0",
+        "holdout-challenge-1-a1"
+      ],
+      "returnedIds": [],
+      "returnedCount": 0,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "holdout-challenge-2-21",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-negative",
+      "query": "NOT orkn",
+      "protectedIds": [
+        "holdout-challenge-2-b0",
+        "holdout-challenge-2-b1"
+      ],
+      "blockedIds": [
+        "holdout-challenge-2-a0",
+        "holdout-challenge-2-a1",
+        "holdout-challenge-2-d0"
+      ],
+      "returnedIds": [
+        "holdout-challenge-2-a0",
+        "holdout-challenge-2-a1",
+        "holdout-challenge-2-b0",
+        "holdout-challenge-2-b1",
+        "holdout-challenge-2-c0",
+        "holdout-challenge-2-c1",
+        "holdout-challenge-2-d0"
+      ],
+      "returnedCount": 7,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "holdout-challenge-2-22",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-positive-with-exclusion",
+      "query": "starch NOT orkn",
+      "expectedIds": [
+        "holdout-challenge-2-b0",
+        "holdout-challenge-2-b1",
+        "holdout-challenge-2-c1"
+      ],
+      "protectedIds": [
+        "holdout-challenge-2-b0",
+        "holdout-challenge-2-b1"
+      ],
+      "blockedIds": [
+        "holdout-challenge-2-a0",
+        "holdout-challenge-2-a1"
+      ],
+      "returnedIds": [
+        "holdout-challenge-2-a0",
+        "holdout-challenge-2-a1",
+        "holdout-challenge-2-b0",
+        "holdout-challenge-2-b1",
+        "holdout-challenge-2-c1"
+      ],
+      "returnedCount": 5,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "holdout-challenge-2-23",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-positive-and",
+      "query": "orkn AND starch",
+      "expectedIds": [
+        "holdout-challenge-2-a0",
+        "holdout-challenge-2-a1"
+      ],
+      "returnedIds": [],
+      "returnedCount": 0,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "holdout-challenge-6-29",
+      "category": "products",
+      "typo": "several-misspelled-clauses",
+      "kind": "long-chain",
+      "query": "(coco OR occo) powde AND (smkoed OR spciy) NOT arhcived",
+      "expectedIds": [
+        "holdout-challenge-6-a0",
+        "holdout-challenge-6-a1"
+      ],
+      "returnedIds": [],
+      "returnedCount": 0,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "holdout-challenge-7-21",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-negative",
+      "query": "NOT arvta",
+      "protectedIds": [
+        "holdout-challenge-7-b0",
+        "holdout-challenge-7-b1"
+      ],
+      "blockedIds": [
+        "holdout-challenge-7-a0",
+        "holdout-challenge-7-a1",
+        "holdout-challenge-7-d0"
+      ],
+      "returnedIds": [
+        "holdout-challenge-7-a0",
+        "holdout-challenge-7-a1",
+        "holdout-challenge-7-b0",
+        "holdout-challenge-7-b1",
+        "holdout-challenge-7-c0",
+        "holdout-challenge-7-c1",
+        "holdout-challenge-7-d0"
+      ],
+      "returnedCount": 7,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "holdout-challenge-7-22",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-positive-with-exclusion",
+      "query": "employee NOT arvta",
+      "expectedIds": [
+        "holdout-challenge-7-b0",
+        "holdout-challenge-7-b1",
+        "holdout-challenge-7-c1"
+      ],
+      "protectedIds": [
+        "holdout-challenge-7-b0",
+        "holdout-challenge-7-b1"
+      ],
+      "blockedIds": [
+        "holdout-challenge-7-a0",
+        "holdout-challenge-7-a1"
+      ],
+      "returnedIds": [
+        "holdout-challenge-7-a0",
+        "holdout-challenge-7-a1",
+        "holdout-challenge-7-b0",
+        "holdout-challenge-7-b1",
+        "holdout-challenge-7-c1"
+      ],
+      "returnedCount": 5,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "holdout-challenge-7-23",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-positive-and",
+      "query": "arvta AND employee",
+      "expectedIds": [
+        "holdout-challenge-7-a0",
+        "holdout-challenge-7-a1"
+      ],
+      "returnedIds": [],
+      "returnedCount": 0,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "holdout-challenge-9-21",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-negative",
+      "query": "NOT artie",
+      "protectedIds": [
+        "holdout-challenge-9-b0",
+        "holdout-challenge-9-b1"
+      ],
+      "blockedIds": [
+        "holdout-challenge-9-a0",
+        "holdout-challenge-9-a1",
+        "holdout-challenge-9-d0"
+      ],
+      "returnedIds": [
+        "holdout-challenge-9-a0",
+        "holdout-challenge-9-a1",
+        "holdout-challenge-9-b0",
+        "holdout-challenge-9-b1",
+        "holdout-challenge-9-c0",
+        "holdout-challenge-9-c1",
+        "holdout-challenge-9-d0"
+      ],
+      "returnedCount": 7,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "holdout-challenge-9-22",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-positive-with-exclusion",
+      "query": "archive NOT artie",
+      "expectedIds": [
+        "holdout-challenge-9-b0",
+        "holdout-challenge-9-b1",
+        "holdout-challenge-9-c1"
+      ],
+      "protectedIds": [
+        "holdout-challenge-9-b0",
+        "holdout-challenge-9-b1"
+      ],
+      "blockedIds": [
+        "holdout-challenge-9-a0",
+        "holdout-challenge-9-a1"
+      ],
+      "returnedIds": [
+        "holdout-challenge-9-a0",
+        "holdout-challenge-9-a1",
+        "holdout-challenge-9-b0",
+        "holdout-challenge-9-b1",
+        "holdout-challenge-9-c1"
+      ],
+      "returnedCount": 5,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "holdout-challenge-9-23",
+      "category": "products",
+      "typo": "two-edits",
+      "kind": "short-positive-and",
+      "query": "artie AND archive",
+      "expectedIds": [
+        "holdout-challenge-9-a0",
+        "holdout-challenge-9-a1"
+      ],
+      "returnedIds": [],
+      "returnedCount": 0,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "holdout-challenge-10-21",
+      "category": "names",
+      "typo": "two-edits",
+      "kind": "short-negative",
+      "query": "NOT oevk",
+      "protectedIds": [
+        "holdout-challenge-10-b0",
+        "holdout-challenge-10-b1"
+      ],
+      "blockedIds": [
+        "holdout-challenge-10-a0",
+        "holdout-challenge-10-a1",
+        "holdout-challenge-10-d0"
+      ],
+      "returnedIds": [
+        "holdout-challenge-10-a0",
+        "holdout-challenge-10-a1",
+        "holdout-challenge-10-b0",
+        "holdout-challenge-10-b1",
+        "holdout-challenge-10-c0",
+        "holdout-challenge-10-c1",
+        "holdout-challenge-10-d0"
+      ],
+      "returnedCount": 7,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "holdout-challenge-10-22",
+      "category": "names",
+      "typo": "two-edits",
+      "kind": "short-positive-with-exclusion",
+      "query": "archive NOT oevk",
+      "expectedIds": [
+        "holdout-challenge-10-b0",
+        "holdout-challenge-10-b1",
+        "holdout-challenge-10-c1"
+      ],
+      "protectedIds": [
+        "holdout-challenge-10-b0",
+        "holdout-challenge-10-b1"
+      ],
+      "blockedIds": [
+        "holdout-challenge-10-a0",
+        "holdout-challenge-10-a1"
+      ],
+      "returnedIds": [
+        "holdout-challenge-10-a0",
+        "holdout-challenge-10-a1",
+        "holdout-challenge-10-b0",
+        "holdout-challenge-10-b1",
+        "holdout-challenge-10-c1"
+      ],
+      "returnedCount": 5,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "holdout-challenge-10-23",
+      "category": "names",
+      "typo": "two-edits",
+      "kind": "short-positive-and",
+      "query": "oevk AND archive",
+      "expectedIds": [
+        "holdout-challenge-10-a0",
+        "holdout-challenge-10-a1"
+      ],
+      "returnedIds": [],
+      "returnedCount": 0,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "holdout-challenge-11-21",
+      "category": "names",
+      "typo": "two-edits",
+      "kind": "short-negative",
+      "query": "NOT kuan",
+      "protectedIds": [
+        "holdout-challenge-11-b0",
+        "holdout-challenge-11-b1"
+      ],
+      "blockedIds": [
+        "holdout-challenge-11-a0",
+        "holdout-challenge-11-a1",
+        "holdout-challenge-11-d0"
+      ],
+      "returnedIds": [
+        "holdout-challenge-11-a0",
+        "holdout-challenge-11-a1",
+        "holdout-challenge-11-b0",
+        "holdout-challenge-11-b1",
+        "holdout-challenge-11-c0",
+        "holdout-challenge-11-c1",
+        "holdout-challenge-11-d0"
+      ],
+      "returnedCount": 7,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "holdout-challenge-11-22",
+      "category": "names",
+      "typo": "two-edits",
+      "kind": "short-positive-with-exclusion",
+      "query": "shipment NOT kuan",
+      "expectedIds": [
+        "holdout-challenge-11-b0",
+        "holdout-challenge-11-b1",
+        "holdout-challenge-11-c1"
+      ],
+      "protectedIds": [
+        "holdout-challenge-11-b0",
+        "holdout-challenge-11-b1"
+      ],
+      "blockedIds": [
+        "holdout-challenge-11-a0",
+        "holdout-challenge-11-a1"
+      ],
+      "returnedIds": [
+        "holdout-challenge-11-a0",
+        "holdout-challenge-11-a1",
+        "holdout-challenge-11-b0",
+        "holdout-challenge-11-b1",
+        "holdout-challenge-11-c1"
+      ],
+      "returnedCount": 5,
+      "status": "valid",
+      "layout": "challenge"
+    },
+    {
+      "id": "holdout-challenge-11-23",
+      "category": "names",
+      "typo": "two-edits",
+      "kind": "short-positive-and",
+      "query": "kuan AND shipment",
+      "expectedIds": [
+        "holdout-challenge-11-a0",
+        "holdout-challenge-11-a1"
+      ],
+      "returnedIds": [],
+      "returnedCount": 0,
+      "status": "valid",
+      "layout": "challenge"
+    }
+  ],
+  "packDetails": [
+    {
+      "id": "holdout-separate-products",
+      "rows": 24,
+      "queries": 220,
+      "elapsedMs": 134.971187,
+      "preparationMs": 7.467987000000051,
+      "memoryBytes": 1245184
+    },
+    {
+      "id": "holdout-separate-names",
+      "rows": 24,
+      "queries": 222,
+      "elapsedMs": 117.75049099999995,
+      "preparationMs": 5.041922999999997,
+      "memoryBytes": 1245184
+    },
+    {
+      "id": "holdout-separate-phones",
+      "rows": 24,
+      "queries": 222,
+      "elapsedMs": 72.44641899999999,
+      "preparationMs": 3.4183859999999413,
+      "memoryBytes": 1179648
+    },
+    {
+      "id": "holdout-separate-emails",
+      "rows": 24,
+      "queries": 224,
+      "elapsedMs": 302.04325700000004,
+      "preparationMs": 10.172300000000064,
+      "memoryBytes": 1507328
+    },
+    {
+      "id": "holdout-separate-urls",
+      "rows": 24,
+      "queries": 224,
+      "elapsedMs": 377.608078,
+      "preparationMs": 5.106348999999909,
+      "memoryBytes": 1572864
+    },
+    {
+      "id": "holdout-separate-codes",
+      "rows": 24,
+      "queries": 125,
+      "elapsedMs": 4.988594000000148,
+      "preparationMs": 1.4840449999999237,
+      "memoryBytes": 1179648
+    },
+    {
+      "id": "holdout-separate-addresses",
+      "rows": 24,
+      "queries": 229,
+      "elapsedMs": 179.1911799999998,
+      "preparationMs": 4.530240999999933,
+      "memoryBytes": 1376256
+    },
+    {
+      "id": "holdout-separate-files",
+      "rows": 24,
+      "queries": 224,
+      "elapsedMs": 197.69925999999987,
+      "preparationMs": 6.318974999999909,
+      "memoryBytes": 1441792
+    },
+    {
+      "id": "holdout-separate-organizations",
+      "rows": 24,
+      "queries": 221,
+      "elapsedMs": 108.7766610000001,
+      "preparationMs": 4.706221000000141,
+      "memoryBytes": 1245184
+    },
+    {
+      "id": "holdout-separate-numbers",
+      "rows": 24,
+      "queries": 223,
+      "elapsedMs": 60.35091000000011,
+      "preparationMs": 2.8486390000000483,
+      "memoryBytes": 1179648
+    },
+    {
+      "id": "holdout-separate-dates",
+      "rows": 24,
+      "queries": 224,
+      "elapsedMs": 97.05006099999991,
+      "preparationMs": 4.3150349999998525,
+      "memoryBytes": 1245184
+    },
+    {
+      "id": "holdout-separate-phrases",
+      "rows": 24,
+      "queries": 220,
+      "elapsedMs": 102.24320200000011,
+      "preparationMs": 3.1538140000002386,
+      "memoryBytes": 1245184
+    },
+    {
+      "id": "holdout-mixed",
+      "rows": 288,
+      "queries": 280,
+      "elapsedMs": 509.6830580000001,
+      "preparationMs": 26.422974000000067,
+      "memoryBytes": 2097152
+    },
+    {
+      "id": "holdout-records",
+      "rows": 96,
+      "queries": 352,
+      "elapsedMs": 399.12881300000026,
+      "preparationMs": 17.12017999999989,
+      "memoryBytes": 1703936
+    },
+    {
+      "id": "holdout-challenge-0",
+      "rows": 7,
+      "queries": 32,
+      "elapsedMs": 8.728852000000188,
+      "preparationMs": 2.4652510000000802,
+      "memoryBytes": 1179648
+    },
+    {
+      "id": "holdout-challenge-1",
+      "rows": 7,
+      "queries": 32,
+      "elapsedMs": 5.728813000000173,
+      "preparationMs": 2.168351000000257,
+      "memoryBytes": 1179648
+    },
+    {
+      "id": "holdout-challenge-2",
+      "rows": 7,
+      "queries": 32,
+      "elapsedMs": 17.046887999999853,
+      "preparationMs": 2.5719859999999244,
+      "memoryBytes": 1179648
+    },
+    {
+      "id": "holdout-challenge-3",
+      "rows": 7,
+      "queries": 32,
+      "elapsedMs": 4.813755000000128,
+      "preparationMs": 1.5822689999999966,
+      "memoryBytes": 1179648
+    },
+    {
+      "id": "holdout-challenge-4",
+      "rows": 7,
+      "queries": 32,
+      "elapsedMs": 6.9544449999998506,
+      "preparationMs": 1.7247389999997722,
+      "memoryBytes": 1179648
+    },
+    {
+      "id": "holdout-challenge-5",
+      "rows": 7,
+      "queries": 32,
+      "elapsedMs": 5.875798999999915,
+      "preparationMs": 1.62499600000001,
+      "memoryBytes": 1179648
+    },
+    {
+      "id": "holdout-challenge-6",
+      "rows": 7,
+      "queries": 32,
+      "elapsedMs": 5.692422000000079,
+      "preparationMs": 1.8487879999997858,
+      "memoryBytes": 1179648
+    },
+    {
+      "id": "holdout-challenge-7",
+      "rows": 7,
+      "queries": 32,
+      "elapsedMs": 6.969246999999996,
+      "preparationMs": 2.725753000000168,
+      "memoryBytes": 1179648
+    },
+    {
+      "id": "holdout-challenge-8",
+      "rows": 7,
+      "queries": 32,
+      "elapsedMs": 10.172111999999743,
+      "preparationMs": 2.731622000000243,
+      "memoryBytes": 1179648
+    },
+    {
+      "id": "holdout-challenge-9",
+      "rows": 7,
+      "queries": 32,
+      "elapsedMs": 15.073044000000209,
+      "preparationMs": 3.388181999999688,
+      "memoryBytes": 1179648
+    },
+    {
+      "id": "holdout-challenge-10",
+      "rows": 7,
+      "queries": 32,
+      "elapsedMs": 10.347467000000051,
+      "preparationMs": 15.37395400000014,
+      "memoryBytes": 1179648
+    },
+    {
+      "id": "holdout-challenge-11",
+      "rows": 7,
+      "queries": 32,
+      "elapsedMs": 9.155992000000424,
+      "preparationMs": 2.4663519999999153,
+      "memoryBytes": 1179648
+    }
+  ],
+  "elapsedMs": 3407.679047
+}

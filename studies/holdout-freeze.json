@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-27T13:24:43.000Z",
+  "notes": "Implementation and fixtures frozen after development review; no heldout outcomes inspected before this snapshot.",
+  "hashes": {
+    "src/evaluation.js": "b9687a8ea3ac295389dfea969d48c461fc472cc333d93802059b6ce8684c1c48",
+    "src/catalog.js": "d9f23d8b3b946187808dced19e3c06687b0a8910e3e6533ca1f0cefa3ba2592b",
+    "src/vendor/nearfind.js": "188debb9f93c454b0909a1abe013d567277919290617b50f0460a0100efa607b",
+    "src/core.js": "4298143d2d4a0b1b02ac40e5fbaba35f495ee04fab039652cfafa78868576b21",
+    "src/query.js": "89e057f787257ca899ad10a0f5b9e27d918b4fdd501946d4adc5112932952ee3",
+    "src/documents.js": "7d589ea958a534c00f40a41032612a7af1690e2fe44255785cc65c2981cfcf15",
+    "src/index.js": "9cc6bf6ec210af365d36e44505271fb6cd1dd0688ab43080079d5f0f96a4ab28",
+    "prebuilt/search.wasm": "6672df169ec6cfa3249e7eb887951377bc8002be1ad1cbf8c06701cc391f99e5"
+  }
+}

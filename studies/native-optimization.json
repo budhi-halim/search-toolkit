@@ -1,0 +1,33 @@
+{
+  "stage": "verified",
+  "description": "Score-preserving bypass of implicit all-one eligibility masks and exact-field scans when no exact fields exist.",
+  "before": {
+    "prebuilt/search.wasm": "6672df169ec6cfa3249e7eb887951377bc8002be1ad1cbf8c06701cc391f99e5",
+    "rust/lib.rs": "f5077b44a11a375f8e72f79c49117121ea947ea460b000f89d4e58f0d37cfd54",
+    "rust/nearfind.rs": "ff3268f750ad1c4452dba864066949c26afbd1fdb8df8ce2617cb847d9c1d26e",
+    "src/core.js": "4298143d2d4a0b1b02ac40e5fbaba35f495ee04fab039652cfafa78868576b21",
+    "src/vendor/nearfind.js": "188debb9f93c454b0909a1abe013d567277919290617b50f0460a0100efa607b"
+  },
+  "after": {
+    "prebuilt/search.wasm": "b937662efa37a99067716118637ae5662fb5469681b84f984924e1ddfc3f7d2f",
+    "rust/lib.rs": "523add4898abd43bc9ce42899693dc5f9a4e3933a7f1cb4b9ae01fd3c50bb15c",
+    "rust/nearfind.rs": "ff3268f750ad1c4452dba864066949c26afbd1fdb8df8ce2617cb847d9c1d26e",
+    "src/core.js": "4298143d2d4a0b1b02ac40e5fbaba35f495ee04fab039652cfafa78868576b21",
+    "src/vendor/nearfind.js": "188debb9f93c454b0909a1abe013d567277919290617b50f0460a0100efa607b"
+  },
+  "completedAt": "2026-11-27T13:27:33.833Z",
+  "modelUnchanged": true,
+  "bridgeUnchanged": true,
+  "verification": {
+    "command": "node --test tests/core.test.mjs",
+    "groups": 8,
+    "passed": 8,
+    "failed": 0,
+    "baselineParityConfigurations": 416,
+    "baselineAndCombinedResultComparisons": 832,
+    "maskCacheReuseScoreComparisons": 54,
+    "note": "The mask-cache comparisons require deep equality, including exact floating-point scores and result order, for unfiltered vs all-row-mask execution before and after filtered component-cache reuse in fast and compact modes."
+  },
+  "limitations": "This is a behavior-preserving execution optimization, not a new scoring selection. The heldout evaluation was frozen before it. Final heldout replay and performance measurements should identify the after hash.",
+  "beforeBinary": "tests/baseline/search-before-native-optimization.wasm"
+}

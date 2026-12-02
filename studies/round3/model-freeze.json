@@ -1,0 +1,37 @@
+{
+  "version": 3,
+  "frozenAt": "2026-11-27T22:44:00.526892+00:00",
+  "engineRoot": "/workspace/scratch/c5a1cc86b1b2/round3-final-frozen",
+  "baselineCommit": "545f3f470770ebde80250bb3c4f36be5b0fa3738",
+  "selection": "wordEvidence 3; original competition and cutoff retained. Stronger competition rejected using development only.",
+  "options": {
+    "threshold": 0.53,
+    "memory": "fast",
+    "scoring": {
+      "wordEvidence": 3,
+      "competition": 1
+    },
+    "maxPreparedQueryCacheBytes": 4194304
+  },
+  "sourceHashes": {
+    "src/core.js": "c43e19ae0a418a2055ccb83373247e1915ddf8fc8f2a720194ac0367966a59fd",
+    "src/vendor/nearfind.js": "f8b6557a03369934cb9e6c98957f76f34f15d68269784c0fa01ff9f2b130be11",
+    "src/index.js": "ff148622726c3879073816a611670850cfc8ba088bfa755918c90246029439ec",
+    "src/query.js": "89e057f787257ca899ad10a0f5b9e27d918b4fdd501946d4adc5112932952ee3",
+    "src/documents.js": "7d589ea958a534c00f40a41032612a7af1690e2fe44255785cc65c2981cfcf15",
+    "src/client.js": "615cf0e69d949ba6bb1a3d7bdedb976bf25d0e1db16a8eb3abf7a780b6a6ebb1",
+    "src/search-worker.js": "dc40144195058768b718839640f37f02f3f39b003ef7aaa5e3df74f399ed6afe",
+    "src/scheduler.js": "1a28a2a946236dd3561e2ccad8833924e6210773c3e7edfae8c41e4c74b0cec6",
+    "rust/lib.rs": "b89ed853e2de24dbad0282f04e7196c73d3167cc0eb0f599a6da42f32976f90d",
+    "rust/nearfind.rs": "c191c081a5dbae3701cfa24910dd674c36e260069c1e5a65847c159205efa8a1",
+    "prebuilt/search.wasm": "2bafd5754ea58c0374724863ca072635c546f283c1dc055110893ee978d0b3ab"
+  },
+  "policySha256": "ac02ea343d79cb7c40a82036a30122440d02a683636b2120867398f6500a35f4",
+  "fixtureManifestSha256": "f56b7c583277ffa50753b37dae803caa162837cd195b5225d6bf0d903d230b36",
+  "verification": {
+    "libraryTests": 54,
+    "passed": 54,
+    "failed": 0
+  },
+  "statement": "Model and runtime frozen before fresh Round 3 holdout outcomes."
+}

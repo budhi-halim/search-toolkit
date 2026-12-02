@@ -1,0 +1,76 @@
+{
+  "total": 5255,
+  "passed": 5255,
+  "failed": 0,
+  "agreement": 1,
+  "durationMs": 9405.37098,
+  "families": [
+    {
+      "family": "Handwritten contract",
+      "total": 69,
+      "passed": 69
+    },
+    {
+      "family": "Handwritten structural budgets",
+      "total": 2,
+      "passed": 2
+    },
+    {
+      "family": "Generated literal values",
+      "total": 512,
+      "passed": 512
+    },
+    {
+      "family": "Generated left-to-right chains",
+      "total": 512,
+      "passed": 512
+    },
+    {
+      "family": "Generated Boolean nesting",
+      "total": 512,
+      "passed": 512
+    },
+    {
+      "family": "Generated prefix/suffix",
+      "total": 512,
+      "passed": 512
+    },
+    {
+      "family": "Generated nested phrase alternatives",
+      "total": 512,
+      "passed": 512
+    },
+    {
+      "family": "Generated adjacent compound groups",
+      "total": 512,
+      "passed": 512
+    },
+    {
+      "family": "Generated multi-field records",
+      "total": 512,
+      "passed": 512
+    },
+    {
+      "family": "Generated filtered scope",
+      "total": 512,
+      "passed": 512
+    },
+    {
+      "family": "Generated literal override",
+      "total": 512,
+      "passed": 512
+    },
+    {
+      "family": "Generated syntax states",
+      "total": 512,
+      "passed": 512
+    },
+    {
+      "family": "Real pl-isi snapshot",
+      "total": 64,
+      "passed": 64
+    }
+  ],
+  "failures": [],
+  "scope": "Independent previous phrase-language oracle and authored contract cases; not subjective relevance accuracy."
+}

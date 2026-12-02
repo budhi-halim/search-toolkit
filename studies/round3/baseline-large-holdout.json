@@ -1,0 +1,5024 @@
+{
+  "version": 3,
+  "date": "2026-11-27T22:45:17.739Z",
+  "label": "baseline",
+  "split": "holdout",
+  "large": true,
+  "engineRoot": "/workspace/scratch/c5a1cc86b1b2/round2-frozen",
+  "sourceHashes": {
+    "src/core.js": "abcaaf06ba940ddd29947626d359b9e4e76f8fab6cb6c583285189720db1891b",
+    "src/vendor/nearfind.js": "6566c0a3e87467eb8f3d394df4203ef7f3dd067241199f630072491aaed4d992",
+    "src/query.js": "89e057f787257ca899ad10a0f5b9e27d918b4fdd501946d4adc5112932952ee3",
+    "src/index.js": "ff148622726c3879073816a611670850cfc8ba088bfa755918c90246029439ec",
+    "rust/lib.rs": "787b1be8b06a3acc191308d2f025c84cca5ef1ca10ef36a1ddcef6721fb0c0d1",
+    "rust/nearfind.rs": "b015dfc3e24b0e1eba9d37b62e78ecdf9a762bf6616a5e8b4eda430af8c4811f",
+    "prebuilt/search.wasm": "5963f4f34c6d4a1eeb21b8038247f7d7ffe0affe00b998205f22c40e3fda3d7d"
+  },
+  "fixturePayloadHash": "72d6767e82b6d302e3ed3e7a8da8de22c1f68caf6ce872d108c26fc4025f9722",
+  "policyHash": "ac02ea343d79cb7c40a82036a30122440d02a683636b2120867398f6500a35f4",
+  "extraOptions": {},
+  "provenance": {
+    "version": "3.0-frozen",
+    "totalCases": 4203,
+    "qualityCases": 3700,
+    "contractCases": 503,
+    "packs": 56,
+    "families": 112,
+    "byPriority": {
+      "core": 2761,
+      "extended": 251,
+      "stress": 688
+    },
+    "languages": [
+      "en",
+      "fr",
+      "id",
+      "es",
+      "pt",
+      "de",
+      "nl",
+      "sv",
+      "da",
+      "fi",
+      "pl",
+      "cs",
+      "ro",
+      "tr",
+      "vi",
+      "hu"
+    ],
+    "seeds": {
+      "development": 24358989,
+      "holdout": 46502279
+    },
+    "ambiguityDiagnostics": 6,
+    "labels": "Author-defined source identities and complete small-catalog acceptable top sets; no scoring-threshold labels.",
+    "priorityStatement": "Exact/literal and one-operation errors are core; reordered/multiple-clause queries extended; two/three operations stress. Exact-field and language/scope contracts are non-negotiable.",
+    "rankingStatement": "Complete small-catalog top labels are used for decision cost. Source-only large-catalog ranking is diagnostic and never treated as complete relevance.",
+    "sampling": "Case counts are correlated authored mutations, not independent user observations or observed traffic prevalence.",
+    "ordinaryFile": "fixtures-holdout.json.gz",
+    "ordinaryPayloadHash": "eb01e6ef9c04928a137390423cb4fafb88450ac782afa7587270f1a496193ebb",
+    "largeFile": "fixtures-large-holdout.json.gz",
+    "largePayloadHash": "72d6767e82b6d302e3ed3e7a8da8de22c1f68caf6ce872d108c26fc4025f9722",
+    "large": {
+      "rows": 20000,
+      "cases": 216,
+      "families": 64,
+      "selection": "Metadata-selected exact/one-operation identity, word, phrase and exclusion replays. No outcome-dependent selection."
+    }
+  },
+  "runtime": "v24.22.3",
+  "summary": {
+    "combined": {
+      "cases": 216,
+      "qualityCases": 212,
+      "contractCases": 4,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 64,
+      "targetRecall": 1,
+      "targetRecallQueries": 124,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 92,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 124,
+      "sourceTop1": 0.8306451612903226,
+      "sourceTop1Queries": 124,
+      "sourceTieCredit": 0.8231640021442311,
+      "sourceTieCreditQueries": 124,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 92,
+      "protectedRetention": 0.9945652173913043,
+      "protectedRetentionQueries": 92,
+      "identifiableProtectedRetention": 0.9943820224719101,
+      "identifiableProtectedRetentionQueries": 89,
+      "noAnswerRejection": 1,
+      "noAnswerRejectionQueries": 28,
+      "meanReturned": 5557.50462962963
+    },
+    "nearfind": {
+      "cases": 124,
+      "qualityCases": 120,
+      "contractCases": 4,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 64,
+      "targetRecall": 1,
+      "targetRecallQueries": 92,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 92,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 92,
+      "sourceTop1": 1,
+      "sourceTop1Queries": 92,
+      "sourceTieCredit": 1,
+      "sourceTieCreditQueries": 92,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": null,
+      "intendedExclusionQueries": 0,
+      "protectedRetention": null,
+      "protectedRetentionQueries": 0,
+      "identifiableProtectedRetention": null,
+      "identifiableProtectedRetentionQueries": 0,
+      "noAnswerRejection": 1,
+      "noAnswerRejectionQueries": 28,
+      "meanReturned": 2.629032258064516
+    }
+  },
+  "byPriority": {
+    "core": {
+      "cases": 216,
+      "qualityCases": 212,
+      "contractCases": 4,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 64,
+      "targetRecall": 1,
+      "targetRecallQueries": 124,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 92,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 124,
+      "sourceTop1": 0.8306451612903226,
+      "sourceTop1Queries": 124,
+      "sourceTieCredit": 0.8231640021442311,
+      "sourceTieCreditQueries": 124,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 92,
+      "protectedRetention": 0.9945652173913043,
+      "protectedRetentionQueries": 92,
+      "identifiableProtectedRetention": 0.9943820224719101,
+      "identifiableProtectedRetentionQueries": 89,
+      "noAnswerRejection": 1,
+      "noAnswerRejectionQueries": 28,
+      "meanReturned": 5557.50462962963
+    }
+  },
+  "byCategory": {
+    "addresses": {
+      "cases": 12,
+      "qualityCases": 12,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 4,
+      "targetRecall": 1,
+      "targetRecallQueries": 4,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 4,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 4,
+      "sourceTop1": 1,
+      "sourceTop1Queries": 4,
+      "sourceTieCredit": 1,
+      "sourceTieCreditQueries": 4,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 4,
+      "protectedRetention": 1,
+      "protectedRetentionQueries": 4,
+      "identifiableProtectedRetention": 1,
+      "identifiableProtectedRetentionQueries": 4,
+      "noAnswerRejection": 1,
+      "noAnswerRejectionQueries": 4,
+      "meanReturned": 6666.666666666667
+    },
+    "amounts": {
+      "cases": 12,
+      "qualityCases": 12,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 4,
+      "targetRecall": 1,
+      "targetRecallQueries": 4,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 4,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 4,
+      "sourceTop1": 1,
+      "sourceTop1Queries": 4,
+      "sourceTieCredit": 1,
+      "sourceTieCreditQueries": 4,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 4,
+      "protectedRetention": 1,
+      "protectedRetentionQueries": 4,
+      "identifiableProtectedRetention": 1,
+      "identifiableProtectedRetentionQueries": 4,
+      "noAnswerRejection": 1,
+      "noAnswerRejectionQueries": 4,
+      "meanReturned": 6666.666666666667
+    },
+    "codes": {
+      "cases": 4,
+      "qualityCases": 0,
+      "contractCases": 4,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 4,
+      "targetRecall": null,
+      "targetRecallQueries": 0,
+      "plainPositiveTargetRecall": null,
+      "plainPositiveTargetRecallQueries": 0,
+      "anyTargetRecall": null,
+      "anyTargetRecallQueries": 0,
+      "sourceTop1": null,
+      "sourceTop1Queries": 0,
+      "sourceTieCredit": null,
+      "sourceTieCreditQueries": 0,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": null,
+      "intendedExclusionQueries": 0,
+      "protectedRetention": null,
+      "protectedRetentionQueries": 0,
+      "identifiableProtectedRetention": null,
+      "identifiableProtectedRetentionQueries": 0,
+      "noAnswerRejection": null,
+      "noAnswerRejectionQueries": 0,
+      "meanReturned": 0
+    },
+    "emails": {
+      "cases": 12,
+      "qualityCases": 12,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 4,
+      "targetRecall": 1,
+      "targetRecallQueries": 4,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 4,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 4,
+      "sourceTop1": 1,
+      "sourceTop1Queries": 4,
+      "sourceTieCredit": 1,
+      "sourceTieCreditQueries": 4,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 4,
+      "protectedRetention": 1,
+      "protectedRetentionQueries": 4,
+      "identifiableProtectedRetention": 1,
+      "identifiableProtectedRetentionQueries": 4,
+      "noAnswerRejection": 1,
+      "noAnswerRejectionQueries": 4,
+      "meanReturned": 6666.666666666667
+    },
+    "files": {
+      "cases": 12,
+      "qualityCases": 12,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 4,
+      "targetRecall": 1,
+      "targetRecallQueries": 4,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 4,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 4,
+      "sourceTop1": 1,
+      "sourceTop1Queries": 4,
+      "sourceTieCredit": 1,
+      "sourceTieCreditQueries": 4,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 4,
+      "protectedRetention": 0.875,
+      "protectedRetentionQueries": 4,
+      "identifiableProtectedRetention": 0.875,
+      "identifiableProtectedRetentionQueries": 4,
+      "noAnswerRejection": 1,
+      "noAnswerRejectionQueries": 4,
+      "meanReturned": 6666.666666666667
+    },
+    "names": {
+      "cases": 12,
+      "qualityCases": 12,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 4,
+      "targetRecall": 1,
+      "targetRecallQueries": 4,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 4,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 4,
+      "sourceTop1": 1,
+      "sourceTop1Queries": 4,
+      "sourceTieCredit": 1,
+      "sourceTieCreditQueries": 4,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 4,
+      "protectedRetention": 1,
+      "protectedRetentionQueries": 4,
+      "identifiableProtectedRetention": 1,
+      "identifiableProtectedRetentionQueries": 4,
+      "noAnswerRejection": 1,
+      "noAnswerRejectionQueries": 4,
+      "meanReturned": 6666.666666666667
+    },
+    "phones": {
+      "cases": 12,
+      "qualityCases": 12,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 4,
+      "targetRecall": 1,
+      "targetRecallQueries": 4,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 4,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 4,
+      "sourceTop1": 1,
+      "sourceTop1Queries": 4,
+      "sourceTieCredit": 1,
+      "sourceTieCreditQueries": 4,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 4,
+      "protectedRetention": 1,
+      "protectedRetentionQueries": 4,
+      "identifiableProtectedRetention": 1,
+      "identifiableProtectedRetentionQueries": 3,
+      "noAnswerRejection": 1,
+      "noAnswerRejectionQueries": 4,
+      "meanReturned": 6666.666666666667
+    },
+    "urls": {
+      "cases": 12,
+      "qualityCases": 12,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 4,
+      "targetRecall": 1,
+      "targetRecallQueries": 4,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 4,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 4,
+      "sourceTop1": 1,
+      "sourceTop1Queries": 4,
+      "sourceTieCredit": 1,
+      "sourceTieCreditQueries": 4,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 4,
+      "protectedRetention": 1,
+      "protectedRetentionQueries": 4,
+      "identifiableProtectedRetention": 1,
+      "identifiableProtectedRetentionQueries": 4,
+      "noAnswerRejection": 1,
+      "noAnswerRejectionQueries": 4,
+      "meanReturned": 6666.666666666667
+    },
+    "words": {
+      "cases": 128,
+      "qualityCases": 128,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 32,
+      "targetRecall": 1,
+      "targetRecallQueries": 96,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 64,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 96,
+      "sourceTop1": 0.78125,
+      "sourceTop1Queries": 96,
+      "sourceTieCredit": 0.7715868361029652,
+      "sourceTieCreditQueries": 96,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 64,
+      "protectedRetention": 1,
+      "protectedRetentionQueries": 64,
+      "identifiableProtectedRetention": 1,
+      "identifiableProtectedRetentionQueries": 62,
+      "noAnswerRejection": null,
+      "noAnswerRejectionQueries": 0,
+      "meanReturned": 5003.2890625
+    }
+  },
+  "byKind": {
+    "context-with-exclusion": {
+      "cases": 32,
+      "qualityCases": 32,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 32,
+      "targetRecall": 1,
+      "targetRecallQueries": 32,
+      "plainPositiveTargetRecall": null,
+      "plainPositiveTargetRecallQueries": 0,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 32,
+      "sourceTop1": 0.34375,
+      "sourceTop1Queries": 32,
+      "sourceTieCredit": 0.31476050830889546,
+      "sourceTieCreditQueries": 32,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 32,
+      "protectedRetention": 1,
+      "protectedRetentionQueries": 32,
+      "identifiableProtectedRetention": 1,
+      "identifiableProtectedRetentionQueries": 31,
+      "noAnswerRejection": null,
+      "noAnswerRejectionQueries": 0,
+      "meanReturned": 11.125
+    },
+    "declared-absent": {
+      "cases": 28,
+      "qualityCases": 28,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 28,
+      "targetRecall": null,
+      "targetRecallQueries": 0,
+      "plainPositiveTargetRecall": null,
+      "plainPositiveTargetRecallQueries": 0,
+      "anyTargetRecall": null,
+      "anyTargetRecallQueries": 0,
+      "sourceTop1": null,
+      "sourceTop1Queries": 0,
+      "sourceTieCredit": null,
+      "sourceTieCreditQueries": 0,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": null,
+      "intendedExclusionQueries": 0,
+      "protectedRetention": null,
+      "protectedRetentionQueries": 0,
+      "identifiableProtectedRetention": null,
+      "identifiableProtectedRetentionQueries": 0,
+      "noAnswerRejection": 1,
+      "noAnswerRejectionQueries": 28,
+      "meanReturned": 0
+    },
+    "exact-field-policy": {
+      "cases": 4,
+      "qualityCases": 0,
+      "contractCases": 4,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 4,
+      "targetRecall": null,
+      "targetRecallQueries": 0,
+      "plainPositiveTargetRecall": null,
+      "plainPositiveTargetRecallQueries": 0,
+      "anyTargetRecall": null,
+      "anyTargetRecallQueries": 0,
+      "sourceTop1": null,
+      "sourceTop1Queries": 0,
+      "sourceTieCredit": null,
+      "sourceTieCreditQueries": 0,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": null,
+      "intendedExclusionQueries": 0,
+      "protectedRetention": null,
+      "protectedRetentionQueries": 0,
+      "identifiableProtectedRetention": null,
+      "identifiableProtectedRetentionQueries": 0,
+      "noAnswerRejection": null,
+      "noAnswerRejectionQueries": 0,
+      "meanReturned": 0
+    },
+    "identity-exclusion": {
+      "cases": 28,
+      "qualityCases": 28,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 28,
+      "targetRecall": null,
+      "targetRecallQueries": 0,
+      "plainPositiveTargetRecall": null,
+      "plainPositiveTargetRecallQueries": 0,
+      "anyTargetRecall": null,
+      "anyTargetRecallQueries": 0,
+      "sourceTop1": null,
+      "sourceTop1Queries": 0,
+      "sourceTieCredit": null,
+      "sourceTieCreditQueries": 0,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 28,
+      "protectedRetention": 0.9821428571428571,
+      "protectedRetentionQueries": 28,
+      "identifiableProtectedRetention": 0.9814814814814815,
+      "identifiableProtectedRetentionQueries": 27,
+      "noAnswerRejection": null,
+      "noAnswerRejectionQueries": 0,
+      "meanReturned": 19998.964285714286
+    },
+    "identity-retrieval": {
+      "cases": 28,
+      "qualityCases": 28,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 28,
+      "targetRecall": 1,
+      "targetRecallQueries": 28,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 28,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 28,
+      "sourceTop1": 1,
+      "sourceTop1Queries": 28,
+      "sourceTieCredit": 1,
+      "sourceTieCreditQueries": 28,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": null,
+      "intendedExclusionQueries": 0,
+      "protectedRetention": null,
+      "protectedRetentionQueries": 0,
+      "identifiableProtectedRetention": null,
+      "identifiableProtectedRetentionQueries": 0,
+      "noAnswerRejection": null,
+      "noAnswerRejectionQueries": 0,
+      "meanReturned": 1.0357142857142858
+    },
+    "phrase-retrieval": {
+      "cases": 32,
+      "qualityCases": 32,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 32,
+      "targetRecall": 1,
+      "targetRecallQueries": 32,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 32,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 32,
+      "sourceTop1": 1,
+      "sourceTop1Queries": 32,
+      "sourceTieCredit": 1,
+      "sourceTieCreditQueries": 32,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": null,
+      "intendedExclusionQueries": 0,
+      "protectedRetention": null,
+      "protectedRetentionQueries": 0,
+      "identifiableProtectedRetention": null,
+      "identifiableProtectedRetentionQueries": 0,
+      "noAnswerRejection": null,
+      "noAnswerRejectionQueries": 0,
+      "meanReturned": 2.03125
+    },
+    "word-exclusion": {
+      "cases": 32,
+      "qualityCases": 32,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 32,
+      "targetRecall": null,
+      "targetRecallQueries": 0,
+      "plainPositiveTargetRecall": null,
+      "plainPositiveTargetRecallQueries": 0,
+      "anyTargetRecall": null,
+      "anyTargetRecallQueries": 0,
+      "sourceTop1": null,
+      "sourceTop1Queries": 0,
+      "sourceTieCredit": null,
+      "sourceTieCreditQueries": 0,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 32,
+      "protectedRetention": 1,
+      "protectedRetentionQueries": 32,
+      "identifiableProtectedRetention": 1,
+      "identifiableProtectedRetentionQueries": 31,
+      "noAnswerRejection": null,
+      "noAnswerRejectionQueries": 0,
+      "meanReturned": 19992.75
+    },
+    "word-retrieval": {
+      "cases": 32,
+      "qualityCases": 32,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 32,
+      "targetRecall": 1,
+      "targetRecallQueries": 32,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 32,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 32,
+      "sourceTop1": 1,
+      "sourceTop1Queries": 32,
+      "sourceTieCredit": 1,
+      "sourceTieCreditQueries": 32,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": null,
+      "intendedExclusionQueries": 0,
+      "protectedRetention": null,
+      "protectedRetentionQueries": 0,
+      "identifiableProtectedRetention": null,
+      "identifiableProtectedRetentionQueries": 0,
+      "noAnswerRejection": null,
+      "noAnswerRejectionQueries": 0,
+      "meanReturned": 7.25
+    }
+  },
+  "byTypo": {
+    "absent-value": {
+      "cases": 28,
+      "qualityCases": 28,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 28,
+      "targetRecall": null,
+      "targetRecallQueries": 0,
+      "plainPositiveTargetRecall": null,
+      "plainPositiveTargetRecallQueries": 0,
+      "anyTargetRecall": null,
+      "anyTargetRecallQueries": 0,
+      "sourceTop1": null,
+      "sourceTop1Queries": 0,
+      "sourceTieCredit": null,
+      "sourceTieCreditQueries": 0,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": null,
+      "intendedExclusionQueries": 0,
+      "protectedRetention": null,
+      "protectedRetentionQueries": 0,
+      "identifiableProtectedRetention": null,
+      "identifiableProtectedRetentionQueries": 0,
+      "noAnswerRejection": 1,
+      "noAnswerRejectionQueries": 28,
+      "meanReturned": 0
+    },
+    "transposition": {
+      "cases": 188,
+      "qualityCases": 184,
+      "contractCases": 4,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 64,
+      "targetRecall": 1,
+      "targetRecallQueries": 124,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 92,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 124,
+      "sourceTop1": 0.8306451612903226,
+      "sourceTop1Queries": 124,
+      "sourceTieCredit": 0.8231640021442311,
+      "sourceTieCreditQueries": 124,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 92,
+      "protectedRetention": 0.9945652173913043,
+      "protectedRetentionQueries": 92,
+      "identifiableProtectedRetention": 0.9943820224719101,
+      "identifiableProtectedRetentionQueries": 89,
+      "noAnswerRejection": null,
+      "noAnswerRejectionQueries": 0,
+      "meanReturned": 6385.218085106383
+    }
+  },
+  "byLanguage": {
+    "cs": {
+      "cases": 8,
+      "qualityCases": 8,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 2,
+      "targetRecall": 1,
+      "targetRecallQueries": 6,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 4,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 6,
+      "sourceTop1": 0.6666666666666666,
+      "sourceTop1Queries": 6,
+      "sourceTieCredit": 0.7777777777777778,
+      "sourceTieCreditQueries": 6,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 4,
+      "protectedRetention": 1,
+      "protectedRetentionQueries": 4,
+      "identifiableProtectedRetention": 1,
+      "identifiableProtectedRetentionQueries": 2,
+      "noAnswerRejection": null,
+      "noAnswerRejectionQueries": 0,
+      "meanReturned": 5002.75
+    },
+    "da": {
+      "cases": 8,
+      "qualityCases": 8,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 2,
+      "targetRecall": 1,
+      "targetRecallQueries": 6,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 4,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 6,
+      "sourceTop1": 0.8333333333333334,
+      "sourceTop1Queries": 6,
+      "sourceTieCredit": 0.7777777777777778,
+      "sourceTieCreditQueries": 6,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 4,
+      "protectedRetention": 1,
+      "protectedRetentionQueries": 4,
+      "identifiableProtectedRetention": 1,
+      "identifiableProtectedRetentionQueries": 4,
+      "noAnswerRejection": null,
+      "noAnswerRejectionQueries": 0,
+      "meanReturned": 5002.75
+    },
+    "de": {
+      "cases": 8,
+      "qualityCases": 8,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 2,
+      "targetRecall": 1,
+      "targetRecallQueries": 6,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 4,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 6,
+      "sourceTop1": 0.8333333333333334,
+      "sourceTop1Queries": 6,
+      "sourceTieCredit": 0.7777777777777778,
+      "sourceTieCreditQueries": 6,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 4,
+      "protectedRetention": 1,
+      "protectedRetentionQueries": 4,
+      "identifiableProtectedRetention": 1,
+      "identifiableProtectedRetentionQueries": 4,
+      "noAnswerRejection": null,
+      "noAnswerRejectionQueries": 0,
+      "meanReturned": 5002.75
+    },
+    "en": {
+      "cases": 8,
+      "qualityCases": 8,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 2,
+      "targetRecall": 1,
+      "targetRecallQueries": 6,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 4,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 6,
+      "sourceTop1": 0.6666666666666666,
+      "sourceTop1Queries": 6,
+      "sourceTieCredit": 0.6989247311827956,
+      "sourceTieCreditQueries": 6,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 4,
+      "protectedRetention": 1,
+      "protectedRetentionQueries": 4,
+      "identifiableProtectedRetention": 1,
+      "identifiableProtectedRetentionQueries": 4,
+      "noAnswerRejection": null,
+      "noAnswerRejectionQueries": 0,
+      "meanReturned": 5008.25
+    },
+    "es": {
+      "cases": 8,
+      "qualityCases": 8,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 2,
+      "targetRecall": 1,
+      "targetRecallQueries": 6,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 4,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 6,
+      "sourceTop1": 0.8333333333333334,
+      "sourceTop1Queries": 6,
+      "sourceTieCredit": 0.7777777777777778,
+      "sourceTieCreditQueries": 6,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 4,
+      "protectedRetention": 1,
+      "protectedRetentionQueries": 4,
+      "identifiableProtectedRetention": 1,
+      "identifiableProtectedRetentionQueries": 4,
+      "noAnswerRejection": null,
+      "noAnswerRejectionQueries": 0,
+      "meanReturned": 5002.75
+    },
+    "fi": {
+      "cases": 8,
+      "qualityCases": 8,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 2,
+      "targetRecall": 1,
+      "targetRecallQueries": 6,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 4,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 6,
+      "sourceTop1": 0.8333333333333334,
+      "sourceTop1Queries": 6,
+      "sourceTieCredit": 0.7777777777777778,
+      "sourceTieCreditQueries": 6,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 4,
+      "protectedRetention": 1,
+      "protectedRetentionQueries": 4,
+      "identifiableProtectedRetention": 1,
+      "identifiableProtectedRetentionQueries": 4,
+      "noAnswerRejection": null,
+      "noAnswerRejectionQueries": 0,
+      "meanReturned": 5002.75
+    },
+    "fr": {
+      "cases": 8,
+      "qualityCases": 8,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 2,
+      "targetRecall": 1,
+      "targetRecallQueries": 6,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 4,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 6,
+      "sourceTop1": 0.8333333333333334,
+      "sourceTop1Queries": 6,
+      "sourceTieCredit": 0.7777777777777778,
+      "sourceTieCreditQueries": 6,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 4,
+      "protectedRetention": 1,
+      "protectedRetentionQueries": 4,
+      "identifiableProtectedRetention": 1,
+      "identifiableProtectedRetentionQueries": 4,
+      "noAnswerRejection": null,
+      "noAnswerRejectionQueries": 0,
+      "meanReturned": 5002.75
+    },
+    "hu": {
+      "cases": 8,
+      "qualityCases": 8,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 2,
+      "targetRecall": 1,
+      "targetRecallQueries": 6,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 4,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 6,
+      "sourceTop1": 0.6666666666666666,
+      "sourceTop1Queries": 6,
+      "sourceTieCredit": 0.7777777777777778,
+      "sourceTieCreditQueries": 6,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 4,
+      "protectedRetention": 1,
+      "protectedRetentionQueries": 4,
+      "identifiableProtectedRetention": 1,
+      "identifiableProtectedRetentionQueries": 4,
+      "noAnswerRejection": null,
+      "noAnswerRejectionQueries": 0,
+      "meanReturned": 5002.75
+    },
+    "id": {
+      "cases": 8,
+      "qualityCases": 8,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 2,
+      "targetRecall": 1,
+      "targetRecallQueries": 6,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 4,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 6,
+      "sourceTop1": 0.6666666666666666,
+      "sourceTop1Queries": 6,
+      "sourceTieCredit": 0.7777777777777778,
+      "sourceTieCreditQueries": 6,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 4,
+      "protectedRetention": 1,
+      "protectedRetentionQueries": 4,
+      "identifiableProtectedRetention": 1,
+      "identifiableProtectedRetentionQueries": 4,
+      "noAnswerRejection": null,
+      "noAnswerRejectionQueries": 0,
+      "meanReturned": 5002.75
+    },
+    "nl": {
+      "cases": 8,
+      "qualityCases": 8,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 2,
+      "targetRecall": 1,
+      "targetRecallQueries": 6,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 4,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 6,
+      "sourceTop1": 0.8333333333333334,
+      "sourceTop1Queries": 6,
+      "sourceTieCredit": 0.7777777777777778,
+      "sourceTieCreditQueries": 6,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 4,
+      "protectedRetention": 1,
+      "protectedRetentionQueries": 4,
+      "identifiableProtectedRetention": 1,
+      "identifiableProtectedRetentionQueries": 4,
+      "noAnswerRejection": null,
+      "noAnswerRejectionQueries": 0,
+      "meanReturned": 5002.75
+    },
+    "pl": {
+      "cases": 8,
+      "qualityCases": 8,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 2,
+      "targetRecall": 1,
+      "targetRecallQueries": 6,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 4,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 6,
+      "sourceTop1": 0.8333333333333334,
+      "sourceTop1Queries": 6,
+      "sourceTieCredit": 0.7777777777777778,
+      "sourceTieCreditQueries": 6,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 4,
+      "protectedRetention": 1,
+      "protectedRetentionQueries": 4,
+      "identifiableProtectedRetention": 1,
+      "identifiableProtectedRetentionQueries": 4,
+      "noAnswerRejection": null,
+      "noAnswerRejectionQueries": 0,
+      "meanReturned": 5002.75
+    },
+    "pt": {
+      "cases": 8,
+      "qualityCases": 8,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 2,
+      "targetRecall": 1,
+      "targetRecallQueries": 6,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 4,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 6,
+      "sourceTop1": 0.8333333333333334,
+      "sourceTop1Queries": 6,
+      "sourceTieCredit": 0.7777777777777778,
+      "sourceTieCreditQueries": 6,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 4,
+      "protectedRetention": 1,
+      "protectedRetentionQueries": 4,
+      "identifiableProtectedRetention": 1,
+      "identifiableProtectedRetentionQueries": 4,
+      "noAnswerRejection": null,
+      "noAnswerRejectionQueries": 0,
+      "meanReturned": 5002.75
+    },
+    "ro": {
+      "cases": 8,
+      "qualityCases": 8,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 2,
+      "targetRecall": 1,
+      "targetRecallQueries": 6,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 4,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 6,
+      "sourceTop1": 0.6666666666666666,
+      "sourceTop1Queries": 6,
+      "sourceTieCredit": 0.7777777777777778,
+      "sourceTieCreditQueries": 6,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 4,
+      "protectedRetention": 1,
+      "protectedRetentionQueries": 4,
+      "identifiableProtectedRetention": 1,
+      "identifiableProtectedRetentionQueries": 4,
+      "noAnswerRejection": null,
+      "noAnswerRejectionQueries": 0,
+      "meanReturned": 5002.875
+    },
+    "structured": {
+      "cases": 88,
+      "qualityCases": 84,
+      "contractCases": 4,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 32,
+      "targetRecall": 1,
+      "targetRecallQueries": 28,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 28,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 28,
+      "sourceTop1": 1,
+      "sourceTop1Queries": 28,
+      "sourceTieCredit": 1,
+      "sourceTieCreditQueries": 28,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 28,
+      "protectedRetention": 0.9821428571428571,
+      "protectedRetentionQueries": 28,
+      "identifiableProtectedRetention": 0.9814814814814815,
+      "identifiableProtectedRetentionQueries": 27,
+      "noAnswerRejection": 1,
+      "noAnswerRejectionQueries": 28,
+      "meanReturned": 6363.636363636364
+    },
+    "sv": {
+      "cases": 8,
+      "qualityCases": 8,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 2,
+      "targetRecall": 1,
+      "targetRecallQueries": 6,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 4,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 6,
+      "sourceTop1": 0.8333333333333334,
+      "sourceTop1Queries": 6,
+      "sourceTieCredit": 0.7777777777777778,
+      "sourceTieCreditQueries": 6,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 4,
+      "protectedRetention": 1,
+      "protectedRetentionQueries": 4,
+      "identifiableProtectedRetention": 1,
+      "identifiableProtectedRetentionQueries": 4,
+      "noAnswerRejection": null,
+      "noAnswerRejectionQueries": 0,
+      "meanReturned": 5002.75
+    },
+    "tr": {
+      "cases": 8,
+      "qualityCases": 8,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 2,
+      "targetRecall": 1,
+      "targetRecallQueries": 6,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 4,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 6,
+      "sourceTop1": 0.8333333333333334,
+      "sourceTop1Queries": 6,
+      "sourceTieCredit": 0.7575757575757575,
+      "sourceTieCreditQueries": 6,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 4,
+      "protectedRetention": 1,
+      "protectedRetentionQueries": 4,
+      "identifiableProtectedRetention": 1,
+      "identifiableProtectedRetentionQueries": 4,
+      "noAnswerRejection": null,
+      "noAnswerRejectionQueries": 0,
+      "meanReturned": 5005.75
+    },
+    "vi": {
+      "cases": 8,
+      "qualityCases": 8,
+      "contractCases": 0,
+      "contractsFailed": 0,
+      "literalChecks": 0,
+      "literalFailures": 0,
+      "fullValueChecks": 0,
+      "fullValueFailures": 0,
+      "invalidQueries": 0,
+      "families": 2,
+      "targetRecall": 1,
+      "targetRecallQueries": 6,
+      "plainPositiveTargetRecall": 1,
+      "plainPositiveTargetRecallQueries": 4,
+      "anyTargetRecall": 1,
+      "anyTargetRecallQueries": 6,
+      "sourceTop1": 0.8333333333333334,
+      "sourceTop1Queries": 6,
+      "sourceTieCredit": 0.7777777777777778,
+      "sourceTieCreditQueries": 6,
+      "acceptableAvailability": null,
+      "acceptableAvailabilityQueries": 0,
+      "acceptableTop1": null,
+      "acceptableTop1Queries": 0,
+      "acceptableTieCredit": null,
+      "acceptableTieCreditQueries": 0,
+      "intendedExclusion": 1,
+      "intendedExclusionQueries": 4,
+      "protectedRetention": 1,
+      "protectedRetentionQueries": 4,
+      "identifiableProtectedRetention": 1,
+      "identifiableProtectedRetentionQueries": 4,
+      "noAnswerRejection": null,
+      "noAnswerRejectionQueries": 0,
+      "meanReturned": 5002.75
+    }
+  },
+  "decision": {
+    "aggregation": "Per-component mean within family, then equal family mean within category, then equal category mean; no empirical traffic-frequency claim.",
+    "byPriority": {
+      "core": {
+        "M": {
+          "value": 0,
+          "categories": 8,
+          "families": 60,
+          "queries": 124,
+          "byCategory": {
+            "words": {
+              "value": 0,
+              "families": 32,
+              "queries": 96,
+              "byFamily": {
+                "r3-holdout-words-en-0": 0,
+                "r3-holdout-words-en-1": 0,
+                "r3-holdout-words-fr-0": 0,
+                "r3-holdout-words-fr-1": 0,
+                "r3-holdout-words-id-0": 0,
+                "r3-holdout-words-id-1": 0,
+                "r3-holdout-words-es-0": 0,
+                "r3-holdout-words-es-1": 0,
+                "r3-holdout-words-pt-0": 0,
+                "r3-holdout-words-pt-1": 0,
+                "r3-holdout-words-de-0": 0,
+                "r3-holdout-words-de-1": 0,
+                "r3-holdout-words-nl-0": 0,
+                "r3-holdout-words-nl-1": 0,
+                "r3-holdout-words-sv-0": 0,
+                "r3-holdout-words-sv-1": 0,
+                "r3-holdout-words-da-0": 0,
+                "r3-holdout-words-da-1": 0,
+                "r3-holdout-words-fi-0": 0,
+                "r3-holdout-words-fi-1": 0,
+                "r3-holdout-words-pl-0": 0,
+                "r3-holdout-words-pl-1": 0,
+                "r3-holdout-words-cs-0": 0,
+                "r3-holdout-words-cs-1": 0,
+                "r3-holdout-words-ro-0": 0,
+                "r3-holdout-words-ro-1": 0,
+                "r3-holdout-words-tr-0": 0,
+                "r3-holdout-words-tr-1": 0,
+                "r3-holdout-words-vi-0": 0,
+                "r3-holdout-words-vi-1": 0,
+                "r3-holdout-words-hu-0": 0,
+                "r3-holdout-words-hu-1": 0
+              }
+            },
+            "names": {
+              "value": 0,
+              "families": 4,
+              "queries": 4,
+              "byFamily": {
+                "r3-holdout-names-0": 0,
+                "r3-holdout-names-1": 0,
+                "r3-holdout-names-2": 0,
+                "r3-holdout-names-3": 0
+              }
+            },
+            "addresses": {
+              "value": 0,
+              "families": 4,
+              "queries": 4,
+              "byFamily": {
+                "r3-holdout-addresses-0": 0,
+                "r3-holdout-addresses-1": 0,
+                "r3-holdout-addresses-2": 0,
+                "r3-holdout-addresses-3": 0
+              }
+            },
+            "phones": {
+              "value": 0,
+              "families": 4,
+              "queries": 4,
+              "byFamily": {
+                "r3-holdout-phones-0": 0,
+                "r3-holdout-phones-1": 0,
+                "r3-holdout-phones-2": 0,
+                "r3-holdout-phones-3": 0
+              }
+            },
+            "emails": {
+              "value": 0,
+              "families": 4,
+              "queries": 4,
+              "byFamily": {
+                "r3-holdout-emails-0": 0,
+                "r3-holdout-emails-1": 0,
+                "r3-holdout-emails-2": 0,
+                "r3-holdout-emails-3": 0
+              }
+            },
+            "urls": {
+              "value": 0,
+              "families": 4,
+              "queries": 4,
+              "byFamily": {
+                "r3-holdout-urls-0": 0,
+                "r3-holdout-urls-1": 0,
+                "r3-holdout-urls-2": 0,
+                "r3-holdout-urls-3": 0
+              }
+            },
+            "files": {
+              "value": 0,
+              "families": 4,
+              "queries": 4,
+              "byFamily": {
+                "r3-holdout-files-0": 0,
+                "r3-holdout-files-1": 0,
+                "r3-holdout-files-2": 0,
+                "r3-holdout-files-3": 0
+              }
+            },
+            "amounts": {
+              "value": 0,
+              "families": 4,
+              "queries": 4,
+              "byFamily": {
+                "r3-holdout-amounts-0": 0,
+                "r3-holdout-amounts-1": 0,
+                "r3-holdout-amounts-2": 0,
+                "r3-holdout-amounts-3": 0
+              }
+            }
+          }
+        },
+        "R": {
+          "value": null,
+          "categories": 0,
+          "families": 0,
+          "queries": 0,
+          "byCategory": {}
+        },
+        "F": {
+          "value": 0.015625,
+          "categories": 8,
+          "families": 60,
+          "queries": 92,
+          "byCategory": {
+            "words": {
+              "value": 0,
+              "families": 32,
+              "queries": 64,
+              "byFamily": {
+                "r3-holdout-words-en-0": 0,
+                "r3-holdout-words-en-1": 0,
+                "r3-holdout-words-fr-0": 0,
+                "r3-holdout-words-fr-1": 0,
+                "r3-holdout-words-id-0": 0,
+                "r3-holdout-words-id-1": 0,
+                "r3-holdout-words-es-0": 0,
+                "r3-holdout-words-es-1": 0,
+                "r3-holdout-words-pt-0": 0,
+                "r3-holdout-words-pt-1": 0,
+                "r3-holdout-words-de-0": 0,
+                "r3-holdout-words-de-1": 0,
+                "r3-holdout-words-nl-0": 0,
+                "r3-holdout-words-nl-1": 0,
+                "r3-holdout-words-sv-0": 0,
+                "r3-holdout-words-sv-1": 0,
+                "r3-holdout-words-da-0": 0,
+                "r3-holdout-words-da-1": 0,
+                "r3-holdout-words-fi-0": 0,
+                "r3-holdout-words-fi-1": 0,
+                "r3-holdout-words-pl-0": 0,
+                "r3-holdout-words-pl-1": 0,
+                "r3-holdout-words-cs-0": 0,
+                "r3-holdout-words-cs-1": 0,
+                "r3-holdout-words-ro-0": 0,
+                "r3-holdout-words-ro-1": 0,
+                "r3-holdout-words-tr-0": 0,
+                "r3-holdout-words-tr-1": 0,
+                "r3-holdout-words-vi-0": 0,
+                "r3-holdout-words-vi-1": 0,
+                "r3-holdout-words-hu-0": 0,
+                "r3-holdout-words-hu-1": 0
+              }
+            },
+            "names": {
+              "value": 0,
+              "families": 4,
+              "queries": 4,
+              "byFamily": {
+                "r3-holdout-names-0": 0,
+                "r3-holdout-names-1": 0,
+                "r3-holdout-names-2": 0,
+                "r3-holdout-names-3": 0
+              }
+            },
+            "addresses": {
+              "value": 0,
+              "families": 4,
+              "queries": 4,
+              "byFamily": {
+                "r3-holdout-addresses-0": 0,
+                "r3-holdout-addresses-1": 0,
+                "r3-holdout-addresses-2": 0,
+                "r3-holdout-addresses-3": 0
+              }
+            },
+            "phones": {
+              "value": 0,
+              "families": 4,
+              "queries": 4,
+              "byFamily": {
+                "r3-holdout-phones-0": 0,
+                "r3-holdout-phones-1": 0,
+                "r3-holdout-phones-2": 0,
+                "r3-holdout-phones-3": 0
+              }
+            },
+            "emails": {
+              "value": 0,
+              "families": 4,
+              "queries": 4,
+              "byFamily": {
+                "r3-holdout-emails-0": 0,
+                "r3-holdout-emails-1": 0,
+                "r3-holdout-emails-2": 0,
+                "r3-holdout-emails-3": 0
+              }
+            },
+            "urls": {
+              "value": 0,
+              "families": 4,
+              "queries": 4,
+              "byFamily": {
+                "r3-holdout-urls-0": 0,
+                "r3-holdout-urls-1": 0,
+                "r3-holdout-urls-2": 0,
+                "r3-holdout-urls-3": 0
+              }
+            },
+            "files": {
+              "value": 0.125,
+              "families": 4,
+              "queries": 4,
+              "byFamily": {
+                "r3-holdout-files-0": 0,
+                "r3-holdout-files-1": 0.5,
+                "r3-holdout-files-2": 0,
+                "r3-holdout-files-3": 0
+              }
+            },
+            "amounts": {
+              "value": 0,
+              "families": 4,
+              "queries": 4,
+              "byFamily": {
+                "r3-holdout-amounts-0": 0,
+                "r3-holdout-amounts-1": 0,
+                "r3-holdout-amounts-2": 0,
+                "r3-holdout-amounts-3": 0
+              }
+            }
+          }
+        },
+        "E": {
+          "value": 0,
+          "categories": 8,
+          "families": 60,
+          "queries": 92,
+          "byCategory": {
+            "words": {
+              "value": 0,
+              "families": 32,
+              "queries": 64,
+              "byFamily": {
+                "r3-holdout-words-en-0": 0,
+                "r3-holdout-words-en-1": 0,
+                "r3-holdout-words-fr-0": 0,
+                "r3-holdout-words-fr-1": 0,
+                "r3-holdout-words-id-0": 0,
+                "r3-holdout-words-id-1": 0,
+                "r3-holdout-words-es-0": 0,
+                "r3-holdout-words-es-1": 0,
+                "r3-holdout-words-pt-0": 0,
+                "r3-holdout-words-pt-1": 0,
+                "r3-holdout-words-de-0": 0,
+                "r3-holdout-words-de-1": 0,
+                "r3-holdout-words-nl-0": 0,
+                "r3-holdout-words-nl-1": 0,
+                "r3-holdout-words-sv-0": 0,
+                "r3-holdout-words-sv-1": 0,
+                "r3-holdout-words-da-0": 0,
+                "r3-holdout-words-da-1": 0,
+                "r3-holdout-words-fi-0": 0,
+                "r3-holdout-words-fi-1": 0,
+                "r3-holdout-words-pl-0": 0,
+                "r3-holdout-words-pl-1": 0,
+                "r3-holdout-words-cs-0": 0,
+                "r3-holdout-words-cs-1": 0,
+                "r3-holdout-words-ro-0": 0,
+                "r3-holdout-words-ro-1": 0,
+                "r3-holdout-words-tr-0": 0,
+                "r3-holdout-words-tr-1": 0,
+                "r3-holdout-words-vi-0": 0,
+                "r3-holdout-words-vi-1": 0,
+                "r3-holdout-words-hu-0": 0,
+                "r3-holdout-words-hu-1": 0
+              }
+            },
+            "names": {
+              "value": 0,
+              "families": 4,
+              "queries": 4,
+              "byFamily": {
+                "r3-holdout-names-0": 0,
+                "r3-holdout-names-1": 0,
+                "r3-holdout-names-2": 0,
+                "r3-holdout-names-3": 0
+              }
+            },
+            "addresses": {
+              "value": 0,
+              "families": 4,
+              "queries": 4,
+              "byFamily": {
+                "r3-holdout-addresses-0": 0,
+                "r3-holdout-addresses-1": 0,
+                "r3-holdout-addresses-2": 0,
+                "r3-holdout-addresses-3": 0
+              }
+            },
+            "phones": {
+              "value": 0,
+              "families": 4,
+              "queries": 4,
+              "byFamily": {
+                "r3-holdout-phones-0": 0,
+                "r3-holdout-phones-1": 0,
+                "r3-holdout-phones-2": 0,
+                "r3-holdout-phones-3": 0
+              }
+            },
+            "emails": {
+              "value": 0,
+              "families": 4,
+              "queries": 4,
+              "byFamily": {
+                "r3-holdout-emails-0": 0,
+                "r3-holdout-emails-1": 0,
+                "r3-holdout-emails-2": 0,
+                "r3-holdout-emails-3": 0
+              }
+            },
+            "urls": {
+              "value": 0,
+              "families": 4,
+              "queries": 4,
+              "byFamily": {
+                "r3-holdout-urls-0": 0,
+                "r3-holdout-urls-1": 0,
+                "r3-holdout-urls-2": 0,
+                "r3-holdout-urls-3": 0
+              }
+            },
+            "files": {
+              "value": 0,
+              "families": 4,
+              "queries": 4,
+              "byFamily": {
+                "r3-holdout-files-0": 0,
+                "r3-holdout-files-1": 0,
+                "r3-holdout-files-2": 0,
+                "r3-holdout-files-3": 0
+              }
+            },
+            "amounts": {
+              "value": 0,
+              "families": 4,
+              "queries": 4,
+              "byFamily": {
+                "r3-holdout-amounts-0": 0,
+                "r3-holdout-amounts-1": 0,
+                "r3-holdout-amounts-2": 0,
+                "r3-holdout-amounts-3": 0
+              }
+            }
+          }
+        },
+        "A": {
+          "value": 0,
+          "categories": 7,
+          "families": 28,
+          "queries": 28,
+          "byCategory": {
+            "names": {
+              "value": 0,
+              "families": 4,
+              "queries": 4,
+              "byFamily": {
+                "r3-holdout-names-0": 0,
+                "r3-holdout-names-1": 0,
+                "r3-holdout-names-2": 0,
+                "r3-holdout-names-3": 0
+              }
+            },
+            "addresses": {
+              "value": 0,
+              "families": 4,
+              "queries": 4,
+              "byFamily": {
+                "r3-holdout-addresses-0": 0,
+                "r3-holdout-addresses-1": 0,
+                "r3-holdout-addresses-2": 0,
+                "r3-holdout-addresses-3": 0
+              }
+            },
+            "phones": {
+              "value": 0,
+              "families": 4,
+              "queries": 4,
+              "byFamily": {
+                "r3-holdout-phones-0": 0,
+                "r3-holdout-phones-1": 0,
+                "r3-holdout-phones-2": 0,
+                "r3-holdout-phones-3": 0
+              }
+            },
+            "emails": {
+              "value": 0,
+              "families": 4,
+              "queries": 4,
+              "byFamily": {
+                "r3-holdout-emails-0": 0,
+                "r3-holdout-emails-1": 0,
+                "r3-holdout-emails-2": 0,
+                "r3-holdout-emails-3": 0
+              }
+            },
+            "urls": {
+              "value": 0,
+              "families": 4,
+              "queries": 4,
+              "byFamily": {
+                "r3-holdout-urls-0": 0,
+                "r3-holdout-urls-1": 0,
+                "r3-holdout-urls-2": 0,
+                "r3-holdout-urls-3": 0
+              }
+            },
+            "files": {
+              "value": 0,
+              "families": 4,
+              "queries": 4,
+              "byFamily": {
+                "r3-holdout-files-0": 0,
+                "r3-holdout-files-1": 0,
+                "r3-holdout-files-2": 0,
+                "r3-holdout-files-3": 0
+              }
+            },
+            "amounts": {
+              "value": 0,
+              "families": 4,
+              "queries": 4,
+              "byFamily": {
+                "r3-holdout-amounts-0": 0,
+                "r3-holdout-amounts-1": 0,
+                "r3-holdout-amounts-2": 0,
+                "r3-holdout-amounts-3": 0
+              }
+            }
+          }
+        }
+      },
+      "extended": {
+        "M": {
+          "value": null,
+          "categories": 0,
+          "families": 0,
+          "queries": 0,
+          "byCategory": {}
+        },
+        "R": {
+          "value": null,
+          "categories": 0,
+          "families": 0,
+          "queries": 0,
+          "byCategory": {}
+        },
+        "F": {
+          "value": null,
+          "categories": 0,
+          "families": 0,
+          "queries": 0,
+          "byCategory": {}
+        },
+        "E": {
+          "value": null,
+          "categories": 0,
+          "families": 0,
+          "queries": 0,
+          "byCategory": {}
+        },
+        "A": {
+          "value": null,
+          "categories": 0,
+          "families": 0,
+          "queries": 0,
+          "byCategory": {}
+        }
+      },
+      "stress": {
+        "M": {
+          "value": null,
+          "categories": 0,
+          "families": 0,
+          "queries": 0,
+          "byCategory": {}
+        },
+        "R": {
+          "value": null,
+          "categories": 0,
+          "families": 0,
+          "queries": 0,
+          "byCategory": {}
+        },
+        "F": {
+          "value": null,
+          "categories": 0,
+          "families": 0,
+          "queries": 0,
+          "byCategory": {}
+        },
+        "E": {
+          "value": null,
+          "categories": 0,
+          "families": 0,
+          "queries": 0,
+          "byCategory": {}
+        },
+        "A": {
+          "value": null,
+          "categories": 0,
+          "families": 0,
+          "queries": 0,
+          "byCategory": {}
+        }
+      }
+    },
+    "gates": {
+      "coreRecovery": {
+        "value": 1,
+        "categories": 8,
+        "families": 60,
+        "queries": 124,
+        "byCategory": {
+          "words": {
+            "value": 1,
+            "families": 32,
+            "queries": 96,
+            "byFamily": {
+              "r3-holdout-words-en-0": 1,
+              "r3-holdout-words-en-1": 1,
+              "r3-holdout-words-fr-0": 1,
+              "r3-holdout-words-fr-1": 1,
+              "r3-holdout-words-id-0": 1,
+              "r3-holdout-words-id-1": 1,
+              "r3-holdout-words-es-0": 1,
+              "r3-holdout-words-es-1": 1,
+              "r3-holdout-words-pt-0": 1,
+              "r3-holdout-words-pt-1": 1,
+              "r3-holdout-words-de-0": 1,
+              "r3-holdout-words-de-1": 1,
+              "r3-holdout-words-nl-0": 1,
+              "r3-holdout-words-nl-1": 1,
+              "r3-holdout-words-sv-0": 1,
+              "r3-holdout-words-sv-1": 1,
+              "r3-holdout-words-da-0": 1,
+              "r3-holdout-words-da-1": 1,
+              "r3-holdout-words-fi-0": 1,
+              "r3-holdout-words-fi-1": 1,
+              "r3-holdout-words-pl-0": 1,
+              "r3-holdout-words-pl-1": 1,
+              "r3-holdout-words-cs-0": 1,
+              "r3-holdout-words-cs-1": 1,
+              "r3-holdout-words-ro-0": 1,
+              "r3-holdout-words-ro-1": 1,
+              "r3-holdout-words-tr-0": 1,
+              "r3-holdout-words-tr-1": 1,
+              "r3-holdout-words-vi-0": 1,
+              "r3-holdout-words-vi-1": 1,
+              "r3-holdout-words-hu-0": 1,
+              "r3-holdout-words-hu-1": 1
+            }
+          },
+          "names": {
+            "value": 1,
+            "families": 4,
+            "queries": 4,
+            "byFamily": {
+              "r3-holdout-names-0": 1,
+              "r3-holdout-names-1": 1,
+              "r3-holdout-names-2": 1,
+              "r3-holdout-names-3": 1
+            }
+          },
+          "addresses": {
+            "value": 1,
+            "families": 4,
+            "queries": 4,
+            "byFamily": {
+              "r3-holdout-addresses-0": 1,
+              "r3-holdout-addresses-1": 1,
+              "r3-holdout-addresses-2": 1,
+              "r3-holdout-addresses-3": 1
+            }
+          },
+          "phones": {
+            "value": 1,
+            "families": 4,
+            "queries": 4,
+            "byFamily": {
+              "r3-holdout-phones-0": 1,
+              "r3-holdout-phones-1": 1,
+              "r3-holdout-phones-2": 1,
+              "r3-holdout-phones-3": 1
+            }
+          },
+          "emails": {
+            "value": 1,
+            "families": 4,
+            "queries": 4,
+            "byFamily": {
+              "r3-holdout-emails-0": 1,
+              "r3-holdout-emails-1": 1,
+              "r3-holdout-emails-2": 1,
+              "r3-holdout-emails-3": 1
+            }
+          },
+          "urls": {
+            "value": 1,
+            "families": 4,
+            "queries": 4,
+            "byFamily": {
+              "r3-holdout-urls-0": 1,
+              "r3-holdout-urls-1": 1,
+              "r3-holdout-urls-2": 1,
+              "r3-holdout-urls-3": 1
+            }
+          },
+          "files": {
+            "value": 1,
+            "families": 4,
+            "queries": 4,
+            "byFamily": {
+              "r3-holdout-files-0": 1,
+              "r3-holdout-files-1": 1,
+              "r3-holdout-files-2": 1,
+              "r3-holdout-files-3": 1
+            }
+          },
+          "amounts": {
+            "value": 1,
+            "families": 4,
+            "queries": 4,
+            "byFamily": {
+              "r3-holdout-amounts-0": 1,
+              "r3-holdout-amounts-1": 1,
+              "r3-holdout-amounts-2": 1,
+              "r3-holdout-amounts-3": 1
+            }
+          }
+        }
+      },
+      "coreRanking": {
+        "value": null,
+        "categories": 0,
+        "families": 0,
+        "queries": 0,
+        "byCategory": {}
+      },
+      "identifiableProtectedRetention": {
+        "value": 0.984375,
+        "categories": 8,
+        "families": 58,
+        "queries": 89,
+        "byCategory": {
+          "words": {
+            "value": 1,
+            "families": 31,
+            "queries": 62,
+            "byFamily": {
+              "r3-holdout-words-en-0": 1,
+              "r3-holdout-words-en-1": 1,
+              "r3-holdout-words-fr-0": 1,
+              "r3-holdout-words-fr-1": 1,
+              "r3-holdout-words-id-0": 1,
+              "r3-holdout-words-id-1": 1,
+              "r3-holdout-words-es-0": 1,
+              "r3-holdout-words-es-1": 1,
+              "r3-holdout-words-pt-0": 1,
+              "r3-holdout-words-pt-1": 1,
+              "r3-holdout-words-de-0": 1,
+              "r3-holdout-words-de-1": 1,
+              "r3-holdout-words-nl-0": 1,
+              "r3-holdout-words-nl-1": 1,
+              "r3-holdout-words-sv-0": 1,
+              "r3-holdout-words-sv-1": 1,
+              "r3-holdout-words-da-0": 1,
+              "r3-holdout-words-da-1": 1,
+              "r3-holdout-words-fi-0": 1,
+              "r3-holdout-words-fi-1": 1,
+              "r3-holdout-words-pl-0": 1,
+              "r3-holdout-words-pl-1": 1,
+              "r3-holdout-words-cs-1": 1,
+              "r3-holdout-words-ro-0": 1,
+              "r3-holdout-words-ro-1": 1,
+              "r3-holdout-words-tr-0": 1,
+              "r3-holdout-words-tr-1": 1,
+              "r3-holdout-words-vi-0": 1,
+              "r3-holdout-words-vi-1": 1,
+              "r3-holdout-words-hu-0": 1,
+              "r3-holdout-words-hu-1": 1
+            }
+          },
+          "names": {
+            "value": 1,
+            "families": 4,
+            "queries": 4,
+            "byFamily": {
+              "r3-holdout-names-0": 1,
+              "r3-holdout-names-1": 1,
+              "r3-holdout-names-2": 1,
+              "r3-holdout-names-3": 1
+            }
+          },
+          "addresses": {
+            "value": 1,
+            "families": 4,
+            "queries": 4,
+            "byFamily": {
+              "r3-holdout-addresses-0": 1,
+              "r3-holdout-addresses-1": 1,
+              "r3-holdout-addresses-2": 1,
+              "r3-holdout-addresses-3": 1
+            }
+          },
+          "phones": {
+            "value": 1,
+            "families": 3,
+            "queries": 3,
+            "byFamily": {
+              "r3-holdout-phones-0": 1,
+              "r3-holdout-phones-2": 1,
+              "r3-holdout-phones-3": 1
+            }
+          },
+          "emails": {
+            "value": 1,
+            "families": 4,
+            "queries": 4,
+            "byFamily": {
+              "r3-holdout-emails-0": 1,
+              "r3-holdout-emails-1": 1,
+              "r3-holdout-emails-2": 1,
+              "r3-holdout-emails-3": 1
+            }
+          },
+          "urls": {
+            "value": 1,
+            "families": 4,
+            "queries": 4,
+            "byFamily": {
+              "r3-holdout-urls-0": 1,
+              "r3-holdout-urls-1": 1,
+              "r3-holdout-urls-2": 1,
+              "r3-holdout-urls-3": 1
+            }
+          },
+          "files": {
+            "value": 0.875,
+            "families": 4,
+            "queries": 4,
+            "byFamily": {
+              "r3-holdout-files-0": 1,
+              "r3-holdout-files-1": 0.5,
+              "r3-holdout-files-2": 1,
+              "r3-holdout-files-3": 1
+            }
+          },
+          "amounts": {
+            "value": 1,
+            "families": 4,
+            "queries": 4,
+            "byFamily": {
+              "r3-holdout-amounts-0": 1,
+              "r3-holdout-amounts-1": 1,
+              "r3-holdout-amounts-2": 1,
+              "r3-holdout-amounts-3": 1
+            }
+          }
+        }
+      },
+      "contractErrors": 0
+    },
+    "identifiableFalseExclusion": {
+      "core": {
+        "value": 0.015625,
+        "categories": 8,
+        "families": 58,
+        "queries": 89,
+        "byCategory": {
+          "words": {
+            "value": 0,
+            "families": 31,
+            "queries": 62,
+            "byFamily": {
+              "r3-holdout-words-en-0": 0,
+              "r3-holdout-words-en-1": 0,
+              "r3-holdout-words-fr-0": 0,
+              "r3-holdout-words-fr-1": 0,
+              "r3-holdout-words-id-0": 0,
+              "r3-holdout-words-id-1": 0,
+              "r3-holdout-words-es-0": 0,
+              "r3-holdout-words-es-1": 0,
+              "r3-holdout-words-pt-0": 0,
+              "r3-holdout-words-pt-1": 0,
+              "r3-holdout-words-de-0": 0,
+              "r3-holdout-words-de-1": 0,
+              "r3-holdout-words-nl-0": 0,
+              "r3-holdout-words-nl-1": 0,
+              "r3-holdout-words-sv-0": 0,
+              "r3-holdout-words-sv-1": 0,
+              "r3-holdout-words-da-0": 0,
+              "r3-holdout-words-da-1": 0,
+              "r3-holdout-words-fi-0": 0,
+              "r3-holdout-words-fi-1": 0,
+              "r3-holdout-words-pl-0": 0,
+              "r3-holdout-words-pl-1": 0,
+              "r3-holdout-words-cs-1": 0,
+              "r3-holdout-words-ro-0": 0,
+              "r3-holdout-words-ro-1": 0,
+              "r3-holdout-words-tr-0": 0,
+              "r3-holdout-words-tr-1": 0,
+              "r3-holdout-words-vi-0": 0,
+              "r3-holdout-words-vi-1": 0,
+              "r3-holdout-words-hu-0": 0,
+              "r3-holdout-words-hu-1": 0
+            }
+          },
+          "names": {
+            "value": 0,
+            "families": 4,
+            "queries": 4,
+            "byFamily": {
+              "r3-holdout-names-0": 0,
+              "r3-holdout-names-1": 0,
+              "r3-holdout-names-2": 0,
+              "r3-holdout-names-3": 0
+            }
+          },
+          "addresses": {
+            "value": 0,
+            "families": 4,
+            "queries": 4,
+            "byFamily": {
+              "r3-holdout-addresses-0": 0,
+              "r3-holdout-addresses-1": 0,
+              "r3-holdout-addresses-2": 0,
+              "r3-holdout-addresses-3": 0
+            }
+          },
+          "phones": {
+            "value": 0,
+            "families": 3,
+            "queries": 3,
+            "byFamily": {
+              "r3-holdout-phones-0": 0,
+              "r3-holdout-phones-2": 0,
+              "r3-holdout-phones-3": 0
+            }
+          },
+          "emails": {
+            "value": 0,
+            "families": 4,
+            "queries": 4,
+            "byFamily": {
+              "r3-holdout-emails-0": 0,
+              "r3-holdout-emails-1": 0,
+              "r3-holdout-emails-2": 0,
+              "r3-holdout-emails-3": 0
+            }
+          },
+          "urls": {
+            "value": 0,
+            "families": 4,
+            "queries": 4,
+            "byFamily": {
+              "r3-holdout-urls-0": 0,
+              "r3-holdout-urls-1": 0,
+              "r3-holdout-urls-2": 0,
+              "r3-holdout-urls-3": 0
+            }
+          },
+          "files": {
+            "value": 0.125,
+            "families": 4,
+            "queries": 4,
+            "byFamily": {
+              "r3-holdout-files-0": 0,
+              "r3-holdout-files-1": 0.5,
+              "r3-holdout-files-2": 0,
+              "r3-holdout-files-3": 0
+            }
+          },
+          "amounts": {
+            "value": 0,
+            "families": 4,
+            "queries": 4,
+            "byFamily": {
+              "r3-holdout-amounts-0": 0,
+              "r3-holdout-amounts-1": 0,
+              "r3-holdout-amounts-2": 0,
+              "r3-holdout-amounts-3": 0
+            }
+          }
+        }
+      },
+      "extended": {
+        "value": null,
+        "categories": 0,
+        "families": 0,
+        "queries": 0,
+        "byCategory": {}
+      },
+      "stress": {
+        "value": null,
+        "categories": 0,
+        "families": 0,
+        "queries": 0,
+        "byCategory": {}
+      }
+    },
+    "profileCount": 162,
+    "profiles": [
+      {
+        "costs": {
+          "M": 2,
+          "R": 1,
+          "F": 4,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 1,
+          "F": 4,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 1,
+          "F": 4,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 1,
+          "F": 4,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 1,
+          "F": 4,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 1,
+          "F": 4,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 1,
+          "F": 4,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 1,
+          "F": 4,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 1,
+          "F": 4,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 1,
+          "F": 6,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 1,
+          "F": 6,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 1,
+          "F": 6,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 1,
+          "F": 6,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 1,
+          "F": 6,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 1,
+          "F": 6,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 1,
+          "F": 6,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 1,
+          "F": 6,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 1,
+          "F": 6,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 1,
+          "F": 8,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 1,
+          "F": 8,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 1,
+          "F": 8,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 1,
+          "F": 8,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 1,
+          "F": 8,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 1,
+          "F": 8,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 1,
+          "F": 8,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 1,
+          "F": 8,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 1,
+          "F": 8,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 2,
+          "F": 4,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 2,
+          "F": 4,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 2,
+          "F": 4,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 2,
+          "F": 4,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 2,
+          "F": 4,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 2,
+          "F": 4,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 2,
+          "F": 4,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 2,
+          "F": 4,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 2,
+          "F": 4,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 2,
+          "F": 6,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 2,
+          "F": 6,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 2,
+          "F": 6,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 2,
+          "F": 6,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 2,
+          "F": 6,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 2,
+          "F": 6,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 2,
+          "F": 6,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 2,
+          "F": 6,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 2,
+          "F": 6,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 2,
+          "F": 8,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 2,
+          "F": 8,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 2,
+          "F": 8,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 2,
+          "F": 8,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 2,
+          "F": 8,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 2,
+          "F": 8,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 2,
+          "F": 8,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 2,
+          "F": 8,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 2,
+          "R": 2,
+          "F": 8,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 1,
+          "F": 4,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 1,
+          "F": 4,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 1,
+          "F": 4,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 1,
+          "F": 4,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 1,
+          "F": 4,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 1,
+          "F": 4,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 1,
+          "F": 4,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 1,
+          "F": 4,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 1,
+          "F": 4,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 1,
+          "F": 6,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 1,
+          "F": 6,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 1,
+          "F": 6,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 1,
+          "F": 6,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 1,
+          "F": 6,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 1,
+          "F": 6,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 1,
+          "F": 6,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 1,
+          "F": 6,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 1,
+          "F": 6,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 1,
+          "F": 8,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 1,
+          "F": 8,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 1,
+          "F": 8,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 1,
+          "F": 8,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 1,
+          "F": 8,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 1,
+          "F": 8,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 1,
+          "F": 8,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 1,
+          "F": 8,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 1,
+          "F": 8,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 2,
+          "F": 4,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 2,
+          "F": 4,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 2,
+          "F": 4,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 2,
+          "F": 4,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 2,
+          "F": 4,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 2,
+          "F": 4,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 2,
+          "F": 4,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 2,
+          "F": 4,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 2,
+          "F": 4,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 2,
+          "F": 6,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 2,
+          "F": 6,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 2,
+          "F": 6,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 2,
+          "F": 6,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 2,
+          "F": 6,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 2,
+          "F": 6,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 2,
+          "F": 6,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 2,
+          "F": 6,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 2,
+          "F": 6,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 2,
+          "F": 8,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 2,
+          "F": 8,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 2,
+          "F": 8,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 2,
+          "F": 8,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 2,
+          "F": 8,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 2,
+          "F": 8,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 2,
+          "F": 8,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 2,
+          "F": 8,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 3,
+          "R": 2,
+          "F": 8,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 1,
+          "F": 4,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 1,
+          "F": 4,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 1,
+          "F": 4,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 1,
+          "F": 4,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 1,
+          "F": 4,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 1,
+          "F": 4,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 1,
+          "F": 4,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 1,
+          "F": 4,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 1,
+          "F": 4,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 1,
+          "F": 6,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 1,
+          "F": 6,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 1,
+          "F": 6,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 1,
+          "F": 6,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 1,
+          "F": 6,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 1,
+          "F": 6,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 1,
+          "F": 6,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 1,
+          "F": 6,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 1,
+          "F": 6,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 1,
+          "F": 8,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 1,
+          "F": 8,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 1,
+          "F": 8,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 1,
+          "F": 8,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 1,
+          "F": 8,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 1,
+          "F": 8,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 1,
+          "F": 8,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 1,
+          "F": 8,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 1,
+          "F": 8,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 2,
+          "F": 4,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 2,
+          "F": 4,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 2,
+          "F": 4,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 2,
+          "F": 4,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 2,
+          "F": 4,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 2,
+          "F": 4,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 2,
+          "F": 4,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 2,
+          "F": 4,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 2,
+          "F": 4,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.0625
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 2,
+          "F": 6,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 2,
+          "F": 6,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 2,
+          "F": 6,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 2,
+          "F": 6,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 2,
+          "F": 6,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 2,
+          "F": 6,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 2,
+          "F": 6,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 2,
+          "F": 6,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 2,
+          "F": 6,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.09375
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 2,
+          "F": 8,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 2,
+          "F": 8,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 2,
+          "F": 8,
+          "E": 1,
+          "A": 1
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 2,
+          "F": 8,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 2,
+          "F": 8,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 2,
+          "F": 8,
+          "E": 1,
+          "A": 2
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 2,
+          "F": 8,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 2,
+          "F": 8,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.25
+        },
+        "loss": 0.125
+      },
+      {
+        "costs": {
+          "M": 4,
+          "R": 2,
+          "F": 8,
+          "E": 1,
+          "A": 3
+        },
+        "tierWeights": {
+          "core": 1,
+          "extended": 0.5,
+          "stress": 0.5
+        },
+        "loss": 0.125
+      }
+    ],
+    "meanProfileLoss": 0.09375
+  },
+  "plainParity": {
+    "count": 124,
+    "failed": 0
+  },
+  "violations": [],
+  "failures": [
+    {
+      "id": "r3-holdout-files-108",
+      "family": "r3-holdout-files-1",
+      "category": "files",
+      "language": "structured",
+      "rankingLabel": "source-only",
+      "priority": "core",
+      "modes": [
+        "combined"
+      ],
+      "target": "./shipments/2t1dm66/2f37k6t.csv",
+      "query": "NOT ./shipments/2t1dm66/2f376kt.csv",
+      "negativeQuery": "./shipments/2t1dm66/2f376kt.csv",
+      "blockedIds": [
+        "r3-holdout-files-1"
+      ],
+      "protectedIds": [
+        "r3-holdout-files-1-neighbor",
+        "r3-holdout-files-1-other"
+      ],
+      "protectedLabel": "identifiable-under-one-edit-model",
+      "kind": "identity-exclusion",
+      "typo": "transposition",
+      "pack": "r3-holdout-large",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r3-background-8608",
+        "r3-background-1598",
+        "r3-background-3611",
+        "r3-background-2730",
+        "r3-background-16140",
+        "r3-background-450",
+        "r3-background-130",
+        "r3-background-7095",
+        "r3-background-11027",
+        "r3-background-7295",
+        "r3-background-8098",
+        "r3-background-3256"
+      ],
+      "returnedCount": 19998,
+      "topTieIds": [],
+      "topMatches": [
+        {
+          "id": "r3-background-8608",
+          "score": null
+        },
+        {
+          "id": "r3-background-1598",
+          "score": null
+        },
+        {
+          "id": "r3-background-3611",
+          "score": null
+        },
+        {
+          "id": "r3-background-2730",
+          "score": null
+        },
+        {
+          "id": "r3-background-16140",
+          "score": null
+        },
+        {
+          "id": "r3-background-450",
+          "score": null
+        },
+        {
+          "id": "r3-background-130",
+          "score": null
+        },
+        {
+          "id": "r3-background-7095",
+          "score": null
+        },
+        {
+          "id": "r3-background-11027",
+          "score": null
+        },
+        {
+          "id": "r3-background-7295",
+          "score": null
+        },
+        {
+          "id": "r3-background-8098",
+          "score": null
+        },
+        {
+          "id": "r3-background-3256",
+          "score": null
+        }
+      ],
+      "contractPass": true,
+      "literalPreserved": true,
+      "fullValueFirst": true
+    }
+  ],
+  "details": [
+    {
+      "id": "r3-holdout-large",
+      "cohort": "large",
+      "rows": 20000,
+      "cases": 216,
+      "preparationMs": 886.775533,
+      "elapsedMs": 7248.557618999999
+    }
+  ],
+  "elapsedMs": 8318.429257,
+  "caveats": [
+    "Synthetic conditional intent, not observed usage or universal relevance.",
+    "Priority classes and cost ratios are explicit engineering assumptions. Case frequency is not traffic prevalence.",
+    "Primary decision false-exclusion cost includes all authored protected outcomes, including ambiguous intent. Strict protected-retention gate additionally reports a predeclared one-edit-separated subset.",
+    "Complete core ranking labels include all known unit-one-edit alternatives in the authored small catalog; source-only ranking remains a separate diagnostic.",
+    "The vocabulary pools are small spelling probes, not representative language-wide tests.",
+    "Large runs replay selected queries and do not increase independent case count.",
+    "Timing during quality evaluation is incidental; use separately measured performance reports."
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "date": "2026-11-27T13:28:09.965Z",
+  "runtime": "v24.22.3",
+  "platform": "linux/x64",
+  "sourceHashes": {
+    "src/core.js": "4298143d2d4a0b1b02ac40e5fbaba35f495ee04fab039652cfafa78868576b21",
+    "src/vendor/nearfind.js": "188debb9f93c454b0909a1abe013d567277919290617b50f0460a0100efa607b",
+    "src/query.js": "89e057f787257ca899ad10a0f5b9e27d918b4fdd501946d4adc5112932952ee3",
+    "src/catalog.js": "d9f23d8b3b946187808dced19e3c06687b0a8910e3e6533ca1f0cefa3ba2592b",
+    "prebuilt/search.wasm": "b937662efa37a99067716118637ae5662fb5469681b84f984924e1ddfc3f7d2f"
+  },
+  "clock": "performance.now",
+  "memory": "WASM committed linear-memory bytes are high-water allocated pages; metadata separately records native payloads and retained typed arrays. JavaScript strings, Maps, object overhead and original records are not measured.",
+  "timing": "End-to-end synchronous API call including compile, eligibility, shared JS query preparation, native execution, final result copy/IDs; no rendered DOM and no result cache. Preparation includes normalization, index construction, module compilation/instantiation and catalog upload from preloaded WASM bytes; excludes network fetch. Descriptive query variation; no claim of statistical significance.",
+  "benchmarks": [
+    {
+      "layout": "mixed",
+      "size": 500,
+      "memory": "fast",
+      "queryCount": 60,
+      "rounds": 3,
+      "preparationMs": 101.11478400000001,
+      "memoryAfterPreparation": {
+        "wasmCommittedBytes": 2162688,
+        "retainedJsTypedArrayBytes": 275592,
+        "nearfindNativeBytes": 863978,
+        "unifiedDataBytes": 69252,
+        "queryWorkspaceBytes": 446,
+        "bridgeBufferBytes": 0,
+        "note": "WASM committed bytes are a high-water allocation, not live heap. Native and typed-array counters exclude JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation."
+      },
+      "metadata": {
+        "name": "Unified Rust/WASM",
+        "nearfindVersion": "0.5.2",
+        "strategy": "shared-prefix trie",
+        "preparationTimings": {
+          "fuzzyPreparationMs": 80.588786,
+          "sourceMs": 0,
+          "moduleCompileMs": 1.410316999999992,
+          "instantiateMs": 0.26855000000000473,
+          "catalogUploadMs": 11.762062999999984,
+          "totalMs": 94.32853699999998
+        },
+        "memory": {
+          "wasmCommittedBytes": 3801088,
+          "retainedJsTypedArrayBytes": 275592,
+          "nearfindNativeBytes": 1641466,
+          "unifiedDataBytes": 69252,
+          "queryWorkspaceBytes": 24766,
+          "bridgeBufferBytes": 108560,
+          "note": "WASM committed bytes are a high-water allocation, not live heap. Native and typed-array counters exclude JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation."
+        },
+        "fuzzyValues": 446,
+        "executionBoundary": "Shared JS syntax/Unicode/cost preparation; one native whole-query execution; one final result copy",
+        "noResultCap": true,
+        "version": "0.1.0",
+        "engine": "Rust/WASM",
+        "memoryMode": "fast",
+        "documents": 500,
+        "searchableValues": 500,
+        "layout": "mixed",
+        "preparationMs": 100.996621,
+        "documentPrepareMs": 6.132624000000021
+      },
+      "memoryBytes": 3801088,
+      "modes": [
+        {
+          "mode": "nearfind",
+          "samples": 180,
+          "meanMs": 1.3160558833333278,
+          "stdMs": 0.7754813491612561,
+          "medianMs": 1.2102800000000116,
+          "p95Ms": 2.441159999999968,
+          "minMs": 0.19628399999999147,
+          "maxMs": 4.59718799999996,
+          "plain": {
+            "samples": 90,
+            "meanMs": 0.9458025888888844,
+            "stdMs": 0.7450504717776105,
+            "medianMs": 0.7566289999999753,
+            "p95Ms": 2.1564109999999914,
+            "minMs": 0.19628399999999147,
+            "maxMs": 4.59718799999996
+          },
+          "advanced": {
+            "samples": 90,
+            "meanMs": 1.686309177777771,
+            "stdMs": 0.6141203459718415,
+            "medianMs": 1.6254409999999098,
+            "p95Ms": 2.500603999999953,
+            "minMs": 0.8077989999999886,
+            "maxMs": 4.092348000000015
+          },
+          "rustMeanMs": 0.9757584333333316,
+          "queryPrepareMeanMs": 0.3092720166666652,
+          "meanReturned": 0.5833333333333334
+        },
+        {
+          "mode": "logical",
+          "samples": 180,
+          "meanMs": 0.1280309055555569,
+          "stdMs": 0.15056026156459706,
+          "medianMs": 0.09078599999998005,
+          "p95Ms": 0.2873519999999985,
+          "minMs": 0.02641700000003766,
+          "maxMs": 1.7550970000000348,
+          "plain": {
+            "samples": 90,
+            "meanMs": 0.07110429999999988,
+            "stdMs": 0.04450858816646599,
+            "medianMs": 0.06682799999998679,
+            "p95Ms": 0.1355510000000777,
+            "minMs": 0.02641700000003766,
+            "maxMs": 0.3849819999999795
+          },
+          "advanced": {
+            "samples": 90,
+            "meanMs": 0.18495751111111391,
+            "stdMs": 0.19250031471810342,
+            "medianMs": 0.13615700000002562,
+            "p95Ms": 0.41760899999997037,
+            "minMs": 0.07581800000002659,
+            "maxMs": 1.7550970000000348
+          },
+          "rustMeanMs": 0.025140711111110173,
+          "queryPrepareMeanMs": 0.029370883333334378,
+          "meanReturned": 50.65
+        },
+        {
+          "mode": "combined",
+          "samples": 180,
+          "meanMs": 1.7503318833333332,
+          "stdMs": 1.2150041005841938,
+          "medianMs": 1.5551609999999982,
+          "p95Ms": 3.6077909999999633,
+          "minMs": 0.185196000000019,
+          "maxMs": 8.538716999999906,
+          "plain": {
+            "samples": 90,
+            "meanMs": 1.1244428444444432,
+            "stdMs": 1.0392898138843005,
+            "medianMs": 0.8727869999999598,
+            "p95Ms": 2.703139999999962,
+            "minMs": 0.185196000000019,
+            "maxMs": 8.538716999999906
+          },
+          "advanced": {
+            "samples": 90,
+            "meanMs": 2.376220922222223,
+            "stdMs": 1.0472135707140569,
+            "medianMs": 2.156714999999963,
+            "p95Ms": 4.289343999999915,
+            "minMs": 1.0213130000000206,
+            "maxMs": 7.146106999999972
+          },
+          "rustMeanMs": 1.3470397944444434,
+          "queryPrepareMeanMs": 0.34941286111111336,
+          "meanReturned": 51
+        }
+      ],
+      "baselines": {
+        "cohort": "First 30 ordinary-text queries only. These libraries do not implement the custom grammar or exact-field policy; this is a timing reference, not a feature-equivalent contest.",
+        "queries": 30,
+        "Fuse": {
+          "version": "7.5.0",
+          "preparationMs": 2.476097999999979,
+          "samples": 90,
+          "meanMs": 8.338828811111116,
+          "stdMs": 6.295880731545444,
+          "medianMs": 6.1142019999999775,
+          "p95Ms": 19.50138600000014,
+          "minMs": 1.5213489999998728,
+          "maxMs": 21.795112000000017
+        },
+        "MiniSearch": {
+          "version": "7.2.0",
+          "preparationMs": 6.954999999999927,
+          "samples": 90,
+          "meanMs": 0.3327518888888967,
+          "stdMs": 0.20455549497371128,
+          "medianMs": 0.27430600000002414,
+          "p95Ms": 0.705391999999847,
+          "minMs": 0.09451899999999114,
+          "maxMs": 1.2587220000000343
+        },
+        "measured": true
+      }
+    }
+  ]
+}

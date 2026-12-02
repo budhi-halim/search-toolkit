@@ -1,0 +1,6262 @@
+{
+  "version": 2,
+  "date": "2026-11-27T14:44:22.140Z",
+  "label": "candidate",
+  "split": "development",
+  "large": true,
+  "engineRoot": "/workspace/sites/unified-search-lab",
+  "sourceHashes": {
+    "src/core.js": "abcaaf06ba940ddd29947626d359b9e4e76f8fab6cb6c583285189720db1891b",
+    "src/vendor/nearfind.js": "6566c0a3e87467eb8f3d394df4203ef7f3dd067241199f630072491aaed4d992",
+    "src/query.js": "89e057f787257ca899ad10a0f5b9e27d918b4fdd501946d4adc5112932952ee3",
+    "src/index.js": "ff148622726c3879073816a611670850cfc8ba088bfa755918c90246029439ec",
+    "prebuilt/search.wasm": "5963f4f34c6d4a1eeb21b8038247f7d7ffe0affe00b998205f22c40e3fda3d7d"
+  },
+  "fixturePayloadHash": "ea424067781055a7643b3f81a03a6492a358803d5435b97e425f629e13fde995",
+  "extraOptions": {},
+  "provenance": {
+    "version": "2.0-frozen",
+    "cohorts": {
+      "contrasts": {
+        "packs": 64,
+        "families": 64,
+        "cases": 2710,
+        "ambiguities": 17
+      },
+      "identities": {
+        "packs": 6,
+        "families": 96,
+        "cases": 1241,
+        "ambiguities": 96
+      },
+      "reorders": {
+        "packs": 32,
+        "families": 32,
+        "cases": 672,
+        "ambiguities": 0
+      }
+    },
+    "totalCases": 4623,
+    "languages": [
+      "en",
+      "fr",
+      "id",
+      "es",
+      "pt",
+      "de",
+      "nl",
+      "sv",
+      "da",
+      "fi",
+      "pl",
+      "cs",
+      "ro",
+      "tr",
+      "vi",
+      "hu"
+    ],
+    "seeds": {
+      "development": 87149079,
+      "holdout": 112789715
+    },
+    "labels": "Authored source identities and independent literal substring rules; no score-derived labels.",
+    "catalogOrder": "Seeded shuffle before any engine output. Both members of a contrast pair are used as intended sources.",
+    "tieMetric": "Tie-aware top1 is the fraction of authored source IDs among the highest-scoring returned candidates, using1e-12score equality. Ordinary top1 is also shown. Neutral logical scores are treated as one unranked tie.",
+    "ordinaryFile": "fixtures-development.json.gz",
+    "ordinaryPayloadHash": "16209e895177e6046de1ef6cd716489a620393ce0727b9649b23ff9cc3d9bdb0",
+    "largeFile": "fixtures-large-development.json.gz",
+    "largePayloadHash": "ea424067781055a7643b3f81a03a6492a358803d5435b97e425f629e13fde995",
+    "large": {
+      "rows": 20000,
+      "cases": 267,
+      "families": 132,
+      "selection": "One uniform-substitution and one keyboard-neighbor negative family condition when present; three metadata-selected identity cases from six families per category; one transposition+reorder case per reorder family. Rows seeded-shuffled."
+    }
+  },
+  "runtime": "v24.22.3",
+  "summary": {
+    "combined": {
+      "cases": 267,
+      "families": 132,
+      "positiveQueries": 131,
+      "targetRecall": 0.9465648854961832,
+      "anyTargetRecall": 0.9770992366412213,
+      "top1": 0.3969465648854962,
+      "tieAwareTop1": 0.38473399608994946,
+      "topScoreTieFrequency": 0.732824427480916,
+      "mrr": 0.5454102893314836,
+      "absentQueries": 72,
+      "noAnswerRejection": 0.9722222222222222,
+      "exclusionQueries": 127,
+      "intendedExclusion": 0.7296587926509187,
+      "protectedQueries": 127,
+      "protectedRetention": 0.9212598425196851,
+      "meanReturned": 4794.902621722847,
+      "invalidQueries": 0
+    },
+    "nearfind": {
+      "cases": 108,
+      "families": 36,
+      "positiveQueries": 36,
+      "targetRecall": 0.9166666666666666,
+      "anyTargetRecall": 0.9166666666666666,
+      "top1": 0.9166666666666666,
+      "tieAwareTop1": 0.9027777777777778,
+      "topScoreTieFrequency": 0.027777777777777776,
+      "mrr": 0.9166666666666666,
+      "absentQueries": 72,
+      "noAnswerRejection": 0.9722222222222222,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "meanReturned": 0.3425925925925926,
+      "invalidQueries": 0
+    }
+  },
+  "byCohort": {
+    "large": {
+      "cases": 267,
+      "families": 132,
+      "positiveQueries": 131,
+      "targetRecall": 0.9465648854961832,
+      "anyTargetRecall": 0.9770992366412213,
+      "top1": 0.3969465648854962,
+      "tieAwareTop1": 0.38473399608994946,
+      "topScoreTieFrequency": 0.732824427480916,
+      "mrr": 0.5454102893314836,
+      "absentQueries": 72,
+      "noAnswerRejection": 0.9722222222222222,
+      "exclusionQueries": 127,
+      "intendedExclusion": 0.7296587926509187,
+      "protectedQueries": 127,
+      "protectedRetention": 0.9212598425196851,
+      "meanReturned": 4794.902621722847,
+      "invalidQueries": 0
+    }
+  },
+  "byCategory": {
+    "amounts": {
+      "cases": 18,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 0.6666666666666666,
+      "anyTargetRecall": 0.6666666666666666,
+      "top1": 0.6666666666666666,
+      "tieAwareTop1": 0.6666666666666666,
+      "topScoreTieFrequency": 0,
+      "mrr": 0.6666666666666666,
+      "absentQueries": 12,
+      "noAnswerRejection": 0.9166666666666666,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "meanReturned": 0.3333333333333333,
+      "invalidQueries": 0
+    },
+    "emails": {
+      "cases": 18,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "tieAwareTop1": 1,
+      "topScoreTieFrequency": 0,
+      "mrr": 1,
+      "absentQueries": 12,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "meanReturned": 0.3333333333333333,
+      "invalidQueries": 0
+    },
+    "files": {
+      "cases": 18,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "tieAwareTop1": 0.9166666666666666,
+      "topScoreTieFrequency": 0.16666666666666666,
+      "mrr": 1,
+      "absentQueries": 12,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "meanReturned": 0.3888888888888889,
+      "invalidQueries": 0
+    },
+    "phones": {
+      "cases": 18,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 0.8333333333333334,
+      "anyTargetRecall": 0.8333333333333334,
+      "top1": 0.8333333333333334,
+      "tieAwareTop1": 0.8333333333333334,
+      "topScoreTieFrequency": 0,
+      "mrr": 0.8333333333333334,
+      "absentQueries": 12,
+      "noAnswerRejection": 0.9166666666666666,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "meanReturned": 0.3333333333333333,
+      "invalidQueries": 0
+    },
+    "references": {
+      "cases": 18,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "tieAwareTop1": 1,
+      "topScoreTieFrequency": 0,
+      "mrr": 1,
+      "absentQueries": 12,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "meanReturned": 0.3333333333333333,
+      "invalidQueries": 0
+    },
+    "reordered-text": {
+      "cases": 32,
+      "families": 32,
+      "positiveQueries": 32,
+      "targetRecall": 0.953125,
+      "anyTargetRecall": 1,
+      "top1": 0.28125,
+      "tieAwareTop1": 0.33333333333333337,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.578125,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "meanReturned": 4.03125,
+      "invalidQueries": 0
+    },
+    "short-contrasts": {
+      "cases": 127,
+      "families": 64,
+      "positiveQueries": 63,
+      "targetRecall": 0.9603174603174603,
+      "anyTargetRecall": 1,
+      "top1": 0.15873015873015872,
+      "tieAwareTop1": 0.11481725112883545,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.31664679210197416,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 127,
+      "intendedExclusion": 0.7296587926509187,
+      "protectedQueries": 127,
+      "protectedRetention": 0.9212598425196851,
+      "meanReturned": 10079.314960629921,
+      "invalidQueries": 0
+    },
+    "urls": {
+      "cases": 18,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 1,
+      "tieAwareTop1": 1,
+      "topScoreTieFrequency": 0,
+      "mrr": 1,
+      "absentQueries": 12,
+      "noAnswerRejection": 1,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "meanReturned": 0.3333333333333333,
+      "invalidQueries": 0
+    }
+  },
+  "byKind": {
+    "declared-no-answer": {
+      "cases": 72,
+      "families": 36,
+      "positiveQueries": 0,
+      "targetRecall": null,
+      "anyTargetRecall": null,
+      "top1": null,
+      "tieAwareTop1": null,
+      "topScoreTieFrequency": null,
+      "mrr": null,
+      "absentQueries": 72,
+      "noAnswerRejection": 0.9722222222222222,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "meanReturned": 0.027777777777777776,
+      "invalidQueries": 0
+    },
+    "reorder-plus-error": {
+      "cases": 32,
+      "families": 32,
+      "positiveQueries": 32,
+      "targetRecall": 0.953125,
+      "anyTargetRecall": 1,
+      "top1": 0.28125,
+      "tieAwareTop1": 0.33333333333333337,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.578125,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "meanReturned": 4.03125,
+      "invalidQueries": 0
+    },
+    "short-negative": {
+      "cases": 64,
+      "families": 64,
+      "positiveQueries": 0,
+      "targetRecall": null,
+      "anyTargetRecall": null,
+      "top1": null,
+      "tieAwareTop1": null,
+      "topScoreTieFrequency": null,
+      "mrr": null,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 64,
+      "intendedExclusion": 0.7395833333333333,
+      "protectedQueries": 64,
+      "protectedRetention": 0.90625,
+      "meanReturned": 19968.140625,
+      "invalidQueries": 0
+    },
+    "short-positive-with-exclusion": {
+      "cases": 63,
+      "families": 63,
+      "positiveQueries": 63,
+      "targetRecall": 0.9603174603174603,
+      "anyTargetRecall": 1,
+      "top1": 0.15873015873015872,
+      "tieAwareTop1": 0.11481725112883545,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.31664679210197416,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 63,
+      "intendedExclusion": 0.7195767195767195,
+      "protectedQueries": 63,
+      "protectedRetention": 0.9365079365079365,
+      "meanReturned": 33.523809523809526,
+      "invalidQueries": 0
+    },
+    "structured-positive": {
+      "cases": 36,
+      "families": 36,
+      "positiveQueries": 36,
+      "targetRecall": 0.9166666666666666,
+      "anyTargetRecall": 0.9166666666666666,
+      "top1": 0.9166666666666666,
+      "tieAwareTop1": 0.9027777777777778,
+      "topScoreTieFrequency": 0.027777777777777776,
+      "mrr": 0.9166666666666666,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "meanReturned": 0.9722222222222222,
+      "invalidQueries": 0
+    }
+  },
+  "byTypo": {
+    "absent-value": {
+      "cases": 72,
+      "families": 36,
+      "positiveQueries": 0,
+      "targetRecall": null,
+      "anyTargetRecall": null,
+      "top1": null,
+      "tieAwareTop1": null,
+      "topScoreTieFrequency": null,
+      "mrr": null,
+      "absentQueries": 72,
+      "noAnswerRejection": 0.9722222222222222,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "meanReturned": 0.027777777777777776,
+      "invalidQueries": 0
+    },
+    "keyboard-neighbor": {
+      "cases": 1,
+      "families": 1,
+      "positiveQueries": 0,
+      "targetRecall": null,
+      "anyTargetRecall": null,
+      "top1": null,
+      "tieAwareTop1": null,
+      "topScoreTieFrequency": null,
+      "mrr": null,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 1,
+      "intendedExclusion": 1,
+      "protectedQueries": 1,
+      "protectedRetention": 1,
+      "meanReturned": 19893,
+      "invalidQueries": 0
+    },
+    "reorder-plus-transposition": {
+      "cases": 32,
+      "families": 32,
+      "positiveQueries": 32,
+      "targetRecall": 0.953125,
+      "anyTargetRecall": 1,
+      "top1": 0.28125,
+      "tieAwareTop1": 0.33333333333333337,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.578125,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "meanReturned": 4.03125,
+      "invalidQueries": 0
+    },
+    "substitution": {
+      "cases": 126,
+      "families": 64,
+      "positiveQueries": 63,
+      "targetRecall": 0.9603174603174603,
+      "anyTargetRecall": 1,
+      "top1": 0.15873015873015872,
+      "tieAwareTop1": 0.11481725112883545,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.31664679210197416,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 126,
+      "intendedExclusion": 0.7275132275132276,
+      "protectedQueries": 126,
+      "protectedRetention": 0.9206349206349206,
+      "meanReturned": 10001.42857142857,
+      "invalidQueries": 0
+    },
+    "three-edits": {
+      "cases": 36,
+      "families": 36,
+      "positiveQueries": 36,
+      "targetRecall": 0.9166666666666666,
+      "anyTargetRecall": 0.9166666666666666,
+      "top1": 0.9166666666666666,
+      "tieAwareTop1": 0.9027777777777778,
+      "topScoreTieFrequency": 0.027777777777777776,
+      "mrr": 0.9166666666666666,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "meanReturned": 0.9722222222222222,
+      "invalidQueries": 0
+    }
+  },
+  "byLanguage": {
+    "cs": {
+      "cases": 10,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 0,
+      "tieAwareTop1": 0.1914983164983165,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.321031746031746,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 8,
+      "intendedExclusion": 0.75,
+      "protectedQueries": 8,
+      "protectedRetention": 1,
+      "meanReturned": 8012.3,
+      "invalidQueries": 0
+    },
+    "da": {
+      "cases": 9,
+      "families": 6,
+      "positiveQueries": 5,
+      "targetRecall": 0.8,
+      "anyTargetRecall": 1,
+      "top1": 0.2,
+      "tieAwareTop1": 0.19431818181818178,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.4450980392156863,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 7,
+      "intendedExclusion": 0.7619047619047619,
+      "protectedQueries": 7,
+      "protectedRetention": 0.8571428571428571,
+      "meanReturned": 8899.222222222223,
+      "invalidQueries": 0
+    },
+    "de": {
+      "cases": 10,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 0.3333333333333333,
+      "tieAwareTop1": 0.19318181818181815,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.4394078144078144,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 8,
+      "intendedExclusion": 1,
+      "protectedQueries": 8,
+      "protectedRetention": 0.875,
+      "meanReturned": 8011.2,
+      "invalidQueries": 0
+    },
+    "en": {
+      "cases": 10,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 0.16666666666666666,
+      "tieAwareTop1": 0.17696476964769647,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.3419312169312169,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 8,
+      "intendedExclusion": 1,
+      "protectedQueries": 8,
+      "protectedRetention": 0.875,
+      "meanReturned": 8014.9,
+      "invalidQueries": 0
+    },
+    "es": {
+      "cases": 10,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 0.16666666666666666,
+      "tieAwareTop1": 0.19318181818181815,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.47222222222222227,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 8,
+      "intendedExclusion": 0.875,
+      "protectedQueries": 8,
+      "protectedRetention": 1,
+      "meanReturned": 8010.7,
+      "invalidQueries": 0
+    },
+    "fi": {
+      "cases": 10,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 0.9166666666666666,
+      "anyTargetRecall": 1,
+      "top1": 0.16666666666666666,
+      "tieAwareTop1": 0.17973416965352448,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.3623737373737374,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 8,
+      "intendedExclusion": 0.75,
+      "protectedQueries": 8,
+      "protectedRetention": 0.75,
+      "meanReturned": 7947.4,
+      "invalidQueries": 0
+    },
+    "fr": {
+      "cases": 10,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 0.16666666666666666,
+      "tieAwareTop1": 0.19318181818181815,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.32879273504273504,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 8,
+      "intendedExclusion": 1,
+      "protectedQueries": 8,
+      "protectedRetention": 1,
+      "meanReturned": 8012,
+      "invalidQueries": 0
+    },
+    "hu": {
+      "cases": 10,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 0.3333333333333333,
+      "tieAwareTop1": 0.18518518518518515,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.42229437229437233,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 8,
+      "intendedExclusion": 0.125,
+      "protectedQueries": 8,
+      "protectedRetention": 1,
+      "meanReturned": 8014.3,
+      "invalidQueries": 0
+    },
+    "id": {
+      "cases": 10,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 0.8333333333333334,
+      "anyTargetRecall": 1,
+      "top1": 0.16666666666666666,
+      "tieAwareTop1": 0.17857142857142858,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.4138888888888889,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 8,
+      "intendedExclusion": 0.875,
+      "protectedQueries": 8,
+      "protectedRetention": 0.75,
+      "meanReturned": 7983.6,
+      "invalidQueries": 0
+    },
+    "nl": {
+      "cases": 10,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 0,
+      "tieAwareTop1": 0.19318181818181815,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.3013888888888889,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 8,
+      "intendedExclusion": 1,
+      "protectedQueries": 8,
+      "protectedRetention": 0.875,
+      "meanReturned": 8011.4,
+      "invalidQueries": 0
+    },
+    "pl": {
+      "cases": 10,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 0,
+      "tieAwareTop1": 0.18918350168350165,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.2002801120448179,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 8,
+      "intendedExclusion": 0.75,
+      "protectedQueries": 8,
+      "protectedRetention": 1,
+      "meanReturned": 8010.9,
+      "invalidQueries": 0
+    },
+    "pt": {
+      "cases": 10,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 0.9166666666666666,
+      "anyTargetRecall": 1,
+      "top1": 0.16666666666666666,
+      "tieAwareTop1": 0.18373248615184098,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.4293650793650794,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 8,
+      "intendedExclusion": 1,
+      "protectedQueries": 8,
+      "protectedRetention": 0.875,
+      "meanReturned": 8011.4,
+      "invalidQueries": 0
+    },
+    "ro": {
+      "cases": 10,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 0,
+      "tieAwareTop1": 0.19733164983164983,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.3333333333333333,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 8,
+      "intendedExclusion": 0.75,
+      "protectedQueries": 8,
+      "protectedRetention": 1,
+      "meanReturned": 7985.5,
+      "invalidQueries": 0
+    },
+    "structured": {
+      "cases": 108,
+      "families": 36,
+      "positiveQueries": 36,
+      "targetRecall": 0.9166666666666666,
+      "anyTargetRecall": 0.9166666666666666,
+      "top1": 0.9166666666666666,
+      "tieAwareTop1": 0.9027777777777778,
+      "topScoreTieFrequency": 0.027777777777777776,
+      "mrr": 0.9166666666666666,
+      "absentQueries": 72,
+      "noAnswerRejection": 0.9722222222222222,
+      "exclusionQueries": 0,
+      "intendedExclusion": null,
+      "protectedQueries": 0,
+      "protectedRetention": null,
+      "meanReturned": 0.3425925925925926,
+      "invalidQueries": 0
+    },
+    "sv": {
+      "cases": 10,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 0.5,
+      "tieAwareTop1": 0.1898148148148148,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.6137566137566138,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 8,
+      "intendedExclusion": 0.5416666666666666,
+      "protectedQueries": 8,
+      "protectedRetention": 0.875,
+      "meanReturned": 8011.7,
+      "invalidQueries": 0
+    },
+    "tr": {
+      "cases": 10,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 1,
+      "anyTargetRecall": 1,
+      "top1": 0.5,
+      "tieAwareTop1": 0.1914983164983165,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.5555555555555555,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 8,
+      "intendedExclusion": 0.5,
+      "protectedQueries": 8,
+      "protectedRetention": 1,
+      "meanReturned": 7992.5,
+      "invalidQueries": 0
+    },
+    "vi": {
+      "cases": 10,
+      "families": 6,
+      "positiveQueries": 6,
+      "targetRecall": 0.8333333333333334,
+      "anyTargetRecall": 1,
+      "top1": 0.3333333333333333,
+      "tieAwareTop1": 0.18518518518518515,
+      "topScoreTieFrequency": 1,
+      "mrr": 0.5015873015873016,
+      "absentQueries": 0,
+      "noAnswerRejection": null,
+      "exclusionQueries": 8,
+      "intendedExclusion": 0,
+      "protectedQueries": 8,
+      "protectedRetention": 1,
+      "meanReturned": 7981.1,
+      "invalidQueries": 0
+    }
+  },
+  "plainParity": {
+    "count": 108,
+    "failed": 0
+  },
+  "ambiguity": {
+    "total": 0,
+    "sampled": 0,
+    "examples": []
+  },
+  "failures": [
+    {
+      "family": "r2-development-contrast-en-0",
+      "language": "en",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "cable",
+      "mutated": "jable",
+      "sourceIds": [
+        "r2-development-contrast-en-0-a0",
+        "r2-development-contrast-en-0-a1",
+        "r2-development-contrast-en-0-both"
+      ],
+      "id": "r2-development-contrast-en-0-0-substitution-negative",
+      "query": "NOT jable",
+      "negativeQuery": "jable",
+      "blockedIds": [
+        "r2-development-contrast-en-0-a0",
+        "r2-development-contrast-en-0-a1",
+        "r2-development-contrast-en-0-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-en-0-b0",
+        "r2-development-contrast-en-0-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000045:address",
+        "row-001113:url",
+        "row-000368:code",
+        "row-000940:note",
+        "row-000041:email",
+        "row-000831:url",
+        "row-000212:organization",
+        "row-000639:phone",
+        "row-000066:name",
+        "row-001058:organization",
+        "r2-development-emails-3-neighbor",
+        "row-001359:url"
+      ],
+      "returnedCount": 19991,
+      "topMatches": [
+        {
+          "id": "row-000045:address",
+          "score": null
+        },
+        {
+          "id": "row-001113:url",
+          "score": null
+        },
+        {
+          "id": "row-000368:code",
+          "score": null
+        },
+        {
+          "id": "row-000940:note",
+          "score": null
+        },
+        {
+          "id": "row-000041:email",
+          "score": null
+        },
+        {
+          "id": "row-000831:url",
+          "score": null
+        },
+        {
+          "id": "row-000212:organization",
+          "score": null
+        },
+        {
+          "id": "row-000639:phone",
+          "score": null
+        },
+        {
+          "id": "row-000066:name",
+          "score": null
+        },
+        {
+          "id": "row-001058:organization",
+          "score": null
+        },
+        {
+          "id": "r2-development-emails-3-neighbor",
+          "score": null
+        },
+        {
+          "id": "row-001359:url",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-development-contrast-id-0",
+      "language": "id",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "batu",
+      "mutated": "baou",
+      "sourceIds": [
+        "r2-development-contrast-id-0-a0",
+        "r2-development-contrast-id-0-a1",
+        "r2-development-contrast-id-0-both"
+      ],
+      "id": "r2-development-contrast-id-0-0-substitution-negative",
+      "query": "NOT baou",
+      "negativeQuery": "baou",
+      "blockedIds": [
+        "r2-development-contrast-id-0-a0",
+        "r2-development-contrast-id-0-a1",
+        "r2-development-contrast-id-0-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-id-0-b0",
+        "r2-development-contrast-id-0-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000045:address",
+        "row-001113:url",
+        "row-000368:code",
+        "row-000940:note",
+        "row-000041:email",
+        "row-000831:url",
+        "row-000212:organization",
+        "row-000639:phone",
+        "row-000066:name",
+        "row-001058:organization",
+        "r2-development-emails-3-neighbor",
+        "row-001359:url"
+      ],
+      "returnedCount": 19988,
+      "topMatches": [
+        {
+          "id": "row-000045:address",
+          "score": null
+        },
+        {
+          "id": "row-001113:url",
+          "score": null
+        },
+        {
+          "id": "row-000368:code",
+          "score": null
+        },
+        {
+          "id": "row-000940:note",
+          "score": null
+        },
+        {
+          "id": "row-000041:email",
+          "score": null
+        },
+        {
+          "id": "row-000831:url",
+          "score": null
+        },
+        {
+          "id": "row-000212:organization",
+          "score": null
+        },
+        {
+          "id": "row-000639:phone",
+          "score": null
+        },
+        {
+          "id": "row-000066:name",
+          "score": null
+        },
+        {
+          "id": "row-001058:organization",
+          "score": null
+        },
+        {
+          "id": "r2-development-emails-3-neighbor",
+          "score": null
+        },
+        {
+          "id": "row-001359:url",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-development-contrast-id-1",
+      "language": "id",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "bulu",
+      "mutated": "buau",
+      "sourceIds": [
+        "r2-development-contrast-id-1-b0",
+        "r2-development-contrast-id-1-b1",
+        "r2-development-contrast-id-1-both"
+      ],
+      "id": "r2-development-contrast-id-1-1-substitution-negative",
+      "query": "barang NOT buau",
+      "negativeQuery": "buau",
+      "expectedIds": [
+        "r2-development-contrast-id-1-a0",
+        "r2-development-contrast-id-1-a1",
+        "r2-development-contrast-id-1-context",
+        "r2-development-contrast-id-1-symbol"
+      ],
+      "blockedIds": [
+        "r2-development-contrast-id-1-b0",
+        "r2-development-contrast-id-1-b1",
+        "r2-development-contrast-id-1-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-id-1-a0",
+        "r2-development-contrast-id-1-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-development-contrast-id-0-a1",
+        "r2-development-contrast-id-0-b1",
+        "r2-development-contrast-id-2-symbol",
+        "r2-development-reorder-18-scaffold",
+        "r2-development-contrast-id-1-context",
+        "r2-development-contrast-id-0-context",
+        "r2-development-contrast-id-2-b0",
+        "r2-development-reorder-2-scaffold",
+        "r2-development-contrast-id-3-context",
+        "r2-development-contrast-id-2-a0",
+        "r2-development-contrast-id-2-context",
+        "r2-development-contrast-id-2-b1"
+      ],
+      "returnedCount": 28,
+      "topMatches": [
+        {
+          "id": "r2-development-contrast-id-0-a1",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-development-contrast-id-0-b1",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-development-contrast-id-2-symbol",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-development-reorder-18-scaffold",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-development-contrast-id-1-context",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-development-contrast-id-0-context",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-development-contrast-id-2-b0",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-development-reorder-2-scaffold",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-development-contrast-id-3-context",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-development-contrast-id-2-a0",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-development-contrast-id-2-context",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-development-contrast-id-2-b1",
+          "score": 0.958390465520947
+        }
+      ],
+      "topScore": 0.958390465520947,
+      "topTieIds": [
+        "r2-development-contrast-id-0-a1",
+        "r2-development-contrast-id-0-b1",
+        "r2-development-contrast-id-2-symbol",
+        "r2-development-reorder-18-scaffold",
+        "r2-development-contrast-id-1-context",
+        "r2-development-contrast-id-0-context",
+        "r2-development-contrast-id-2-b0",
+        "r2-development-reorder-2-scaffold",
+        "r2-development-contrast-id-3-context",
+        "r2-development-contrast-id-2-a0",
+        "r2-development-contrast-id-2-context",
+        "r2-development-contrast-id-2-b1",
+        "r2-development-contrast-id-2-both",
+        "r2-development-reorder-2-near",
+        "r2-development-contrast-id-3-b1",
+        "r2-development-reorder-2-target",
+        "r2-development-contrast-id-3-a1",
+        "r2-development-contrast-id-2-a1",
+        "r2-development-contrast-id-3-b0",
+        "r2-development-contrast-id-0-symbol",
+        "r2-development-contrast-id-3-a0",
+        "r2-development-contrast-id-0-b0",
+        "r2-development-contrast-id-3-both",
+        "r2-development-contrast-id-1-symbol",
+        "r2-development-contrast-id-0-a0",
+        "r2-development-reorder-2-multi",
+        "r2-development-contrast-id-0-both",
+        "r2-development-contrast-id-3-symbol"
+      ]
+    },
+    {
+      "family": "r2-development-contrast-id-3",
+      "language": "id",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "kaca",
+      "mutated": "kacl",
+      "sourceIds": [
+        "r2-development-contrast-id-3-a0",
+        "r2-development-contrast-id-3-a1",
+        "r2-development-contrast-id-3-both"
+      ],
+      "id": "r2-development-contrast-id-3-0-substitution-negative",
+      "query": "NOT kacl",
+      "negativeQuery": "kacl",
+      "blockedIds": [
+        "r2-development-contrast-id-3-a0",
+        "r2-development-contrast-id-3-a1",
+        "r2-development-contrast-id-3-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-id-3-b0",
+        "r2-development-contrast-id-3-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000045:address",
+        "row-001113:url",
+        "row-000368:code",
+        "row-000940:note",
+        "row-000041:email",
+        "row-000831:url",
+        "row-000212:organization",
+        "row-000639:phone",
+        "row-000066:name",
+        "row-001058:organization",
+        "r2-development-emails-3-neighbor",
+        "row-001359:url"
+      ],
+      "returnedCount": 19997,
+      "topMatches": [
+        {
+          "id": "row-000045:address",
+          "score": null
+        },
+        {
+          "id": "row-001113:url",
+          "score": null
+        },
+        {
+          "id": "row-000368:code",
+          "score": null
+        },
+        {
+          "id": "row-000940:note",
+          "score": null
+        },
+        {
+          "id": "row-000041:email",
+          "score": null
+        },
+        {
+          "id": "row-000831:url",
+          "score": null
+        },
+        {
+          "id": "row-000212:organization",
+          "score": null
+        },
+        {
+          "id": "row-000639:phone",
+          "score": null
+        },
+        {
+          "id": "row-000066:name",
+          "score": null
+        },
+        {
+          "id": "row-001058:organization",
+          "score": null
+        },
+        {
+          "id": "r2-development-emails-3-neighbor",
+          "score": null
+        },
+        {
+          "id": "row-001359:url",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-development-contrast-es-0",
+      "language": "es",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "casa",
+      "mutated": "kasa",
+      "sourceIds": [
+        "r2-development-contrast-es-0-a0",
+        "r2-development-contrast-es-0-a1",
+        "r2-development-contrast-es-0-both"
+      ],
+      "id": "r2-development-contrast-es-0-0-substitution-negative",
+      "query": "NOT kasa",
+      "negativeQuery": "kasa",
+      "blockedIds": [
+        "r2-development-contrast-es-0-a0",
+        "r2-development-contrast-es-0-a1",
+        "r2-development-contrast-es-0-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-es-0-b0",
+        "r2-development-contrast-es-0-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000045:address",
+        "row-001113:url",
+        "row-000368:code",
+        "row-000940:note",
+        "row-000041:email",
+        "row-000831:url",
+        "row-000212:organization",
+        "row-000639:phone",
+        "row-000066:name",
+        "row-001058:organization",
+        "r2-development-emails-3-neighbor",
+        "row-001359:url"
+      ],
+      "returnedCount": 19994,
+      "topMatches": [
+        {
+          "id": "row-000045:address",
+          "score": null
+        },
+        {
+          "id": "row-001113:url",
+          "score": null
+        },
+        {
+          "id": "row-000368:code",
+          "score": null
+        },
+        {
+          "id": "row-000940:note",
+          "score": null
+        },
+        {
+          "id": "row-000041:email",
+          "score": null
+        },
+        {
+          "id": "row-000831:url",
+          "score": null
+        },
+        {
+          "id": "row-000212:organization",
+          "score": null
+        },
+        {
+          "id": "row-000639:phone",
+          "score": null
+        },
+        {
+          "id": "row-000066:name",
+          "score": null
+        },
+        {
+          "id": "row-001058:organization",
+          "score": null
+        },
+        {
+          "id": "r2-development-emails-3-neighbor",
+          "score": null
+        },
+        {
+          "id": "row-001359:url",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-development-contrast-pt-3",
+      "language": "pt",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "prazo",
+      "mutated": "praio",
+      "sourceIds": [
+        "r2-development-contrast-pt-3-b0",
+        "r2-development-contrast-pt-3-b1",
+        "r2-development-contrast-pt-3-both"
+      ],
+      "id": "r2-development-contrast-pt-3-1-substitution-negative",
+      "query": "produto NOT praio",
+      "negativeQuery": "praio",
+      "expectedIds": [
+        "r2-development-contrast-pt-3-a0",
+        "r2-development-contrast-pt-3-a1",
+        "r2-development-contrast-pt-3-context",
+        "r2-development-contrast-pt-3-symbol"
+      ],
+      "blockedIds": [
+        "r2-development-contrast-pt-3-b0",
+        "r2-development-contrast-pt-3-b1",
+        "r2-development-contrast-pt-3-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-pt-3-a0",
+        "r2-development-contrast-pt-3-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-development-contrast-pt-0-a1",
+        "r2-development-contrast-pt-3-context",
+        "r2-development-contrast-pt-2-b0",
+        "r2-development-contrast-pt-0-context",
+        "r2-development-contrast-pt-0-b1",
+        "r2-development-contrast-pt-2-context",
+        "r2-development-contrast-pt-1-symbol",
+        "r2-development-reorder-20-scaffold",
+        "r2-development-reorder-4-multi",
+        "r2-development-contrast-pt-0-both",
+        "r2-development-contrast-pt-2-both",
+        "r2-development-contrast-pt-1-b1"
+      ],
+      "returnedCount": 31,
+      "topMatches": [
+        {
+          "id": "r2-development-contrast-pt-0-a1",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-pt-3-context",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-pt-2-b0",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-pt-0-context",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-pt-0-b1",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-pt-2-context",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-pt-1-symbol",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-reorder-20-scaffold",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-reorder-4-multi",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-pt-0-both",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-pt-2-both",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-pt-1-b1",
+          "score": 0.9642269647912478
+        }
+      ],
+      "topScore": 0.9642269647912478,
+      "topTieIds": [
+        "r2-development-contrast-pt-0-a1",
+        "r2-development-contrast-pt-3-context",
+        "r2-development-contrast-pt-2-b0",
+        "r2-development-contrast-pt-0-context",
+        "r2-development-contrast-pt-0-b1",
+        "r2-development-contrast-pt-2-context",
+        "r2-development-contrast-pt-1-symbol",
+        "r2-development-reorder-20-scaffold",
+        "r2-development-reorder-4-multi",
+        "r2-development-contrast-pt-0-both",
+        "r2-development-contrast-pt-2-both",
+        "r2-development-contrast-pt-1-b1",
+        "r2-development-contrast-pt-0-b0",
+        "r2-development-contrast-pt-2-a1",
+        "r2-development-reorder-20-multi",
+        "r2-development-reorder-4-target",
+        "r2-development-contrast-pt-1-b0",
+        "r2-development-contrast-pt-0-a0",
+        "r2-development-reorder-4-near",
+        "r2-development-contrast-pt-1-both",
+        "r2-development-contrast-pt-1-a0",
+        "r2-development-contrast-pt-1-a1",
+        "r2-development-reorder-4-scaffold",
+        "r2-development-reorder-20-target",
+        "r2-development-reorder-20-near",
+        "r2-development-contrast-pt-1-context",
+        "r2-development-contrast-pt-2-b1",
+        "r2-development-contrast-pt-3-symbol",
+        "r2-development-contrast-pt-0-symbol",
+        "r2-development-contrast-pt-2-symbol",
+        "r2-development-contrast-pt-2-a0"
+      ]
+    },
+    {
+      "family": "r2-development-contrast-de-3",
+      "language": "de",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "Topf",
+      "mutated": "Copf",
+      "sourceIds": [
+        "r2-development-contrast-de-3-a0",
+        "r2-development-contrast-de-3-a1",
+        "r2-development-contrast-de-3-both"
+      ],
+      "id": "r2-development-contrast-de-3-0-substitution-negative",
+      "query": "NOT Copf",
+      "negativeQuery": "Copf",
+      "blockedIds": [
+        "r2-development-contrast-de-3-a0",
+        "r2-development-contrast-de-3-a1",
+        "r2-development-contrast-de-3-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-de-3-b0",
+        "r2-development-contrast-de-3-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000045:address",
+        "row-001113:url",
+        "row-000368:code",
+        "row-000940:note",
+        "row-000041:email",
+        "row-000831:url",
+        "row-000212:organization",
+        "row-000639:phone",
+        "row-000066:name",
+        "row-001058:organization",
+        "r2-development-emails-3-neighbor",
+        "row-001359:url"
+      ],
+      "returnedCount": 19995,
+      "topMatches": [
+        {
+          "id": "row-000045:address",
+          "score": null
+        },
+        {
+          "id": "row-001113:url",
+          "score": null
+        },
+        {
+          "id": "row-000368:code",
+          "score": null
+        },
+        {
+          "id": "row-000940:note",
+          "score": null
+        },
+        {
+          "id": "row-000041:email",
+          "score": null
+        },
+        {
+          "id": "row-000831:url",
+          "score": null
+        },
+        {
+          "id": "row-000212:organization",
+          "score": null
+        },
+        {
+          "id": "row-000639:phone",
+          "score": null
+        },
+        {
+          "id": "row-000066:name",
+          "score": null
+        },
+        {
+          "id": "row-001058:organization",
+          "score": null
+        },
+        {
+          "id": "r2-development-emails-3-neighbor",
+          "score": null
+        },
+        {
+          "id": "row-001359:url",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-development-contrast-nl-1",
+      "language": "nl",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "draad",
+      "mutated": "yraad",
+      "sourceIds": [
+        "r2-development-contrast-nl-1-a0",
+        "r2-development-contrast-nl-1-a1",
+        "r2-development-contrast-nl-1-both"
+      ],
+      "id": "r2-development-contrast-nl-1-0-substitution-negative",
+      "query": "NOT yraad",
+      "negativeQuery": "yraad",
+      "blockedIds": [
+        "r2-development-contrast-nl-1-a0",
+        "r2-development-contrast-nl-1-a1",
+        "r2-development-contrast-nl-1-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-nl-1-b0",
+        "r2-development-contrast-nl-1-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000045:address",
+        "row-001113:url",
+        "row-000368:code",
+        "row-000940:note",
+        "row-000041:email",
+        "row-000831:url",
+        "row-000212:organization",
+        "row-000639:phone",
+        "row-000066:name",
+        "row-001058:organization",
+        "r2-development-emails-3-neighbor",
+        "row-001359:url"
+      ],
+      "returnedCount": 19991,
+      "topMatches": [
+        {
+          "id": "row-000045:address",
+          "score": null
+        },
+        {
+          "id": "row-001113:url",
+          "score": null
+        },
+        {
+          "id": "row-000368:code",
+          "score": null
+        },
+        {
+          "id": "row-000940:note",
+          "score": null
+        },
+        {
+          "id": "row-000041:email",
+          "score": null
+        },
+        {
+          "id": "row-000831:url",
+          "score": null
+        },
+        {
+          "id": "row-000212:organization",
+          "score": null
+        },
+        {
+          "id": "row-000639:phone",
+          "score": null
+        },
+        {
+          "id": "row-000066:name",
+          "score": null
+        },
+        {
+          "id": "row-001058:organization",
+          "score": null
+        },
+        {
+          "id": "r2-development-emails-3-neighbor",
+          "score": null
+        },
+        {
+          "id": "row-001359:url",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-development-contrast-sv-2",
+      "language": "sv",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "stol",
+      "mutated": "szol",
+      "sourceIds": [
+        "r2-development-contrast-sv-2-a0",
+        "r2-development-contrast-sv-2-a1",
+        "r2-development-contrast-sv-2-both"
+      ],
+      "id": "r2-development-contrast-sv-2-0-substitution-negative",
+      "query": "NOT szol",
+      "negativeQuery": "szol",
+      "blockedIds": [
+        "r2-development-contrast-sv-2-a0",
+        "r2-development-contrast-sv-2-a1",
+        "r2-development-contrast-sv-2-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-sv-2-b0",
+        "r2-development-contrast-sv-2-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000045:address",
+        "row-001113:url",
+        "row-000368:code",
+        "row-000940:note",
+        "row-000041:email",
+        "row-000831:url",
+        "row-000212:organization",
+        "row-000639:phone",
+        "row-000066:name",
+        "row-001058:organization",
+        "r2-development-emails-3-neighbor",
+        "row-001359:url"
+      ],
+      "returnedCount": 19993,
+      "topMatches": [
+        {
+          "id": "row-000045:address",
+          "score": null
+        },
+        {
+          "id": "row-001113:url",
+          "score": null
+        },
+        {
+          "id": "row-000368:code",
+          "score": null
+        },
+        {
+          "id": "row-000940:note",
+          "score": null
+        },
+        {
+          "id": "row-000041:email",
+          "score": null
+        },
+        {
+          "id": "row-000831:url",
+          "score": null
+        },
+        {
+          "id": "row-000212:organization",
+          "score": null
+        },
+        {
+          "id": "row-000639:phone",
+          "score": null
+        },
+        {
+          "id": "row-000066:name",
+          "score": null
+        },
+        {
+          "id": "row-001058:organization",
+          "score": null
+        },
+        {
+          "id": "r2-development-emails-3-neighbor",
+          "score": null
+        },
+        {
+          "id": "row-001359:url",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-development-contrast-sv-2",
+      "language": "sv",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "sol",
+      "mutated": "sog",
+      "sourceIds": [
+        "r2-development-contrast-sv-2-b0",
+        "r2-development-contrast-sv-2-b1",
+        "r2-development-contrast-sv-2-both"
+      ],
+      "id": "r2-development-contrast-sv-2-1-substitution-negative",
+      "query": "lager NOT sog",
+      "negativeQuery": "sog",
+      "expectedIds": [
+        "r2-development-contrast-sv-2-a0",
+        "r2-development-contrast-sv-2-a1",
+        "r2-development-contrast-sv-2-context",
+        "r2-development-contrast-sv-2-symbol"
+      ],
+      "blockedIds": [
+        "r2-development-contrast-sv-2-b0",
+        "r2-development-contrast-sv-2-b1",
+        "r2-development-contrast-sv-2-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-sv-2-a0",
+        "r2-development-contrast-sv-2-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-development-contrast-sv-3-symbol",
+        "r2-development-contrast-sv-2-a0",
+        "r2-development-contrast-sv-0-b1",
+        "r2-development-contrast-sv-0-both",
+        "r2-development-contrast-sv-3-both",
+        "r2-development-reorder-7-target",
+        "r2-development-reorder-7-near",
+        "r2-development-contrast-sv-2-a1",
+        "r2-development-contrast-sv-3-context",
+        "r2-development-reorder-7-scaffold",
+        "r2-development-contrast-sv-0-b0",
+        "r2-development-contrast-sv-3-a0"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-development-contrast-sv-3-symbol",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-sv-2-a0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-sv-0-b1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-sv-0-both",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-sv-3-both",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-reorder-7-target",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-reorder-7-near",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-sv-2-a1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-sv-3-context",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-reorder-7-scaffold",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-sv-0-b0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-sv-3-a0",
+          "score": 0.950278670532427
+        }
+      ],
+      "topScore": 0.950278670532427,
+      "topTieIds": [
+        "r2-development-contrast-sv-3-symbol",
+        "r2-development-contrast-sv-2-a0",
+        "r2-development-contrast-sv-0-b1",
+        "r2-development-contrast-sv-0-both",
+        "r2-development-contrast-sv-3-both",
+        "r2-development-reorder-7-target",
+        "r2-development-reorder-7-near",
+        "r2-development-contrast-sv-2-a1",
+        "r2-development-contrast-sv-3-context",
+        "r2-development-reorder-7-scaffold",
+        "r2-development-contrast-sv-0-b0",
+        "r2-development-contrast-sv-3-a0",
+        "r2-development-contrast-sv-0-a0",
+        "r2-development-contrast-sv-1-context",
+        "r2-development-reorder-23-target",
+        "r2-development-contrast-sv-3-a1",
+        "r2-development-contrast-sv-1-a1",
+        "r2-development-contrast-sv-1-a0",
+        "r2-development-contrast-sv-3-b1",
+        "r2-development-contrast-sv-1-symbol",
+        "r2-development-contrast-sv-1-b0",
+        "r2-development-contrast-sv-2-b0",
+        "r2-development-reorder-23-multi",
+        "r2-development-contrast-sv-2-both",
+        "r2-development-reorder-23-scaffold",
+        "r2-development-contrast-sv-0-a1",
+        "r2-development-contrast-sv-1-both",
+        "r2-development-contrast-sv-0-symbol",
+        "r2-development-contrast-sv-2-context",
+        "r2-development-contrast-sv-2-symbol",
+        "r2-development-contrast-sv-3-b0",
+        "r2-development-contrast-sv-0-context",
+        "r2-development-reorder-7-multi",
+        "r2-development-contrast-sv-1-b1",
+        "r2-development-reorder-23-near",
+        "r2-development-contrast-sv-2-b1"
+      ]
+    },
+    {
+      "family": "r2-development-contrast-sv-3",
+      "language": "sv",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "väg",
+      "mutated": "väx",
+      "sourceIds": [
+        "r2-development-contrast-sv-3-a0",
+        "r2-development-contrast-sv-3-a1",
+        "r2-development-contrast-sv-3-both"
+      ],
+      "id": "r2-development-contrast-sv-3-0-substitution-negative",
+      "query": "NOT väx",
+      "negativeQuery": "väx",
+      "blockedIds": [
+        "r2-development-contrast-sv-3-a0",
+        "r2-development-contrast-sv-3-a1",
+        "r2-development-contrast-sv-3-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-sv-3-b0",
+        "r2-development-contrast-sv-3-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000045:address",
+        "row-001113:url",
+        "row-000368:code",
+        "row-000940:note",
+        "row-000041:email",
+        "row-000831:url",
+        "row-000212:organization",
+        "row-000639:phone",
+        "row-000066:name",
+        "row-001058:organization",
+        "r2-development-emails-3-neighbor",
+        "row-001359:url"
+      ],
+      "returnedCount": 20000,
+      "topMatches": [
+        {
+          "id": "row-000045:address",
+          "score": null
+        },
+        {
+          "id": "row-001113:url",
+          "score": null
+        },
+        {
+          "id": "row-000368:code",
+          "score": null
+        },
+        {
+          "id": "row-000940:note",
+          "score": null
+        },
+        {
+          "id": "row-000041:email",
+          "score": null
+        },
+        {
+          "id": "row-000831:url",
+          "score": null
+        },
+        {
+          "id": "row-000212:organization",
+          "score": null
+        },
+        {
+          "id": "row-000639:phone",
+          "score": null
+        },
+        {
+          "id": "row-000066:name",
+          "score": null
+        },
+        {
+          "id": "row-001058:organization",
+          "score": null
+        },
+        {
+          "id": "r2-development-emails-3-neighbor",
+          "score": null
+        },
+        {
+          "id": "row-001359:url",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-development-contrast-sv-3",
+      "language": "sv",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "våg",
+      "mutated": "veg",
+      "sourceIds": [
+        "r2-development-contrast-sv-3-b0",
+        "r2-development-contrast-sv-3-b1",
+        "r2-development-contrast-sv-3-both"
+      ],
+      "id": "r2-development-contrast-sv-3-1-substitution-negative",
+      "query": "lager NOT veg",
+      "negativeQuery": "veg",
+      "expectedIds": [
+        "r2-development-contrast-sv-3-a0",
+        "r2-development-contrast-sv-3-a1",
+        "r2-development-contrast-sv-3-context",
+        "r2-development-contrast-sv-3-symbol"
+      ],
+      "blockedIds": [
+        "r2-development-contrast-sv-3-b0",
+        "r2-development-contrast-sv-3-b1",
+        "r2-development-contrast-sv-3-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-sv-3-a0",
+        "r2-development-contrast-sv-3-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-development-contrast-sv-3-symbol",
+        "r2-development-contrast-sv-2-a0",
+        "r2-development-contrast-sv-0-b1",
+        "r2-development-contrast-sv-0-both",
+        "r2-development-contrast-sv-3-both",
+        "r2-development-reorder-7-target",
+        "r2-development-reorder-7-near",
+        "r2-development-contrast-sv-2-a1",
+        "r2-development-contrast-sv-3-context",
+        "r2-development-reorder-7-scaffold",
+        "r2-development-contrast-sv-0-b0",
+        "r2-development-contrast-sv-3-a0"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-development-contrast-sv-3-symbol",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-sv-2-a0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-sv-0-b1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-sv-0-both",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-sv-3-both",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-reorder-7-target",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-reorder-7-near",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-sv-2-a1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-sv-3-context",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-reorder-7-scaffold",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-sv-0-b0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-sv-3-a0",
+          "score": 0.950278670532427
+        }
+      ],
+      "topScore": 0.950278670532427,
+      "topTieIds": [
+        "r2-development-contrast-sv-3-symbol",
+        "r2-development-contrast-sv-2-a0",
+        "r2-development-contrast-sv-0-b1",
+        "r2-development-contrast-sv-0-both",
+        "r2-development-contrast-sv-3-both",
+        "r2-development-reorder-7-target",
+        "r2-development-reorder-7-near",
+        "r2-development-contrast-sv-2-a1",
+        "r2-development-contrast-sv-3-context",
+        "r2-development-reorder-7-scaffold",
+        "r2-development-contrast-sv-0-b0",
+        "r2-development-contrast-sv-3-a0",
+        "r2-development-contrast-sv-0-a0",
+        "r2-development-contrast-sv-1-context",
+        "r2-development-reorder-23-target",
+        "r2-development-contrast-sv-3-a1",
+        "r2-development-contrast-sv-1-a1",
+        "r2-development-contrast-sv-1-a0",
+        "r2-development-contrast-sv-3-b1",
+        "r2-development-contrast-sv-1-symbol",
+        "r2-development-contrast-sv-1-b0",
+        "r2-development-contrast-sv-2-b0",
+        "r2-development-reorder-23-multi",
+        "r2-development-contrast-sv-2-both",
+        "r2-development-reorder-23-scaffold",
+        "r2-development-contrast-sv-0-a1",
+        "r2-development-contrast-sv-1-both",
+        "r2-development-contrast-sv-0-symbol",
+        "r2-development-contrast-sv-2-context",
+        "r2-development-contrast-sv-2-symbol",
+        "r2-development-contrast-sv-3-b0",
+        "r2-development-contrast-sv-0-context",
+        "r2-development-reorder-7-multi",
+        "r2-development-contrast-sv-1-b1",
+        "r2-development-reorder-23-near",
+        "r2-development-contrast-sv-2-b1"
+      ]
+    },
+    {
+      "family": "r2-development-contrast-da-0",
+      "language": "da",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "bog",
+      "mutated": "bou",
+      "sourceIds": [
+        "r2-development-contrast-da-0-a0",
+        "r2-development-contrast-da-0-a1",
+        "r2-development-contrast-da-0-both"
+      ],
+      "id": "r2-development-contrast-da-0-0-substitution-negative",
+      "query": "NOT bou",
+      "negativeQuery": "bou",
+      "blockedIds": [
+        "r2-development-contrast-da-0-a0",
+        "r2-development-contrast-da-0-a1",
+        "r2-development-contrast-da-0-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-da-0-b0",
+        "r2-development-contrast-da-0-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000045:address",
+        "row-001113:url",
+        "row-000368:code",
+        "row-000940:note",
+        "row-000041:email",
+        "row-000831:url",
+        "row-000212:organization",
+        "row-000639:phone",
+        "row-000066:name",
+        "row-001058:organization",
+        "r2-development-emails-3-neighbor",
+        "row-001359:url"
+      ],
+      "returnedCount": 20000,
+      "topMatches": [
+        {
+          "id": "row-000045:address",
+          "score": null
+        },
+        {
+          "id": "row-001113:url",
+          "score": null
+        },
+        {
+          "id": "row-000368:code",
+          "score": null
+        },
+        {
+          "id": "row-000940:note",
+          "score": null
+        },
+        {
+          "id": "row-000041:email",
+          "score": null
+        },
+        {
+          "id": "row-000831:url",
+          "score": null
+        },
+        {
+          "id": "row-000212:organization",
+          "score": null
+        },
+        {
+          "id": "row-000639:phone",
+          "score": null
+        },
+        {
+          "id": "row-000066:name",
+          "score": null
+        },
+        {
+          "id": "row-001058:organization",
+          "score": null
+        },
+        {
+          "id": "r2-development-emails-3-neighbor",
+          "score": null
+        },
+        {
+          "id": "row-001359:url",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-development-contrast-da-0",
+      "language": "da",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "bro",
+      "mutated": "bbo",
+      "sourceIds": [
+        "r2-development-contrast-da-0-b0",
+        "r2-development-contrast-da-0-b1",
+        "r2-development-contrast-da-0-both"
+      ],
+      "id": "r2-development-contrast-da-0-1-substitution-negative",
+      "query": "vare NOT bbo",
+      "negativeQuery": "bbo",
+      "expectedIds": [
+        "r2-development-contrast-da-0-a0",
+        "r2-development-contrast-da-0-a1",
+        "r2-development-contrast-da-0-context",
+        "r2-development-contrast-da-0-symbol"
+      ],
+      "blockedIds": [
+        "r2-development-contrast-da-0-b0",
+        "r2-development-contrast-da-0-b1",
+        "r2-development-contrast-da-0-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-da-0-a0",
+        "r2-development-contrast-da-0-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-development-contrast-da-3-context",
+        "r2-development-reorder-8-scaffold",
+        "r2-development-contrast-da-2-a1",
+        "r2-development-contrast-da-0-b0",
+        "r2-development-contrast-da-1-context",
+        "r2-development-contrast-da-1-a1",
+        "r2-development-reorder-24-multi",
+        "r2-development-contrast-da-3-b0",
+        "r2-development-contrast-da-1-both",
+        "r2-development-contrast-da-3-b1",
+        "r2-development-contrast-da-2-b0",
+        "r2-development-contrast-da-1-symbol"
+      ],
+      "returnedCount": 32,
+      "topMatches": [
+        {
+          "id": "r2-development-contrast-da-3-context",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-development-reorder-8-scaffold",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-development-contrast-da-2-a1",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-development-contrast-da-0-b0",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-development-contrast-da-1-context",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-development-contrast-da-1-a1",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-development-reorder-24-multi",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-development-contrast-da-3-b0",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-development-contrast-da-1-both",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-development-contrast-da-3-b1",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-development-contrast-da-2-b0",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-development-contrast-da-1-symbol",
+          "score": 0.9477313428334171
+        }
+      ],
+      "topScore": 0.9477313428334171,
+      "topTieIds": [
+        "r2-development-contrast-da-3-context",
+        "r2-development-reorder-8-scaffold",
+        "r2-development-contrast-da-2-a1",
+        "r2-development-contrast-da-0-b0",
+        "r2-development-contrast-da-1-context",
+        "r2-development-contrast-da-1-a1",
+        "r2-development-reorder-24-multi",
+        "r2-development-contrast-da-3-b0",
+        "r2-development-contrast-da-1-both",
+        "r2-development-contrast-da-3-b1",
+        "r2-development-contrast-da-2-b0",
+        "r2-development-contrast-da-1-symbol",
+        "r2-development-contrast-da-2-a0",
+        "r2-development-reorder-24-scaffold",
+        "r2-development-contrast-da-2-both",
+        "r2-development-contrast-da-2-context",
+        "r2-development-contrast-da-0-symbol",
+        "r2-development-reorder-8-multi",
+        "r2-development-reorder-24-target",
+        "r2-development-reorder-8-near",
+        "r2-development-contrast-da-3-a1",
+        "r2-development-contrast-da-1-a0",
+        "r2-development-contrast-da-0-b1",
+        "r2-development-contrast-da-3-both",
+        "r2-development-contrast-da-2-symbol",
+        "r2-development-contrast-da-3-symbol",
+        "r2-development-contrast-da-3-a0",
+        "r2-development-contrast-da-0-context",
+        "r2-development-contrast-da-1-b0",
+        "r2-development-contrast-da-2-b1",
+        "r2-development-reorder-24-near",
+        "r2-development-contrast-da-1-b1"
+      ]
+    },
+    {
+      "family": "r2-development-contrast-fi-0",
+      "language": "fi",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "talo",
+      "mutated": "malo",
+      "sourceIds": [
+        "r2-development-contrast-fi-0-a0",
+        "r2-development-contrast-fi-0-a1",
+        "r2-development-contrast-fi-0-both"
+      ],
+      "id": "r2-development-contrast-fi-0-0-substitution-negative",
+      "query": "NOT malo",
+      "negativeQuery": "malo",
+      "blockedIds": [
+        "r2-development-contrast-fi-0-a0",
+        "r2-development-contrast-fi-0-a1",
+        "r2-development-contrast-fi-0-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-fi-0-b0",
+        "r2-development-contrast-fi-0-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000045:address",
+        "row-001113:url",
+        "row-000368:code",
+        "row-000940:note",
+        "row-000041:email",
+        "row-000831:url",
+        "row-000212:organization",
+        "row-000639:phone",
+        "row-000066:name",
+        "row-001058:organization",
+        "r2-development-emails-3-neighbor",
+        "row-001359:url"
+      ],
+      "returnedCount": 19519,
+      "topMatches": [
+        {
+          "id": "row-000045:address",
+          "score": null
+        },
+        {
+          "id": "row-001113:url",
+          "score": null
+        },
+        {
+          "id": "row-000368:code",
+          "score": null
+        },
+        {
+          "id": "row-000940:note",
+          "score": null
+        },
+        {
+          "id": "row-000041:email",
+          "score": null
+        },
+        {
+          "id": "row-000831:url",
+          "score": null
+        },
+        {
+          "id": "row-000212:organization",
+          "score": null
+        },
+        {
+          "id": "row-000639:phone",
+          "score": null
+        },
+        {
+          "id": "row-000066:name",
+          "score": null
+        },
+        {
+          "id": "row-001058:organization",
+          "score": null
+        },
+        {
+          "id": "r2-development-emails-3-neighbor",
+          "score": null
+        },
+        {
+          "id": "row-001359:url",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-development-contrast-fi-1",
+      "language": "fi",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "kala",
+      "mutated": "kaaa",
+      "sourceIds": [
+        "r2-development-contrast-fi-1-b0",
+        "r2-development-contrast-fi-1-b1",
+        "r2-development-contrast-fi-1-both"
+      ],
+      "id": "r2-development-contrast-fi-1-1-substitution-negative",
+      "query": "tuote NOT kaaa",
+      "negativeQuery": "kaaa",
+      "expectedIds": [
+        "r2-development-contrast-fi-1-a0",
+        "r2-development-contrast-fi-1-a1",
+        "r2-development-contrast-fi-1-context",
+        "r2-development-contrast-fi-1-symbol"
+      ],
+      "blockedIds": [
+        "r2-development-contrast-fi-1-b0",
+        "r2-development-contrast-fi-1-b1",
+        "r2-development-contrast-fi-1-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-fi-1-a0",
+        "r2-development-contrast-fi-1-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-development-contrast-fi-0-symbol",
+        "r2-development-contrast-fi-1-both",
+        "r2-development-contrast-fi-2-b1",
+        "r2-development-reorder-25-multi",
+        "r2-development-reorder-25-near",
+        "r2-development-contrast-fi-2-a1",
+        "r2-development-contrast-fi-0-a0",
+        "r2-development-contrast-fi-1-b1",
+        "r2-development-contrast-fi-3-both",
+        "r2-development-contrast-fi-3-a1",
+        "r2-development-contrast-fi-1-b0",
+        "r2-development-contrast-fi-1-a0"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-development-contrast-fi-0-symbol",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-fi-1-both",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-fi-2-b1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-reorder-25-multi",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-reorder-25-near",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-fi-2-a1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-fi-0-a0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-fi-1-b1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-fi-3-both",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-fi-3-a1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-fi-1-b0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-fi-1-a0",
+          "score": 0.950278670532427
+        }
+      ],
+      "topScore": 0.950278670532427,
+      "topTieIds": [
+        "r2-development-contrast-fi-0-symbol",
+        "r2-development-contrast-fi-1-both",
+        "r2-development-contrast-fi-2-b1",
+        "r2-development-reorder-25-multi",
+        "r2-development-reorder-25-near",
+        "r2-development-contrast-fi-2-a1",
+        "r2-development-contrast-fi-0-a0",
+        "r2-development-contrast-fi-1-b1",
+        "r2-development-contrast-fi-3-both",
+        "r2-development-contrast-fi-3-a1",
+        "r2-development-contrast-fi-1-b0",
+        "r2-development-contrast-fi-1-a0",
+        "r2-development-contrast-fi-3-context",
+        "r2-development-reorder-9-target",
+        "r2-development-contrast-fi-2-both",
+        "r2-development-contrast-fi-0-b1",
+        "r2-development-contrast-fi-2-symbol",
+        "r2-development-contrast-fi-2-b0",
+        "r2-development-contrast-fi-0-a1",
+        "r2-development-reorder-9-scaffold",
+        "r2-development-contrast-fi-3-symbol",
+        "r2-development-reorder-9-multi",
+        "r2-development-contrast-fi-0-context",
+        "r2-development-contrast-fi-1-symbol",
+        "r2-development-contrast-fi-3-b1",
+        "r2-development-contrast-fi-2-context",
+        "r2-development-contrast-fi-2-a0",
+        "r2-development-contrast-fi-1-a1",
+        "r2-development-reorder-9-near",
+        "r2-development-reorder-25-target",
+        "r2-development-contrast-fi-1-context",
+        "r2-development-contrast-fi-0-both",
+        "r2-development-contrast-fi-3-a0",
+        "r2-development-contrast-fi-0-b0",
+        "r2-development-contrast-fi-3-b0",
+        "r2-development-reorder-25-scaffold"
+      ]
+    },
+    {
+      "family": "r2-development-contrast-fi-2",
+      "language": "fi",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "kuu",
+      "mutated": "kur",
+      "sourceIds": [
+        "r2-development-contrast-fi-2-b0",
+        "r2-development-contrast-fi-2-b1",
+        "r2-development-contrast-fi-2-both"
+      ],
+      "id": "r2-development-contrast-fi-2-1-substitution-negative",
+      "query": "tuote NOT kur",
+      "negativeQuery": "kur",
+      "expectedIds": [
+        "r2-development-contrast-fi-2-a0",
+        "r2-development-contrast-fi-2-a1",
+        "r2-development-contrast-fi-2-context",
+        "r2-development-contrast-fi-2-symbol"
+      ],
+      "blockedIds": [
+        "r2-development-contrast-fi-2-b0",
+        "r2-development-contrast-fi-2-b1",
+        "r2-development-contrast-fi-2-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-fi-2-a0",
+        "r2-development-contrast-fi-2-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-development-contrast-fi-0-symbol",
+        "r2-development-contrast-fi-1-both",
+        "r2-development-contrast-fi-2-b1",
+        "r2-development-reorder-25-multi",
+        "r2-development-reorder-25-near",
+        "r2-development-contrast-fi-2-a1",
+        "r2-development-contrast-fi-0-a0",
+        "r2-development-contrast-fi-1-b1",
+        "r2-development-contrast-fi-3-both",
+        "r2-development-contrast-fi-3-a1",
+        "r2-development-contrast-fi-1-b0",
+        "r2-development-contrast-fi-1-a0"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-development-contrast-fi-0-symbol",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-fi-1-both",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-fi-2-b1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-reorder-25-multi",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-reorder-25-near",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-fi-2-a1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-fi-0-a0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-fi-1-b1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-fi-3-both",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-fi-3-a1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-fi-1-b0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-fi-1-a0",
+          "score": 0.950278670532427
+        }
+      ],
+      "topScore": 0.950278670532427,
+      "topTieIds": [
+        "r2-development-contrast-fi-0-symbol",
+        "r2-development-contrast-fi-1-both",
+        "r2-development-contrast-fi-2-b1",
+        "r2-development-reorder-25-multi",
+        "r2-development-reorder-25-near",
+        "r2-development-contrast-fi-2-a1",
+        "r2-development-contrast-fi-0-a0",
+        "r2-development-contrast-fi-1-b1",
+        "r2-development-contrast-fi-3-both",
+        "r2-development-contrast-fi-3-a1",
+        "r2-development-contrast-fi-1-b0",
+        "r2-development-contrast-fi-1-a0",
+        "r2-development-contrast-fi-3-context",
+        "r2-development-reorder-9-target",
+        "r2-development-contrast-fi-2-both",
+        "r2-development-contrast-fi-0-b1",
+        "r2-development-contrast-fi-2-symbol",
+        "r2-development-contrast-fi-2-b0",
+        "r2-development-contrast-fi-0-a1",
+        "r2-development-reorder-9-scaffold",
+        "r2-development-contrast-fi-3-symbol",
+        "r2-development-reorder-9-multi",
+        "r2-development-contrast-fi-0-context",
+        "r2-development-contrast-fi-1-symbol",
+        "r2-development-contrast-fi-3-b1",
+        "r2-development-contrast-fi-2-context",
+        "r2-development-contrast-fi-2-a0",
+        "r2-development-contrast-fi-1-a1",
+        "r2-development-reorder-9-near",
+        "r2-development-reorder-25-target",
+        "r2-development-contrast-fi-1-context",
+        "r2-development-contrast-fi-0-both",
+        "r2-development-contrast-fi-3-a0",
+        "r2-development-contrast-fi-0-b0",
+        "r2-development-contrast-fi-3-b0",
+        "r2-development-reorder-25-scaffold"
+      ]
+    },
+    {
+      "family": "r2-development-contrast-fi-3",
+      "language": "fi",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "sota",
+      "mutated": "sowa",
+      "sourceIds": [
+        "r2-development-contrast-fi-3-b0",
+        "r2-development-contrast-fi-3-b1",
+        "r2-development-contrast-fi-3-both"
+      ],
+      "id": "r2-development-contrast-fi-3-1-substitution-negative",
+      "query": "tuote NOT sowa",
+      "negativeQuery": "sowa",
+      "expectedIds": [
+        "r2-development-contrast-fi-3-a0",
+        "r2-development-contrast-fi-3-a1",
+        "r2-development-contrast-fi-3-context",
+        "r2-development-contrast-fi-3-symbol"
+      ],
+      "blockedIds": [
+        "r2-development-contrast-fi-3-b0",
+        "r2-development-contrast-fi-3-b1",
+        "r2-development-contrast-fi-3-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-fi-3-a0",
+        "r2-development-contrast-fi-3-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-development-contrast-fi-0-symbol",
+        "r2-development-contrast-fi-1-both",
+        "r2-development-contrast-fi-2-b1",
+        "r2-development-reorder-25-multi",
+        "r2-development-reorder-25-near",
+        "r2-development-contrast-fi-2-a1",
+        "r2-development-contrast-fi-0-a0",
+        "r2-development-contrast-fi-1-b1",
+        "r2-development-contrast-fi-1-b0",
+        "r2-development-contrast-fi-1-a0",
+        "r2-development-contrast-fi-3-context",
+        "r2-development-reorder-9-target"
+      ],
+      "returnedCount": 31,
+      "topMatches": [
+        {
+          "id": "r2-development-contrast-fi-0-symbol",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-fi-1-both",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-fi-2-b1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-reorder-25-multi",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-reorder-25-near",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-fi-2-a1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-fi-0-a0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-fi-1-b1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-fi-1-b0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-fi-1-a0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-fi-3-context",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-reorder-9-target",
+          "score": 0.950278670532427
+        }
+      ],
+      "topScore": 0.950278670532427,
+      "topTieIds": [
+        "r2-development-contrast-fi-0-symbol",
+        "r2-development-contrast-fi-1-both",
+        "r2-development-contrast-fi-2-b1",
+        "r2-development-reorder-25-multi",
+        "r2-development-reorder-25-near",
+        "r2-development-contrast-fi-2-a1",
+        "r2-development-contrast-fi-0-a0",
+        "r2-development-contrast-fi-1-b1",
+        "r2-development-contrast-fi-1-b0",
+        "r2-development-contrast-fi-1-a0",
+        "r2-development-contrast-fi-3-context",
+        "r2-development-reorder-9-target",
+        "r2-development-contrast-fi-2-both",
+        "r2-development-contrast-fi-0-b1",
+        "r2-development-contrast-fi-2-symbol",
+        "r2-development-contrast-fi-2-b0",
+        "r2-development-contrast-fi-0-a1",
+        "r2-development-reorder-9-scaffold",
+        "r2-development-contrast-fi-3-symbol",
+        "r2-development-reorder-9-multi",
+        "r2-development-contrast-fi-0-context",
+        "r2-development-contrast-fi-1-symbol",
+        "r2-development-contrast-fi-2-context",
+        "r2-development-contrast-fi-2-a0",
+        "r2-development-contrast-fi-1-a1",
+        "r2-development-reorder-9-near",
+        "r2-development-reorder-25-target",
+        "r2-development-contrast-fi-1-context",
+        "r2-development-contrast-fi-0-both",
+        "r2-development-contrast-fi-0-b0",
+        "r2-development-reorder-25-scaffold"
+      ]
+    },
+    {
+      "family": "r2-development-contrast-pl-1",
+      "language": "pl",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "rana",
+      "mutated": "raca",
+      "sourceIds": [
+        "r2-development-contrast-pl-1-b0",
+        "r2-development-contrast-pl-1-b1",
+        "r2-development-contrast-pl-1-both"
+      ],
+      "id": "r2-development-contrast-pl-1-1-substitution-negative",
+      "query": "produkt NOT raca",
+      "negativeQuery": "raca",
+      "expectedIds": [
+        "r2-development-contrast-pl-1-a0",
+        "r2-development-contrast-pl-1-a1",
+        "r2-development-contrast-pl-1-context",
+        "r2-development-contrast-pl-1-symbol"
+      ],
+      "blockedIds": [
+        "r2-development-contrast-pl-1-b0",
+        "r2-development-contrast-pl-1-b1",
+        "r2-development-contrast-pl-1-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-pl-1-a0",
+        "r2-development-contrast-pl-1-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-development-contrast-pl-3-both",
+        "r2-development-contrast-pl-0-b1",
+        "r2-development-contrast-pl-1-both",
+        "r2-development-contrast-pl-3-context",
+        "r2-development-contrast-pl-1-b0",
+        "r2-development-reorder-10-scaffold",
+        "r2-development-contrast-pl-1-symbol",
+        "r2-development-reorder-10-multi",
+        "r2-development-contrast-pl-1-a0",
+        "r2-development-reorder-26-near",
+        "r2-development-contrast-pl-3-a1",
+        "r2-development-contrast-pl-2-b0"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-development-contrast-pl-3-both",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-pl-0-b1",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-pl-1-both",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-pl-3-context",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-pl-1-b0",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-reorder-10-scaffold",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-pl-1-symbol",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-reorder-10-multi",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-pl-1-a0",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-reorder-26-near",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-pl-3-a1",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-pl-2-b0",
+          "score": 0.9642269647912478
+        }
+      ],
+      "topScore": 0.9642269647912478,
+      "topTieIds": [
+        "r2-development-contrast-pl-3-both",
+        "r2-development-contrast-pl-0-b1",
+        "r2-development-contrast-pl-1-both",
+        "r2-development-contrast-pl-3-context",
+        "r2-development-contrast-pl-1-b0",
+        "r2-development-reorder-10-scaffold",
+        "r2-development-contrast-pl-1-symbol",
+        "r2-development-reorder-10-multi",
+        "r2-development-contrast-pl-1-a0",
+        "r2-development-reorder-26-near",
+        "r2-development-contrast-pl-3-a1",
+        "r2-development-contrast-pl-2-b0",
+        "r2-development-contrast-pl-2-a1",
+        "r2-development-contrast-pl-2-both",
+        "r2-development-contrast-pl-1-context",
+        "r2-development-contrast-pl-2-context",
+        "r2-development-contrast-pl-1-a1",
+        "r2-development-contrast-pl-0-a1",
+        "r2-development-contrast-pl-3-b1",
+        "r2-development-contrast-pl-0-context",
+        "r2-development-contrast-pl-2-b1",
+        "r2-development-contrast-pl-0-symbol",
+        "r2-development-contrast-pl-0-b0",
+        "r2-development-contrast-pl-0-a0",
+        "r2-development-reorder-26-multi",
+        "r2-development-contrast-pl-0-both",
+        "r2-development-reorder-10-target",
+        "r2-development-reorder-26-target",
+        "r2-development-reorder-10-near",
+        "r2-development-contrast-pl-3-a0",
+        "r2-development-contrast-pl-2-symbol",
+        "r2-development-contrast-pl-3-symbol",
+        "r2-development-contrast-pl-1-b1",
+        "r2-development-reorder-26-scaffold",
+        "r2-development-contrast-pl-3-b0",
+        "r2-development-contrast-pl-2-a0"
+      ]
+    },
+    {
+      "family": "r2-development-contrast-pl-3",
+      "language": "pl",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "moc",
+      "mutated": "mom",
+      "sourceIds": [
+        "r2-development-contrast-pl-3-b0",
+        "r2-development-contrast-pl-3-b1",
+        "r2-development-contrast-pl-3-both"
+      ],
+      "id": "r2-development-contrast-pl-3-1-substitution-negative",
+      "query": "produkt NOT mom",
+      "negativeQuery": "mom",
+      "expectedIds": [
+        "r2-development-contrast-pl-3-a0",
+        "r2-development-contrast-pl-3-a1",
+        "r2-development-contrast-pl-3-context",
+        "r2-development-contrast-pl-3-symbol"
+      ],
+      "blockedIds": [
+        "r2-development-contrast-pl-3-b0",
+        "r2-development-contrast-pl-3-b1",
+        "r2-development-contrast-pl-3-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-pl-3-a0",
+        "r2-development-contrast-pl-3-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-development-contrast-pl-3-both",
+        "r2-development-contrast-pl-0-b1",
+        "r2-development-contrast-pl-1-both",
+        "r2-development-contrast-pl-3-context",
+        "r2-development-contrast-pl-1-b0",
+        "r2-development-reorder-10-scaffold",
+        "r2-development-contrast-pl-1-symbol",
+        "r2-development-reorder-10-multi",
+        "r2-development-contrast-pl-1-a0",
+        "r2-development-reorder-26-near",
+        "r2-development-contrast-pl-3-a1",
+        "r2-development-contrast-pl-2-b0"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-development-contrast-pl-3-both",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-pl-0-b1",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-pl-1-both",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-pl-3-context",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-pl-1-b0",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-reorder-10-scaffold",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-pl-1-symbol",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-reorder-10-multi",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-pl-1-a0",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-reorder-26-near",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-pl-3-a1",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-pl-2-b0",
+          "score": 0.9642269647912478
+        }
+      ],
+      "topScore": 0.9642269647912478,
+      "topTieIds": [
+        "r2-development-contrast-pl-3-both",
+        "r2-development-contrast-pl-0-b1",
+        "r2-development-contrast-pl-1-both",
+        "r2-development-contrast-pl-3-context",
+        "r2-development-contrast-pl-1-b0",
+        "r2-development-reorder-10-scaffold",
+        "r2-development-contrast-pl-1-symbol",
+        "r2-development-reorder-10-multi",
+        "r2-development-contrast-pl-1-a0",
+        "r2-development-reorder-26-near",
+        "r2-development-contrast-pl-3-a1",
+        "r2-development-contrast-pl-2-b0",
+        "r2-development-contrast-pl-2-a1",
+        "r2-development-contrast-pl-2-both",
+        "r2-development-contrast-pl-1-context",
+        "r2-development-contrast-pl-2-context",
+        "r2-development-contrast-pl-1-a1",
+        "r2-development-contrast-pl-0-a1",
+        "r2-development-contrast-pl-3-b1",
+        "r2-development-contrast-pl-0-context",
+        "r2-development-contrast-pl-2-b1",
+        "r2-development-contrast-pl-0-symbol",
+        "r2-development-contrast-pl-0-b0",
+        "r2-development-contrast-pl-0-a0",
+        "r2-development-reorder-26-multi",
+        "r2-development-contrast-pl-0-both",
+        "r2-development-reorder-10-target",
+        "r2-development-reorder-26-target",
+        "r2-development-reorder-10-near",
+        "r2-development-contrast-pl-3-a0",
+        "r2-development-contrast-pl-2-symbol",
+        "r2-development-contrast-pl-3-symbol",
+        "r2-development-contrast-pl-1-b1",
+        "r2-development-reorder-26-scaffold",
+        "r2-development-contrast-pl-3-b0",
+        "r2-development-contrast-pl-2-a0"
+      ]
+    },
+    {
+      "family": "r2-development-contrast-cs-3",
+      "language": "cs",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "rám",
+      "mutated": "sám",
+      "sourceIds": [
+        "r2-development-contrast-cs-3-a0",
+        "r2-development-contrast-cs-3-a1",
+        "r2-development-contrast-cs-3-both"
+      ],
+      "id": "r2-development-contrast-cs-3-0-substitution-negative",
+      "query": "NOT sám",
+      "negativeQuery": "sám",
+      "blockedIds": [
+        "r2-development-contrast-cs-3-a0",
+        "r2-development-contrast-cs-3-a1",
+        "r2-development-contrast-cs-3-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-cs-3-b0",
+        "r2-development-contrast-cs-3-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000045:address",
+        "row-001113:url",
+        "row-000368:code",
+        "row-000940:note",
+        "row-000041:email",
+        "row-000831:url",
+        "row-000212:organization",
+        "row-000639:phone",
+        "row-000066:name",
+        "row-001058:organization",
+        "r2-development-emails-3-neighbor",
+        "row-001359:url"
+      ],
+      "returnedCount": 20000,
+      "topMatches": [
+        {
+          "id": "row-000045:address",
+          "score": null
+        },
+        {
+          "id": "row-001113:url",
+          "score": null
+        },
+        {
+          "id": "row-000368:code",
+          "score": null
+        },
+        {
+          "id": "row-000940:note",
+          "score": null
+        },
+        {
+          "id": "row-000041:email",
+          "score": null
+        },
+        {
+          "id": "row-000831:url",
+          "score": null
+        },
+        {
+          "id": "row-000212:organization",
+          "score": null
+        },
+        {
+          "id": "row-000639:phone",
+          "score": null
+        },
+        {
+          "id": "row-000066:name",
+          "score": null
+        },
+        {
+          "id": "row-001058:organization",
+          "score": null
+        },
+        {
+          "id": "r2-development-emails-3-neighbor",
+          "score": null
+        },
+        {
+          "id": "row-001359:url",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-development-contrast-cs-3",
+      "language": "cs",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "ráj",
+      "mutated": "ráz",
+      "sourceIds": [
+        "r2-development-contrast-cs-3-b0",
+        "r2-development-contrast-cs-3-b1",
+        "r2-development-contrast-cs-3-both"
+      ],
+      "id": "r2-development-contrast-cs-3-1-substitution-negative",
+      "query": "položka NOT ráz",
+      "negativeQuery": "ráz",
+      "expectedIds": [
+        "r2-development-contrast-cs-3-a0",
+        "r2-development-contrast-cs-3-a1",
+        "r2-development-contrast-cs-3-context",
+        "r2-development-contrast-cs-3-symbol"
+      ],
+      "blockedIds": [
+        "r2-development-contrast-cs-3-b0",
+        "r2-development-contrast-cs-3-b1",
+        "r2-development-contrast-cs-3-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-cs-3-a0",
+        "r2-development-contrast-cs-3-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-development-contrast-cs-1-both",
+        "r2-development-contrast-cs-2-a0",
+        "r2-development-reorder-11-scaffold",
+        "r2-development-contrast-cs-0-b0",
+        "r2-development-contrast-cs-1-a1",
+        "r2-development-contrast-cs-0-a1",
+        "r2-development-contrast-cs-3-a0",
+        "r2-development-contrast-cs-0-b1",
+        "r2-development-contrast-cs-1-context",
+        "r2-development-contrast-cs-3-symbol",
+        "r2-development-contrast-cs-2-a1",
+        "r2-development-contrast-cs-3-both"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-development-contrast-cs-1-both",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-cs-2-a0",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-reorder-11-scaffold",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-cs-0-b0",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-cs-1-a1",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-cs-0-a1",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-cs-3-a0",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-cs-0-b1",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-cs-1-context",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-cs-3-symbol",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-cs-2-a1",
+          "score": 0.9642269647912478
+        },
+        {
+          "id": "r2-development-contrast-cs-3-both",
+          "score": 0.9642269647912478
+        }
+      ],
+      "topScore": 0.9642269647912478,
+      "topTieIds": [
+        "r2-development-contrast-cs-1-both",
+        "r2-development-contrast-cs-2-a0",
+        "r2-development-reorder-11-scaffold",
+        "r2-development-contrast-cs-0-b0",
+        "r2-development-contrast-cs-1-a1",
+        "r2-development-contrast-cs-0-a1",
+        "r2-development-contrast-cs-3-a0",
+        "r2-development-contrast-cs-0-b1",
+        "r2-development-contrast-cs-1-context",
+        "r2-development-contrast-cs-3-symbol",
+        "r2-development-contrast-cs-2-a1",
+        "r2-development-contrast-cs-3-both",
+        "r2-development-contrast-cs-0-a0",
+        "r2-development-contrast-cs-2-both",
+        "r2-development-contrast-cs-1-b1",
+        "r2-development-contrast-cs-2-b1",
+        "r2-development-reorder-11-target",
+        "r2-development-contrast-cs-2-b0",
+        "r2-development-reorder-27-scaffold",
+        "r2-development-contrast-cs-0-context",
+        "r2-development-reorder-27-target",
+        "r2-development-reorder-11-multi",
+        "r2-development-contrast-cs-2-symbol",
+        "r2-development-reorder-11-near",
+        "r2-development-contrast-cs-1-b0",
+        "r2-development-contrast-cs-2-context",
+        "r2-development-contrast-cs-3-b0",
+        "r2-development-contrast-cs-0-symbol",
+        "r2-development-contrast-cs-3-context",
+        "r2-development-contrast-cs-3-a1",
+        "r2-development-reorder-27-near",
+        "r2-development-contrast-cs-1-a0",
+        "r2-development-reorder-27-multi",
+        "r2-development-contrast-cs-1-symbol",
+        "r2-development-contrast-cs-3-b1",
+        "r2-development-contrast-cs-0-both"
+      ]
+    },
+    {
+      "family": "r2-development-contrast-ro-2",
+      "language": "ro",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "sac",
+      "mutated": "sec",
+      "sourceIds": [
+        "r2-development-contrast-ro-2-b0",
+        "r2-development-contrast-ro-2-b1",
+        "r2-development-contrast-ro-2-both"
+      ],
+      "id": "r2-development-contrast-ro-2-1-substitution-negative",
+      "query": "produs NOT sec",
+      "negativeQuery": "sec",
+      "expectedIds": [
+        "r2-development-contrast-ro-2-a0",
+        "r2-development-contrast-ro-2-a1",
+        "r2-development-contrast-ro-2-context",
+        "r2-development-contrast-ro-2-symbol"
+      ],
+      "blockedIds": [
+        "r2-development-contrast-ro-2-b0",
+        "r2-development-contrast-ro-2-b1",
+        "r2-development-contrast-ro-2-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-ro-2-a0",
+        "r2-development-contrast-ro-2-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-development-reorder-12-scaffold",
+        "r2-development-contrast-ro-3-symbol",
+        "r2-development-contrast-ro-0-context",
+        "r2-development-contrast-ro-1-a0",
+        "r2-development-contrast-ro-1-b1",
+        "r2-development-contrast-ro-2-b0",
+        "r2-development-contrast-ro-1-symbol",
+        "r2-development-contrast-ro-3-a1",
+        "r2-development-contrast-ro-1-a1",
+        "r2-development-contrast-ro-0-a1",
+        "r2-development-contrast-ro-2-both",
+        "r2-development-contrast-ro-2-a1"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-development-reorder-12-scaffold",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-development-contrast-ro-3-symbol",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-development-contrast-ro-0-context",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-development-contrast-ro-1-a0",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-development-contrast-ro-1-b1",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-development-contrast-ro-2-b0",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-development-contrast-ro-1-symbol",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-development-contrast-ro-3-a1",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-development-contrast-ro-1-a1",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-development-contrast-ro-0-a1",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-development-contrast-ro-2-both",
+          "score": 0.958390465520947
+        },
+        {
+          "id": "r2-development-contrast-ro-2-a1",
+          "score": 0.958390465520947
+        }
+      ],
+      "topScore": 0.958390465520947,
+      "topTieIds": [
+        "r2-development-reorder-12-scaffold",
+        "r2-development-contrast-ro-3-symbol",
+        "r2-development-contrast-ro-0-context",
+        "r2-development-contrast-ro-1-a0",
+        "r2-development-contrast-ro-1-b1",
+        "r2-development-contrast-ro-2-b0",
+        "r2-development-contrast-ro-1-symbol",
+        "r2-development-contrast-ro-3-a1",
+        "r2-development-contrast-ro-1-a1",
+        "r2-development-contrast-ro-0-a1",
+        "r2-development-contrast-ro-2-both",
+        "r2-development-contrast-ro-2-a1",
+        "r2-development-contrast-ro-0-b0",
+        "r2-development-reorder-28-scaffold",
+        "r2-development-contrast-ro-0-b1",
+        "r2-development-contrast-ro-1-b0",
+        "r2-development-contrast-ro-2-b1",
+        "r2-development-reorder-28-target",
+        "r2-development-contrast-ro-0-symbol",
+        "r2-development-reorder-12-target",
+        "r2-development-reorder-12-multi",
+        "r2-development-contrast-ro-3-a0",
+        "r2-development-reorder-12-near",
+        "r2-development-contrast-ro-3-both",
+        "r2-development-contrast-ro-3-b1",
+        "r2-development-contrast-ro-0-both",
+        "r2-development-contrast-ro-2-symbol",
+        "r2-development-contrast-ro-2-context",
+        "r2-development-reorder-28-multi",
+        "r2-development-reorder-28-near",
+        "r2-development-contrast-ro-3-b0",
+        "r2-development-contrast-ro-0-a0",
+        "r2-development-contrast-ro-1-context",
+        "r2-development-contrast-ro-1-both",
+        "r2-development-contrast-ro-2-a0",
+        "r2-development-contrast-ro-3-context"
+      ]
+    },
+    {
+      "family": "r2-development-contrast-ro-3",
+      "language": "ro",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "fir",
+      "mutated": "cir",
+      "sourceIds": [
+        "r2-development-contrast-ro-3-a0",
+        "r2-development-contrast-ro-3-a1",
+        "r2-development-contrast-ro-3-both"
+      ],
+      "id": "r2-development-contrast-ro-3-0-substitution-negative",
+      "query": "NOT cir",
+      "negativeQuery": "cir",
+      "blockedIds": [
+        "r2-development-contrast-ro-3-a0",
+        "r2-development-contrast-ro-3-a1",
+        "r2-development-contrast-ro-3-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-ro-3-b0",
+        "r2-development-contrast-ro-3-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000045:address",
+        "row-001113:url",
+        "row-000368:code",
+        "row-000940:note",
+        "row-000041:email",
+        "row-000831:url",
+        "row-000212:organization",
+        "row-000639:phone",
+        "row-000066:name",
+        "row-001058:organization",
+        "r2-development-emails-3-neighbor",
+        "row-001359:url"
+      ],
+      "returnedCount": 20000,
+      "topMatches": [
+        {
+          "id": "row-000045:address",
+          "score": null
+        },
+        {
+          "id": "row-001113:url",
+          "score": null
+        },
+        {
+          "id": "row-000368:code",
+          "score": null
+        },
+        {
+          "id": "row-000940:note",
+          "score": null
+        },
+        {
+          "id": "row-000041:email",
+          "score": null
+        },
+        {
+          "id": "row-000831:url",
+          "score": null
+        },
+        {
+          "id": "row-000212:organization",
+          "score": null
+        },
+        {
+          "id": "row-000639:phone",
+          "score": null
+        },
+        {
+          "id": "row-000066:name",
+          "score": null
+        },
+        {
+          "id": "row-001058:organization",
+          "score": null
+        },
+        {
+          "id": "r2-development-emails-3-neighbor",
+          "score": null
+        },
+        {
+          "id": "row-001359:url",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-development-contrast-tr-0",
+      "language": "tr",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "masa",
+      "mutated": "mast",
+      "sourceIds": [
+        "r2-development-contrast-tr-0-a0",
+        "r2-development-contrast-tr-0-a1",
+        "r2-development-contrast-tr-0-both"
+      ],
+      "id": "r2-development-contrast-tr-0-0-substitution-negative",
+      "query": "NOT mast",
+      "negativeQuery": "mast",
+      "blockedIds": [
+        "r2-development-contrast-tr-0-a0",
+        "r2-development-contrast-tr-0-a1",
+        "r2-development-contrast-tr-0-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-tr-0-b0",
+        "r2-development-contrast-tr-0-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000045:address",
+        "row-001113:url",
+        "row-000368:code",
+        "row-000940:note",
+        "row-000041:email",
+        "row-000831:url",
+        "row-000212:organization",
+        "row-000639:phone",
+        "row-000066:name",
+        "row-001058:organization",
+        "r2-development-emails-3-neighbor",
+        "row-001359:url"
+      ],
+      "returnedCount": 19991,
+      "topMatches": [
+        {
+          "id": "row-000045:address",
+          "score": null
+        },
+        {
+          "id": "row-001113:url",
+          "score": null
+        },
+        {
+          "id": "row-000368:code",
+          "score": null
+        },
+        {
+          "id": "row-000940:note",
+          "score": null
+        },
+        {
+          "id": "row-000041:email",
+          "score": null
+        },
+        {
+          "id": "row-000831:url",
+          "score": null
+        },
+        {
+          "id": "row-000212:organization",
+          "score": null
+        },
+        {
+          "id": "row-000639:phone",
+          "score": null
+        },
+        {
+          "id": "row-000066:name",
+          "score": null
+        },
+        {
+          "id": "row-001058:organization",
+          "score": null
+        },
+        {
+          "id": "r2-development-emails-3-neighbor",
+          "score": null
+        },
+        {
+          "id": "row-001359:url",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-development-contrast-tr-1",
+      "language": "tr",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "kutu",
+      "mutated": "kuau",
+      "sourceIds": [
+        "r2-development-contrast-tr-1-a0",
+        "r2-development-contrast-tr-1-a1",
+        "r2-development-contrast-tr-1-both"
+      ],
+      "id": "r2-development-contrast-tr-1-0-substitution-negative",
+      "query": "NOT kuau",
+      "negativeQuery": "kuau",
+      "blockedIds": [
+        "r2-development-contrast-tr-1-a0",
+        "r2-development-contrast-tr-1-a1",
+        "r2-development-contrast-tr-1-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-tr-1-b0",
+        "r2-development-contrast-tr-1-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000045:address",
+        "row-001113:url",
+        "row-000368:code",
+        "row-000940:note",
+        "row-000041:email",
+        "row-000831:url",
+        "row-000212:organization",
+        "row-000639:phone",
+        "row-000066:name",
+        "row-001058:organization",
+        "r2-development-emails-3-neighbor",
+        "row-001359:url"
+      ],
+      "returnedCount": 19796,
+      "topMatches": [
+        {
+          "id": "row-000045:address",
+          "score": null
+        },
+        {
+          "id": "row-001113:url",
+          "score": null
+        },
+        {
+          "id": "row-000368:code",
+          "score": null
+        },
+        {
+          "id": "row-000940:note",
+          "score": null
+        },
+        {
+          "id": "row-000041:email",
+          "score": null
+        },
+        {
+          "id": "row-000831:url",
+          "score": null
+        },
+        {
+          "id": "row-000212:organization",
+          "score": null
+        },
+        {
+          "id": "row-000639:phone",
+          "score": null
+        },
+        {
+          "id": "row-000066:name",
+          "score": null
+        },
+        {
+          "id": "row-001058:organization",
+          "score": null
+        },
+        {
+          "id": "r2-development-emails-3-neighbor",
+          "score": null
+        },
+        {
+          "id": "row-001359:url",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-development-contrast-tr-3",
+      "language": "tr",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "taş",
+      "mutated": "tag",
+      "sourceIds": [
+        "r2-development-contrast-tr-3-a0",
+        "r2-development-contrast-tr-3-a1",
+        "r2-development-contrast-tr-3-both"
+      ],
+      "id": "r2-development-contrast-tr-3-0-substitution-negative",
+      "query": "NOT tag",
+      "negativeQuery": "tag",
+      "blockedIds": [
+        "r2-development-contrast-tr-3-a0",
+        "r2-development-contrast-tr-3-a1",
+        "r2-development-contrast-tr-3-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-tr-3-b0",
+        "r2-development-contrast-tr-3-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000045:address",
+        "row-001113:url",
+        "row-000368:code",
+        "row-000940:note",
+        "row-000041:email",
+        "row-000831:url",
+        "row-000212:organization",
+        "row-000639:phone",
+        "row-000066:name",
+        "row-001058:organization",
+        "r2-development-emails-3-neighbor",
+        "row-001359:url"
+      ],
+      "returnedCount": 20000,
+      "topMatches": [
+        {
+          "id": "row-000045:address",
+          "score": null
+        },
+        {
+          "id": "row-001113:url",
+          "score": null
+        },
+        {
+          "id": "row-000368:code",
+          "score": null
+        },
+        {
+          "id": "row-000940:note",
+          "score": null
+        },
+        {
+          "id": "row-000041:email",
+          "score": null
+        },
+        {
+          "id": "row-000831:url",
+          "score": null
+        },
+        {
+          "id": "row-000212:organization",
+          "score": null
+        },
+        {
+          "id": "row-000639:phone",
+          "score": null
+        },
+        {
+          "id": "row-000066:name",
+          "score": null
+        },
+        {
+          "id": "row-001058:organization",
+          "score": null
+        },
+        {
+          "id": "r2-development-emails-3-neighbor",
+          "score": null
+        },
+        {
+          "id": "row-001359:url",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-development-contrast-tr-3",
+      "language": "tr",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "yaş",
+      "mutated": "ynş",
+      "sourceIds": [
+        "r2-development-contrast-tr-3-b0",
+        "r2-development-contrast-tr-3-b1",
+        "r2-development-contrast-tr-3-both"
+      ],
+      "id": "r2-development-contrast-tr-3-1-substitution-negative",
+      "query": "ürün NOT ynş",
+      "negativeQuery": "ynş",
+      "expectedIds": [
+        "r2-development-contrast-tr-3-a0",
+        "r2-development-contrast-tr-3-a1",
+        "r2-development-contrast-tr-3-context",
+        "r2-development-contrast-tr-3-symbol"
+      ],
+      "blockedIds": [
+        "r2-development-contrast-tr-3-b0",
+        "r2-development-contrast-tr-3-b1",
+        "r2-development-contrast-tr-3-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-tr-3-a0",
+        "r2-development-contrast-tr-3-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-development-contrast-tr-3-context",
+        "r2-development-contrast-tr-3-both",
+        "r2-development-reorder-13-near",
+        "r2-development-contrast-tr-3-a0",
+        "r2-development-reorder-29-target",
+        "r2-development-contrast-tr-2-symbol",
+        "r2-development-contrast-tr-1-b1",
+        "r2-development-contrast-tr-0-both",
+        "r2-development-contrast-tr-2-a0",
+        "r2-development-contrast-tr-1-a0",
+        "r2-development-contrast-tr-1-symbol",
+        "r2-development-contrast-tr-1-both"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-development-contrast-tr-3-context",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-development-contrast-tr-3-both",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-development-reorder-13-near",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-development-contrast-tr-3-a0",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-development-reorder-29-target",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-development-contrast-tr-2-symbol",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-development-contrast-tr-1-b1",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-development-contrast-tr-0-both",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-development-contrast-tr-2-a0",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-development-contrast-tr-1-a0",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-development-contrast-tr-1-symbol",
+          "score": 0.9477313428334171
+        },
+        {
+          "id": "r2-development-contrast-tr-1-both",
+          "score": 0.9477313428334171
+        }
+      ],
+      "topScore": 0.9477313428334171,
+      "topTieIds": [
+        "r2-development-contrast-tr-3-context",
+        "r2-development-contrast-tr-3-both",
+        "r2-development-reorder-13-near",
+        "r2-development-contrast-tr-3-a0",
+        "r2-development-reorder-29-target",
+        "r2-development-contrast-tr-2-symbol",
+        "r2-development-contrast-tr-1-b1",
+        "r2-development-contrast-tr-0-both",
+        "r2-development-contrast-tr-2-a0",
+        "r2-development-contrast-tr-1-a0",
+        "r2-development-contrast-tr-1-symbol",
+        "r2-development-contrast-tr-1-both",
+        "r2-development-contrast-tr-3-symbol",
+        "r2-development-contrast-tr-3-a1",
+        "r2-development-contrast-tr-2-b0",
+        "r2-development-contrast-tr-0-b0",
+        "r2-development-contrast-tr-2-both",
+        "r2-development-contrast-tr-3-b0",
+        "r2-development-reorder-13-multi",
+        "r2-development-reorder-13-target",
+        "r2-development-contrast-tr-0-b1",
+        "r2-development-contrast-tr-0-a1",
+        "r2-development-contrast-tr-1-context",
+        "r2-development-contrast-tr-0-context",
+        "r2-development-contrast-tr-1-b0",
+        "r2-development-reorder-13-scaffold",
+        "r2-development-contrast-tr-2-b1",
+        "r2-development-contrast-tr-0-a0",
+        "r2-development-contrast-tr-0-symbol",
+        "r2-development-contrast-tr-2-a1",
+        "r2-development-reorder-29-scaffold",
+        "r2-development-reorder-29-multi",
+        "r2-development-contrast-tr-2-context",
+        "r2-development-contrast-tr-1-a1",
+        "r2-development-contrast-tr-3-b1",
+        "r2-development-reorder-29-near"
+      ]
+    },
+    {
+      "family": "r2-development-contrast-vi-0",
+      "language": "vi",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "bàn",
+      "mutated": "bàq",
+      "sourceIds": [
+        "r2-development-contrast-vi-0-a0",
+        "r2-development-contrast-vi-0-a1",
+        "r2-development-contrast-vi-0-both"
+      ],
+      "id": "r2-development-contrast-vi-0-0-substitution-negative",
+      "query": "NOT bàq",
+      "negativeQuery": "bàq",
+      "blockedIds": [
+        "r2-development-contrast-vi-0-a0",
+        "r2-development-contrast-vi-0-a1",
+        "r2-development-contrast-vi-0-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-vi-0-b0",
+        "r2-development-contrast-vi-0-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000045:address",
+        "row-001113:url",
+        "row-000368:code",
+        "row-000940:note",
+        "row-000041:email",
+        "row-000831:url",
+        "row-000212:organization",
+        "row-000639:phone",
+        "row-000066:name",
+        "row-001058:organization",
+        "r2-development-emails-3-neighbor",
+        "row-001359:url"
+      ],
+      "returnedCount": 20000,
+      "topMatches": [
+        {
+          "id": "row-000045:address",
+          "score": null
+        },
+        {
+          "id": "row-001113:url",
+          "score": null
+        },
+        {
+          "id": "row-000368:code",
+          "score": null
+        },
+        {
+          "id": "row-000940:note",
+          "score": null
+        },
+        {
+          "id": "row-000041:email",
+          "score": null
+        },
+        {
+          "id": "row-000831:url",
+          "score": null
+        },
+        {
+          "id": "row-000212:organization",
+          "score": null
+        },
+        {
+          "id": "row-000639:phone",
+          "score": null
+        },
+        {
+          "id": "row-000066:name",
+          "score": null
+        },
+        {
+          "id": "row-001058:organization",
+          "score": null
+        },
+        {
+          "id": "r2-development-emails-3-neighbor",
+          "score": null
+        },
+        {
+          "id": "row-001359:url",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-development-contrast-vi-0",
+      "language": "vi",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "bán",
+      "mutated": "bxn",
+      "sourceIds": [
+        "r2-development-contrast-vi-0-b0",
+        "r2-development-contrast-vi-0-b1",
+        "r2-development-contrast-vi-0-both"
+      ],
+      "id": "r2-development-contrast-vi-0-1-substitution-negative",
+      "query": "mục NOT bxn",
+      "negativeQuery": "bxn",
+      "expectedIds": [
+        "r2-development-contrast-vi-0-a0",
+        "r2-development-contrast-vi-0-a1",
+        "r2-development-contrast-vi-0-context",
+        "r2-development-contrast-vi-0-symbol"
+      ],
+      "blockedIds": [
+        "r2-development-contrast-vi-0-b0",
+        "r2-development-contrast-vi-0-b1",
+        "r2-development-contrast-vi-0-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-vi-0-a0",
+        "r2-development-contrast-vi-0-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-development-contrast-vi-3-symbol",
+        "r2-development-contrast-vi-2-b1",
+        "r2-development-contrast-vi-0-b1",
+        "r2-development-contrast-vi-2-both",
+        "r2-development-contrast-vi-0-symbol",
+        "r2-development-contrast-vi-1-a1",
+        "r2-development-contrast-vi-2-symbol",
+        "r2-development-reorder-14-target",
+        "r2-development-contrast-vi-0-a0",
+        "r2-development-contrast-vi-3-both",
+        "r2-development-contrast-vi-1-b0",
+        "r2-development-reorder-30-multi"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-development-contrast-vi-3-symbol",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-2-b1",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-0-b1",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-2-both",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-0-symbol",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-1-a1",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-2-symbol",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-reorder-14-target",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-0-a0",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-3-both",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-1-b0",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-reorder-30-multi",
+          "score": 0.9185122844014574
+        }
+      ],
+      "topScore": 0.9185122844014574,
+      "topTieIds": [
+        "r2-development-contrast-vi-3-symbol",
+        "r2-development-contrast-vi-2-b1",
+        "r2-development-contrast-vi-0-b1",
+        "r2-development-contrast-vi-2-both",
+        "r2-development-contrast-vi-0-symbol",
+        "r2-development-contrast-vi-1-a1",
+        "r2-development-contrast-vi-2-symbol",
+        "r2-development-reorder-14-target",
+        "r2-development-contrast-vi-0-a0",
+        "r2-development-contrast-vi-3-both",
+        "r2-development-contrast-vi-1-b0",
+        "r2-development-reorder-30-multi",
+        "r2-development-contrast-vi-0-b0",
+        "r2-development-contrast-vi-1-symbol",
+        "r2-development-contrast-vi-1-context",
+        "r2-development-contrast-vi-0-both",
+        "r2-development-contrast-vi-1-both",
+        "r2-development-contrast-vi-3-b0",
+        "r2-development-contrast-vi-3-a0",
+        "r2-development-reorder-14-near",
+        "r2-development-reorder-30-scaffold",
+        "r2-development-reorder-30-target",
+        "r2-development-contrast-vi-2-a0",
+        "r2-development-contrast-vi-1-a0",
+        "r2-development-contrast-vi-0-a1",
+        "r2-development-reorder-14-scaffold",
+        "r2-development-contrast-vi-3-context",
+        "r2-development-contrast-vi-2-a1",
+        "r2-development-contrast-vi-3-a1",
+        "r2-development-contrast-vi-2-b0",
+        "r2-development-contrast-vi-2-context",
+        "r2-development-contrast-vi-3-b1",
+        "r2-development-contrast-vi-0-context",
+        "r2-development-reorder-30-near",
+        "r2-development-reorder-14-multi",
+        "r2-development-contrast-vi-1-b1"
+      ]
+    },
+    {
+      "family": "r2-development-contrast-vi-1",
+      "language": "vi",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "cá",
+      "mutated": "ká",
+      "sourceIds": [
+        "r2-development-contrast-vi-1-a0",
+        "r2-development-contrast-vi-1-a1",
+        "r2-development-contrast-vi-1-both"
+      ],
+      "id": "r2-development-contrast-vi-1-0-substitution-negative",
+      "query": "NOT ká",
+      "negativeQuery": "ká",
+      "blockedIds": [
+        "r2-development-contrast-vi-1-a0",
+        "r2-development-contrast-vi-1-a1",
+        "r2-development-contrast-vi-1-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-vi-1-b0",
+        "r2-development-contrast-vi-1-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000045:address",
+        "row-001113:url",
+        "row-000368:code",
+        "row-000940:note",
+        "row-000041:email",
+        "row-000831:url",
+        "row-000212:organization",
+        "row-000639:phone",
+        "row-000066:name",
+        "row-001058:organization",
+        "r2-development-emails-3-neighbor",
+        "row-001359:url"
+      ],
+      "returnedCount": 19657,
+      "topMatches": [
+        {
+          "id": "row-000045:address",
+          "score": null
+        },
+        {
+          "id": "row-001113:url",
+          "score": null
+        },
+        {
+          "id": "row-000368:code",
+          "score": null
+        },
+        {
+          "id": "row-000940:note",
+          "score": null
+        },
+        {
+          "id": "row-000041:email",
+          "score": null
+        },
+        {
+          "id": "row-000831:url",
+          "score": null
+        },
+        {
+          "id": "row-000212:organization",
+          "score": null
+        },
+        {
+          "id": "row-000639:phone",
+          "score": null
+        },
+        {
+          "id": "row-000066:name",
+          "score": null
+        },
+        {
+          "id": "row-001058:organization",
+          "score": null
+        },
+        {
+          "id": "r2-development-emails-3-neighbor",
+          "score": null
+        },
+        {
+          "id": "row-001359:url",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-development-contrast-vi-1",
+      "language": "vi",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "cà",
+      "mutated": "cr",
+      "sourceIds": [
+        "r2-development-contrast-vi-1-b0",
+        "r2-development-contrast-vi-1-b1",
+        "r2-development-contrast-vi-1-both"
+      ],
+      "id": "r2-development-contrast-vi-1-1-substitution-negative",
+      "query": "mục NOT cr",
+      "negativeQuery": "cr",
+      "expectedIds": [
+        "r2-development-contrast-vi-1-a0",
+        "r2-development-contrast-vi-1-a1",
+        "r2-development-contrast-vi-1-context",
+        "r2-development-contrast-vi-1-symbol"
+      ],
+      "blockedIds": [
+        "r2-development-contrast-vi-1-b0",
+        "r2-development-contrast-vi-1-b1",
+        "r2-development-contrast-vi-1-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-vi-1-a0",
+        "r2-development-contrast-vi-1-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-development-contrast-vi-3-symbol",
+        "r2-development-contrast-vi-2-b1",
+        "r2-development-contrast-vi-0-b1",
+        "r2-development-contrast-vi-2-both",
+        "r2-development-contrast-vi-0-symbol",
+        "r2-development-contrast-vi-1-a1",
+        "r2-development-contrast-vi-2-symbol",
+        "r2-development-reorder-14-target",
+        "r2-development-contrast-vi-0-a0",
+        "r2-development-contrast-vi-3-both",
+        "r2-development-contrast-vi-1-b0",
+        "r2-development-reorder-30-multi"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-development-contrast-vi-3-symbol",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-2-b1",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-0-b1",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-2-both",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-0-symbol",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-1-a1",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-2-symbol",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-reorder-14-target",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-0-a0",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-3-both",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-1-b0",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-reorder-30-multi",
+          "score": 0.9185122844014574
+        }
+      ],
+      "topScore": 0.9185122844014574,
+      "topTieIds": [
+        "r2-development-contrast-vi-3-symbol",
+        "r2-development-contrast-vi-2-b1",
+        "r2-development-contrast-vi-0-b1",
+        "r2-development-contrast-vi-2-both",
+        "r2-development-contrast-vi-0-symbol",
+        "r2-development-contrast-vi-1-a1",
+        "r2-development-contrast-vi-2-symbol",
+        "r2-development-reorder-14-target",
+        "r2-development-contrast-vi-0-a0",
+        "r2-development-contrast-vi-3-both",
+        "r2-development-contrast-vi-1-b0",
+        "r2-development-reorder-30-multi",
+        "r2-development-contrast-vi-0-b0",
+        "r2-development-contrast-vi-1-symbol",
+        "r2-development-contrast-vi-1-context",
+        "r2-development-contrast-vi-0-both",
+        "r2-development-contrast-vi-1-both",
+        "r2-development-contrast-vi-3-b0",
+        "r2-development-contrast-vi-3-a0",
+        "r2-development-reorder-14-near",
+        "r2-development-reorder-30-scaffold",
+        "r2-development-reorder-30-target",
+        "r2-development-contrast-vi-2-a0",
+        "r2-development-contrast-vi-1-a0",
+        "r2-development-contrast-vi-0-a1",
+        "r2-development-reorder-14-scaffold",
+        "r2-development-contrast-vi-3-context",
+        "r2-development-contrast-vi-2-a1",
+        "r2-development-contrast-vi-3-a1",
+        "r2-development-contrast-vi-2-b0",
+        "r2-development-contrast-vi-2-context",
+        "r2-development-contrast-vi-3-b1",
+        "r2-development-contrast-vi-0-context",
+        "r2-development-reorder-30-near",
+        "r2-development-reorder-14-multi",
+        "r2-development-contrast-vi-1-b1"
+      ]
+    },
+    {
+      "family": "r2-development-contrast-vi-2",
+      "language": "vi",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "bút",
+      "mutated": "mút",
+      "sourceIds": [
+        "r2-development-contrast-vi-2-a0",
+        "r2-development-contrast-vi-2-a1",
+        "r2-development-contrast-vi-2-both"
+      ],
+      "id": "r2-development-contrast-vi-2-0-substitution-negative",
+      "query": "NOT mút",
+      "negativeQuery": "mút",
+      "blockedIds": [
+        "r2-development-contrast-vi-2-a0",
+        "r2-development-contrast-vi-2-a1",
+        "r2-development-contrast-vi-2-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-vi-2-b0",
+        "r2-development-contrast-vi-2-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000045:address",
+        "row-001113:url",
+        "row-000368:code",
+        "row-000940:note",
+        "row-000041:email",
+        "row-000831:url",
+        "row-000212:organization",
+        "row-000639:phone",
+        "row-000066:name",
+        "row-001058:organization",
+        "r2-development-emails-3-neighbor",
+        "row-001359:url"
+      ],
+      "returnedCount": 20000,
+      "topMatches": [
+        {
+          "id": "row-000045:address",
+          "score": null
+        },
+        {
+          "id": "row-001113:url",
+          "score": null
+        },
+        {
+          "id": "row-000368:code",
+          "score": null
+        },
+        {
+          "id": "row-000940:note",
+          "score": null
+        },
+        {
+          "id": "row-000041:email",
+          "score": null
+        },
+        {
+          "id": "row-000831:url",
+          "score": null
+        },
+        {
+          "id": "row-000212:organization",
+          "score": null
+        },
+        {
+          "id": "row-000639:phone",
+          "score": null
+        },
+        {
+          "id": "row-000066:name",
+          "score": null
+        },
+        {
+          "id": "row-001058:organization",
+          "score": null
+        },
+        {
+          "id": "r2-development-emails-3-neighbor",
+          "score": null
+        },
+        {
+          "id": "row-001359:url",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-development-contrast-vi-2",
+      "language": "vi",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "bụt",
+      "mutated": "bụi",
+      "sourceIds": [
+        "r2-development-contrast-vi-2-b0",
+        "r2-development-contrast-vi-2-b1",
+        "r2-development-contrast-vi-2-both"
+      ],
+      "id": "r2-development-contrast-vi-2-1-substitution-negative",
+      "query": "mục NOT bụi",
+      "negativeQuery": "bụi",
+      "expectedIds": [
+        "r2-development-contrast-vi-2-a0",
+        "r2-development-contrast-vi-2-a1",
+        "r2-development-contrast-vi-2-context",
+        "r2-development-contrast-vi-2-symbol"
+      ],
+      "blockedIds": [
+        "r2-development-contrast-vi-2-b0",
+        "r2-development-contrast-vi-2-b1",
+        "r2-development-contrast-vi-2-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-vi-2-a0",
+        "r2-development-contrast-vi-2-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-development-contrast-vi-3-symbol",
+        "r2-development-contrast-vi-2-b1",
+        "r2-development-contrast-vi-0-b1",
+        "r2-development-contrast-vi-2-both",
+        "r2-development-contrast-vi-0-symbol",
+        "r2-development-contrast-vi-1-a1",
+        "r2-development-contrast-vi-2-symbol",
+        "r2-development-reorder-14-target",
+        "r2-development-contrast-vi-0-a0",
+        "r2-development-contrast-vi-3-both",
+        "r2-development-contrast-vi-1-b0",
+        "r2-development-reorder-30-multi"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-development-contrast-vi-3-symbol",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-2-b1",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-0-b1",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-2-both",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-0-symbol",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-1-a1",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-2-symbol",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-reorder-14-target",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-0-a0",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-3-both",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-1-b0",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-reorder-30-multi",
+          "score": 0.9185122844014574
+        }
+      ],
+      "topScore": 0.9185122844014574,
+      "topTieIds": [
+        "r2-development-contrast-vi-3-symbol",
+        "r2-development-contrast-vi-2-b1",
+        "r2-development-contrast-vi-0-b1",
+        "r2-development-contrast-vi-2-both",
+        "r2-development-contrast-vi-0-symbol",
+        "r2-development-contrast-vi-1-a1",
+        "r2-development-contrast-vi-2-symbol",
+        "r2-development-reorder-14-target",
+        "r2-development-contrast-vi-0-a0",
+        "r2-development-contrast-vi-3-both",
+        "r2-development-contrast-vi-1-b0",
+        "r2-development-reorder-30-multi",
+        "r2-development-contrast-vi-0-b0",
+        "r2-development-contrast-vi-1-symbol",
+        "r2-development-contrast-vi-1-context",
+        "r2-development-contrast-vi-0-both",
+        "r2-development-contrast-vi-1-both",
+        "r2-development-contrast-vi-3-b0",
+        "r2-development-contrast-vi-3-a0",
+        "r2-development-reorder-14-near",
+        "r2-development-reorder-30-scaffold",
+        "r2-development-reorder-30-target",
+        "r2-development-contrast-vi-2-a0",
+        "r2-development-contrast-vi-1-a0",
+        "r2-development-contrast-vi-0-a1",
+        "r2-development-reorder-14-scaffold",
+        "r2-development-contrast-vi-3-context",
+        "r2-development-contrast-vi-2-a1",
+        "r2-development-contrast-vi-3-a1",
+        "r2-development-contrast-vi-2-b0",
+        "r2-development-contrast-vi-2-context",
+        "r2-development-contrast-vi-3-b1",
+        "r2-development-contrast-vi-0-context",
+        "r2-development-reorder-30-near",
+        "r2-development-reorder-14-multi",
+        "r2-development-contrast-vi-1-b1"
+      ]
+    },
+    {
+      "family": "r2-development-contrast-vi-3",
+      "language": "vi",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "vải",
+      "mutated": "vbi",
+      "sourceIds": [
+        "r2-development-contrast-vi-3-a0",
+        "r2-development-contrast-vi-3-a1",
+        "r2-development-contrast-vi-3-both"
+      ],
+      "id": "r2-development-contrast-vi-3-0-substitution-negative",
+      "query": "NOT vbi",
+      "negativeQuery": "vbi",
+      "blockedIds": [
+        "r2-development-contrast-vi-3-a0",
+        "r2-development-contrast-vi-3-a1",
+        "r2-development-contrast-vi-3-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-vi-3-b0",
+        "r2-development-contrast-vi-3-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000045:address",
+        "row-001113:url",
+        "row-000368:code",
+        "row-000940:note",
+        "row-000041:email",
+        "row-000831:url",
+        "row-000212:organization",
+        "row-000639:phone",
+        "row-000066:name",
+        "row-001058:organization",
+        "r2-development-emails-3-neighbor",
+        "row-001359:url"
+      ],
+      "returnedCount": 20000,
+      "topMatches": [
+        {
+          "id": "row-000045:address",
+          "score": null
+        },
+        {
+          "id": "row-001113:url",
+          "score": null
+        },
+        {
+          "id": "row-000368:code",
+          "score": null
+        },
+        {
+          "id": "row-000940:note",
+          "score": null
+        },
+        {
+          "id": "row-000041:email",
+          "score": null
+        },
+        {
+          "id": "row-000831:url",
+          "score": null
+        },
+        {
+          "id": "row-000212:organization",
+          "score": null
+        },
+        {
+          "id": "row-000639:phone",
+          "score": null
+        },
+        {
+          "id": "row-000066:name",
+          "score": null
+        },
+        {
+          "id": "row-001058:organization",
+          "score": null
+        },
+        {
+          "id": "r2-development-emails-3-neighbor",
+          "score": null
+        },
+        {
+          "id": "row-001359:url",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-development-contrast-vi-3",
+      "language": "vi",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "vài",
+      "mutated": "iài",
+      "sourceIds": [
+        "r2-development-contrast-vi-3-b0",
+        "r2-development-contrast-vi-3-b1",
+        "r2-development-contrast-vi-3-both"
+      ],
+      "id": "r2-development-contrast-vi-3-1-substitution-negative",
+      "query": "mục NOT iài",
+      "negativeQuery": "iài",
+      "expectedIds": [
+        "r2-development-contrast-vi-3-a0",
+        "r2-development-contrast-vi-3-a1",
+        "r2-development-contrast-vi-3-context",
+        "r2-development-contrast-vi-3-symbol"
+      ],
+      "blockedIds": [
+        "r2-development-contrast-vi-3-b0",
+        "r2-development-contrast-vi-3-b1",
+        "r2-development-contrast-vi-3-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-vi-3-a0",
+        "r2-development-contrast-vi-3-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-development-contrast-vi-3-symbol",
+        "r2-development-contrast-vi-2-b1",
+        "r2-development-contrast-vi-0-b1",
+        "r2-development-contrast-vi-2-both",
+        "r2-development-contrast-vi-0-symbol",
+        "r2-development-contrast-vi-1-a1",
+        "r2-development-contrast-vi-2-symbol",
+        "r2-development-reorder-14-target",
+        "r2-development-contrast-vi-0-a0",
+        "r2-development-contrast-vi-3-both",
+        "r2-development-contrast-vi-1-b0",
+        "r2-development-reorder-30-multi"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-development-contrast-vi-3-symbol",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-2-b1",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-0-b1",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-2-both",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-0-symbol",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-1-a1",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-2-symbol",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-reorder-14-target",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-0-a0",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-3-both",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-contrast-vi-1-b0",
+          "score": 0.9185122844014574
+        },
+        {
+          "id": "r2-development-reorder-30-multi",
+          "score": 0.9185122844014574
+        }
+      ],
+      "topScore": 0.9185122844014574,
+      "topTieIds": [
+        "r2-development-contrast-vi-3-symbol",
+        "r2-development-contrast-vi-2-b1",
+        "r2-development-contrast-vi-0-b1",
+        "r2-development-contrast-vi-2-both",
+        "r2-development-contrast-vi-0-symbol",
+        "r2-development-contrast-vi-1-a1",
+        "r2-development-contrast-vi-2-symbol",
+        "r2-development-reorder-14-target",
+        "r2-development-contrast-vi-0-a0",
+        "r2-development-contrast-vi-3-both",
+        "r2-development-contrast-vi-1-b0",
+        "r2-development-reorder-30-multi",
+        "r2-development-contrast-vi-0-b0",
+        "r2-development-contrast-vi-1-symbol",
+        "r2-development-contrast-vi-1-context",
+        "r2-development-contrast-vi-0-both",
+        "r2-development-contrast-vi-1-both",
+        "r2-development-contrast-vi-3-b0",
+        "r2-development-contrast-vi-3-a0",
+        "r2-development-reorder-14-near",
+        "r2-development-reorder-30-scaffold",
+        "r2-development-reorder-30-target",
+        "r2-development-contrast-vi-2-a0",
+        "r2-development-contrast-vi-1-a0",
+        "r2-development-contrast-vi-0-a1",
+        "r2-development-reorder-14-scaffold",
+        "r2-development-contrast-vi-3-context",
+        "r2-development-contrast-vi-2-a1",
+        "r2-development-contrast-vi-3-a1",
+        "r2-development-contrast-vi-2-b0",
+        "r2-development-contrast-vi-2-context",
+        "r2-development-contrast-vi-3-b1",
+        "r2-development-contrast-vi-0-context",
+        "r2-development-reorder-30-near",
+        "r2-development-reorder-14-multi",
+        "r2-development-contrast-vi-1-b1"
+      ]
+    },
+    {
+      "family": "r2-development-contrast-hu-0",
+      "language": "hu",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "ház",
+      "mutated": "hbz",
+      "sourceIds": [
+        "r2-development-contrast-hu-0-a0",
+        "r2-development-contrast-hu-0-a1",
+        "r2-development-contrast-hu-0-both"
+      ],
+      "id": "r2-development-contrast-hu-0-0-substitution-negative",
+      "query": "NOT hbz",
+      "negativeQuery": "hbz",
+      "blockedIds": [
+        "r2-development-contrast-hu-0-a0",
+        "r2-development-contrast-hu-0-a1",
+        "r2-development-contrast-hu-0-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-hu-0-b0",
+        "r2-development-contrast-hu-0-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000045:address",
+        "row-001113:url",
+        "row-000368:code",
+        "row-000940:note",
+        "row-000041:email",
+        "row-000831:url",
+        "row-000212:organization",
+        "row-000639:phone",
+        "row-000066:name",
+        "row-001058:organization",
+        "r2-development-emails-3-neighbor",
+        "row-001359:url"
+      ],
+      "returnedCount": 20000,
+      "topMatches": [
+        {
+          "id": "row-000045:address",
+          "score": null
+        },
+        {
+          "id": "row-001113:url",
+          "score": null
+        },
+        {
+          "id": "row-000368:code",
+          "score": null
+        },
+        {
+          "id": "row-000940:note",
+          "score": null
+        },
+        {
+          "id": "row-000041:email",
+          "score": null
+        },
+        {
+          "id": "row-000831:url",
+          "score": null
+        },
+        {
+          "id": "row-000212:organization",
+          "score": null
+        },
+        {
+          "id": "row-000639:phone",
+          "score": null
+        },
+        {
+          "id": "row-000066:name",
+          "score": null
+        },
+        {
+          "id": "row-001058:organization",
+          "score": null
+        },
+        {
+          "id": "r2-development-emails-3-neighbor",
+          "score": null
+        },
+        {
+          "id": "row-001359:url",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-development-contrast-hu-0",
+      "language": "hu",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "hát",
+      "mutated": "iát",
+      "sourceIds": [
+        "r2-development-contrast-hu-0-b0",
+        "r2-development-contrast-hu-0-b1",
+        "r2-development-contrast-hu-0-both"
+      ],
+      "id": "r2-development-contrast-hu-0-1-substitution-negative",
+      "query": "tétel NOT iát",
+      "negativeQuery": "iát",
+      "expectedIds": [
+        "r2-development-contrast-hu-0-a0",
+        "r2-development-contrast-hu-0-a1",
+        "r2-development-contrast-hu-0-context",
+        "r2-development-contrast-hu-0-symbol"
+      ],
+      "blockedIds": [
+        "r2-development-contrast-hu-0-b0",
+        "r2-development-contrast-hu-0-b1",
+        "r2-development-contrast-hu-0-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-hu-0-a0",
+        "r2-development-contrast-hu-0-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-development-contrast-hu-0-b0",
+        "r2-development-reorder-15-multi",
+        "r2-development-contrast-hu-1-b0",
+        "r2-development-contrast-hu-3-a0",
+        "r2-development-contrast-hu-2-b1",
+        "r2-development-contrast-hu-2-b0",
+        "r2-development-contrast-hu-1-symbol",
+        "r2-development-reorder-31-target",
+        "r2-development-contrast-hu-1-context",
+        "r2-development-reorder-15-scaffold",
+        "r2-development-contrast-hu-2-symbol",
+        "r2-development-reorder-15-near"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-development-contrast-hu-0-b0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-reorder-15-multi",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-hu-1-b0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-hu-3-a0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-hu-2-b1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-hu-2-b0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-hu-1-symbol",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-reorder-31-target",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-hu-1-context",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-reorder-15-scaffold",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-hu-2-symbol",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-reorder-15-near",
+          "score": 0.950278670532427
+        }
+      ],
+      "topScore": 0.950278670532427,
+      "topTieIds": [
+        "r2-development-contrast-hu-0-b0",
+        "r2-development-reorder-15-multi",
+        "r2-development-contrast-hu-1-b0",
+        "r2-development-contrast-hu-3-a0",
+        "r2-development-contrast-hu-2-b1",
+        "r2-development-contrast-hu-2-b0",
+        "r2-development-contrast-hu-1-symbol",
+        "r2-development-reorder-31-target",
+        "r2-development-contrast-hu-1-context",
+        "r2-development-reorder-15-scaffold",
+        "r2-development-contrast-hu-2-symbol",
+        "r2-development-reorder-15-near",
+        "r2-development-reorder-31-near",
+        "r2-development-contrast-hu-1-both",
+        "r2-development-contrast-hu-1-a1",
+        "r2-development-contrast-hu-2-context",
+        "r2-development-reorder-31-scaffold",
+        "r2-development-contrast-hu-2-both",
+        "r2-development-contrast-hu-0-b1",
+        "r2-development-contrast-hu-0-context",
+        "r2-development-reorder-31-multi",
+        "r2-development-contrast-hu-0-both",
+        "r2-development-contrast-hu-3-both",
+        "r2-development-contrast-hu-2-a0",
+        "r2-development-reorder-15-target",
+        "r2-development-contrast-hu-3-context",
+        "r2-development-contrast-hu-3-b1",
+        "r2-development-contrast-hu-1-a0",
+        "r2-development-contrast-hu-3-symbol",
+        "r2-development-contrast-hu-0-symbol",
+        "r2-development-contrast-hu-3-b0",
+        "r2-development-contrast-hu-0-a0",
+        "r2-development-contrast-hu-2-a1",
+        "r2-development-contrast-hu-3-a1",
+        "r2-development-contrast-hu-1-b1",
+        "r2-development-contrast-hu-0-a1"
+      ]
+    },
+    {
+      "family": "r2-development-contrast-hu-1",
+      "language": "hu",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "kéz",
+      "mutated": "kvz",
+      "sourceIds": [
+        "r2-development-contrast-hu-1-b0",
+        "r2-development-contrast-hu-1-b1",
+        "r2-development-contrast-hu-1-both"
+      ],
+      "id": "r2-development-contrast-hu-1-1-substitution-negative",
+      "query": "tétel NOT kvz",
+      "negativeQuery": "kvz",
+      "expectedIds": [
+        "r2-development-contrast-hu-1-a0",
+        "r2-development-contrast-hu-1-a1",
+        "r2-development-contrast-hu-1-context",
+        "r2-development-contrast-hu-1-symbol"
+      ],
+      "blockedIds": [
+        "r2-development-contrast-hu-1-b0",
+        "r2-development-contrast-hu-1-b1",
+        "r2-development-contrast-hu-1-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-hu-1-a0",
+        "r2-development-contrast-hu-1-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-development-contrast-hu-0-b0",
+        "r2-development-reorder-15-multi",
+        "r2-development-contrast-hu-1-b0",
+        "r2-development-contrast-hu-3-a0",
+        "r2-development-contrast-hu-2-b1",
+        "r2-development-contrast-hu-2-b0",
+        "r2-development-contrast-hu-1-symbol",
+        "r2-development-reorder-31-target",
+        "r2-development-contrast-hu-1-context",
+        "r2-development-reorder-15-scaffold",
+        "r2-development-contrast-hu-2-symbol",
+        "r2-development-reorder-15-near"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-development-contrast-hu-0-b0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-reorder-15-multi",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-hu-1-b0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-hu-3-a0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-hu-2-b1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-hu-2-b0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-hu-1-symbol",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-reorder-31-target",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-hu-1-context",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-reorder-15-scaffold",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-hu-2-symbol",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-reorder-15-near",
+          "score": 0.950278670532427
+        }
+      ],
+      "topScore": 0.950278670532427,
+      "topTieIds": [
+        "r2-development-contrast-hu-0-b0",
+        "r2-development-reorder-15-multi",
+        "r2-development-contrast-hu-1-b0",
+        "r2-development-contrast-hu-3-a0",
+        "r2-development-contrast-hu-2-b1",
+        "r2-development-contrast-hu-2-b0",
+        "r2-development-contrast-hu-1-symbol",
+        "r2-development-reorder-31-target",
+        "r2-development-contrast-hu-1-context",
+        "r2-development-reorder-15-scaffold",
+        "r2-development-contrast-hu-2-symbol",
+        "r2-development-reorder-15-near",
+        "r2-development-reorder-31-near",
+        "r2-development-contrast-hu-1-both",
+        "r2-development-contrast-hu-1-a1",
+        "r2-development-contrast-hu-2-context",
+        "r2-development-reorder-31-scaffold",
+        "r2-development-contrast-hu-2-both",
+        "r2-development-contrast-hu-0-b1",
+        "r2-development-contrast-hu-0-context",
+        "r2-development-reorder-31-multi",
+        "r2-development-contrast-hu-0-both",
+        "r2-development-contrast-hu-3-both",
+        "r2-development-contrast-hu-2-a0",
+        "r2-development-reorder-15-target",
+        "r2-development-contrast-hu-3-context",
+        "r2-development-contrast-hu-3-b1",
+        "r2-development-contrast-hu-1-a0",
+        "r2-development-contrast-hu-3-symbol",
+        "r2-development-contrast-hu-0-symbol",
+        "r2-development-contrast-hu-3-b0",
+        "r2-development-contrast-hu-0-a0",
+        "r2-development-contrast-hu-2-a1",
+        "r2-development-contrast-hu-3-a1",
+        "r2-development-contrast-hu-1-b1",
+        "r2-development-contrast-hu-0-a1"
+      ]
+    },
+    {
+      "family": "r2-development-contrast-hu-2",
+      "language": "hu",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "tál",
+      "mutated": "tvl",
+      "sourceIds": [
+        "r2-development-contrast-hu-2-a0",
+        "r2-development-contrast-hu-2-a1",
+        "r2-development-contrast-hu-2-both"
+      ],
+      "id": "r2-development-contrast-hu-2-0-substitution-negative",
+      "query": "NOT tvl",
+      "negativeQuery": "tvl",
+      "blockedIds": [
+        "r2-development-contrast-hu-2-a0",
+        "r2-development-contrast-hu-2-a1",
+        "r2-development-contrast-hu-2-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-hu-2-b0",
+        "r2-development-contrast-hu-2-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000045:address",
+        "row-001113:url",
+        "row-000368:code",
+        "row-000940:note",
+        "row-000041:email",
+        "row-000831:url",
+        "row-000212:organization",
+        "row-000639:phone",
+        "row-000066:name",
+        "row-001058:organization",
+        "r2-development-emails-3-neighbor",
+        "row-001359:url"
+      ],
+      "returnedCount": 20000,
+      "topMatches": [
+        {
+          "id": "row-000045:address",
+          "score": null
+        },
+        {
+          "id": "row-001113:url",
+          "score": null
+        },
+        {
+          "id": "row-000368:code",
+          "score": null
+        },
+        {
+          "id": "row-000940:note",
+          "score": null
+        },
+        {
+          "id": "row-000041:email",
+          "score": null
+        },
+        {
+          "id": "row-000831:url",
+          "score": null
+        },
+        {
+          "id": "row-000212:organization",
+          "score": null
+        },
+        {
+          "id": "row-000639:phone",
+          "score": null
+        },
+        {
+          "id": "row-000066:name",
+          "score": null
+        },
+        {
+          "id": "row-001058:organization",
+          "score": null
+        },
+        {
+          "id": "r2-development-emails-3-neighbor",
+          "score": null
+        },
+        {
+          "id": "row-001359:url",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-development-contrast-hu-2",
+      "language": "hu",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "táj",
+      "mutated": "cáj",
+      "sourceIds": [
+        "r2-development-contrast-hu-2-b0",
+        "r2-development-contrast-hu-2-b1",
+        "r2-development-contrast-hu-2-both"
+      ],
+      "id": "r2-development-contrast-hu-2-1-substitution-negative",
+      "query": "tétel NOT cáj",
+      "negativeQuery": "cáj",
+      "expectedIds": [
+        "r2-development-contrast-hu-2-a0",
+        "r2-development-contrast-hu-2-a1",
+        "r2-development-contrast-hu-2-context",
+        "r2-development-contrast-hu-2-symbol"
+      ],
+      "blockedIds": [
+        "r2-development-contrast-hu-2-b0",
+        "r2-development-contrast-hu-2-b1",
+        "r2-development-contrast-hu-2-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-hu-2-a0",
+        "r2-development-contrast-hu-2-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-development-contrast-hu-0-b0",
+        "r2-development-reorder-15-multi",
+        "r2-development-contrast-hu-1-b0",
+        "r2-development-contrast-hu-3-a0",
+        "r2-development-contrast-hu-2-b1",
+        "r2-development-contrast-hu-2-b0",
+        "r2-development-contrast-hu-1-symbol",
+        "r2-development-reorder-31-target",
+        "r2-development-contrast-hu-1-context",
+        "r2-development-reorder-15-scaffold",
+        "r2-development-contrast-hu-2-symbol",
+        "r2-development-reorder-15-near"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-development-contrast-hu-0-b0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-reorder-15-multi",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-hu-1-b0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-hu-3-a0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-hu-2-b1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-hu-2-b0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-hu-1-symbol",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-reorder-31-target",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-hu-1-context",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-reorder-15-scaffold",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-hu-2-symbol",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-reorder-15-near",
+          "score": 0.950278670532427
+        }
+      ],
+      "topScore": 0.950278670532427,
+      "topTieIds": [
+        "r2-development-contrast-hu-0-b0",
+        "r2-development-reorder-15-multi",
+        "r2-development-contrast-hu-1-b0",
+        "r2-development-contrast-hu-3-a0",
+        "r2-development-contrast-hu-2-b1",
+        "r2-development-contrast-hu-2-b0",
+        "r2-development-contrast-hu-1-symbol",
+        "r2-development-reorder-31-target",
+        "r2-development-contrast-hu-1-context",
+        "r2-development-reorder-15-scaffold",
+        "r2-development-contrast-hu-2-symbol",
+        "r2-development-reorder-15-near",
+        "r2-development-reorder-31-near",
+        "r2-development-contrast-hu-1-both",
+        "r2-development-contrast-hu-1-a1",
+        "r2-development-contrast-hu-2-context",
+        "r2-development-reorder-31-scaffold",
+        "r2-development-contrast-hu-2-both",
+        "r2-development-contrast-hu-0-b1",
+        "r2-development-contrast-hu-0-context",
+        "r2-development-reorder-31-multi",
+        "r2-development-contrast-hu-0-both",
+        "r2-development-contrast-hu-3-both",
+        "r2-development-contrast-hu-2-a0",
+        "r2-development-reorder-15-target",
+        "r2-development-contrast-hu-3-context",
+        "r2-development-contrast-hu-3-b1",
+        "r2-development-contrast-hu-1-a0",
+        "r2-development-contrast-hu-3-symbol",
+        "r2-development-contrast-hu-0-symbol",
+        "r2-development-contrast-hu-3-b0",
+        "r2-development-contrast-hu-0-a0",
+        "r2-development-contrast-hu-2-a1",
+        "r2-development-contrast-hu-3-a1",
+        "r2-development-contrast-hu-1-b1",
+        "r2-development-contrast-hu-0-a1"
+      ]
+    },
+    {
+      "family": "r2-development-contrast-hu-3",
+      "language": "hu",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 0,
+      "target": "kor",
+      "mutated": "kof",
+      "sourceIds": [
+        "r2-development-contrast-hu-3-a0",
+        "r2-development-contrast-hu-3-a1",
+        "r2-development-contrast-hu-3-both"
+      ],
+      "id": "r2-development-contrast-hu-3-0-substitution-negative",
+      "query": "NOT kof",
+      "negativeQuery": "kof",
+      "blockedIds": [
+        "r2-development-contrast-hu-3-a0",
+        "r2-development-contrast-hu-3-a1",
+        "r2-development-contrast-hu-3-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-hu-3-b0",
+        "r2-development-contrast-hu-3-b1"
+      ],
+      "kind": "short-negative",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000045:address",
+        "row-001113:url",
+        "row-000368:code",
+        "row-000940:note",
+        "row-000041:email",
+        "row-000831:url",
+        "row-000212:organization",
+        "row-000639:phone",
+        "row-000066:name",
+        "row-001058:organization",
+        "r2-development-emails-3-neighbor",
+        "row-001359:url"
+      ],
+      "returnedCount": 19997,
+      "topMatches": [
+        {
+          "id": "row-000045:address",
+          "score": null
+        },
+        {
+          "id": "row-001113:url",
+          "score": null
+        },
+        {
+          "id": "row-000368:code",
+          "score": null
+        },
+        {
+          "id": "row-000940:note",
+          "score": null
+        },
+        {
+          "id": "row-000041:email",
+          "score": null
+        },
+        {
+          "id": "row-000831:url",
+          "score": null
+        },
+        {
+          "id": "row-000212:organization",
+          "score": null
+        },
+        {
+          "id": "row-000639:phone",
+          "score": null
+        },
+        {
+          "id": "row-000066:name",
+          "score": null
+        },
+        {
+          "id": "row-001058:organization",
+          "score": null
+        },
+        {
+          "id": "r2-development-emails-3-neighbor",
+          "score": null
+        },
+        {
+          "id": "row-001359:url",
+          "score": null
+        }
+      ],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-development-contrast-hu-3",
+      "language": "hu",
+      "category": "short-contrasts",
+      "typo": "substitution",
+      "direction": 1,
+      "target": "kar",
+      "mutated": "kmr",
+      "sourceIds": [
+        "r2-development-contrast-hu-3-b0",
+        "r2-development-contrast-hu-3-b1",
+        "r2-development-contrast-hu-3-both"
+      ],
+      "id": "r2-development-contrast-hu-3-1-substitution-negative",
+      "query": "tétel NOT kmr",
+      "negativeQuery": "kmr",
+      "expectedIds": [
+        "r2-development-contrast-hu-3-a0",
+        "r2-development-contrast-hu-3-a1",
+        "r2-development-contrast-hu-3-context",
+        "r2-development-contrast-hu-3-symbol"
+      ],
+      "blockedIds": [
+        "r2-development-contrast-hu-3-b0",
+        "r2-development-contrast-hu-3-b1",
+        "r2-development-contrast-hu-3-both"
+      ],
+      "protectedIds": [
+        "r2-development-contrast-hu-3-a0",
+        "r2-development-contrast-hu-3-a1"
+      ],
+      "kind": "short-positive-with-exclusion",
+      "modes": [
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-development-contrast-hu-0-b0",
+        "r2-development-reorder-15-multi",
+        "r2-development-contrast-hu-1-b0",
+        "r2-development-contrast-hu-3-a0",
+        "r2-development-contrast-hu-2-b1",
+        "r2-development-contrast-hu-2-b0",
+        "r2-development-contrast-hu-1-symbol",
+        "r2-development-reorder-31-target",
+        "r2-development-contrast-hu-1-context",
+        "r2-development-reorder-15-scaffold",
+        "r2-development-contrast-hu-2-symbol",
+        "r2-development-reorder-15-near"
+      ],
+      "returnedCount": 36,
+      "topMatches": [
+        {
+          "id": "r2-development-contrast-hu-0-b0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-reorder-15-multi",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-hu-1-b0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-hu-3-a0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-hu-2-b1",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-hu-2-b0",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-hu-1-symbol",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-reorder-31-target",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-hu-1-context",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-reorder-15-scaffold",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-contrast-hu-2-symbol",
+          "score": 0.950278670532427
+        },
+        {
+          "id": "r2-development-reorder-15-near",
+          "score": 0.950278670532427
+        }
+      ],
+      "topScore": 0.950278670532427,
+      "topTieIds": [
+        "r2-development-contrast-hu-0-b0",
+        "r2-development-reorder-15-multi",
+        "r2-development-contrast-hu-1-b0",
+        "r2-development-contrast-hu-3-a0",
+        "r2-development-contrast-hu-2-b1",
+        "r2-development-contrast-hu-2-b0",
+        "r2-development-contrast-hu-1-symbol",
+        "r2-development-reorder-31-target",
+        "r2-development-contrast-hu-1-context",
+        "r2-development-reorder-15-scaffold",
+        "r2-development-contrast-hu-2-symbol",
+        "r2-development-reorder-15-near",
+        "r2-development-reorder-31-near",
+        "r2-development-contrast-hu-1-both",
+        "r2-development-contrast-hu-1-a1",
+        "r2-development-contrast-hu-2-context",
+        "r2-development-reorder-31-scaffold",
+        "r2-development-contrast-hu-2-both",
+        "r2-development-contrast-hu-0-b1",
+        "r2-development-contrast-hu-0-context",
+        "r2-development-reorder-31-multi",
+        "r2-development-contrast-hu-0-both",
+        "r2-development-contrast-hu-3-both",
+        "r2-development-contrast-hu-2-a0",
+        "r2-development-reorder-15-target",
+        "r2-development-contrast-hu-3-context",
+        "r2-development-contrast-hu-3-b1",
+        "r2-development-contrast-hu-1-a0",
+        "r2-development-contrast-hu-3-symbol",
+        "r2-development-contrast-hu-0-symbol",
+        "r2-development-contrast-hu-3-b0",
+        "r2-development-contrast-hu-0-a0",
+        "r2-development-contrast-hu-2-a1",
+        "r2-development-contrast-hu-3-a1",
+        "r2-development-contrast-hu-1-b1",
+        "r2-development-contrast-hu-0-a1"
+      ]
+    },
+    {
+      "family": "r2-development-phones-4",
+      "category": "phones",
+      "language": "structured",
+      "typo": "three-edits",
+      "target": "+61 362 587 8315",
+      "modes": [
+        "nearfind",
+        "combined"
+      ],
+      "id": "r2-development-phones-4-three-edits",
+      "query": "+61 342 587 3165",
+      "expectedIds": [
+        "r2-development-phones-4"
+      ],
+      "kind": "structured-positive",
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [],
+      "returnedCount": 0,
+      "topMatches": [],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-development-phones-5",
+      "category": "phones",
+      "language": "structured",
+      "typo": "absent-value",
+      "id": "r2-development-phones-5-absent-independent-identity",
+      "query": "+45 327 736 4187",
+      "expectedIds": [],
+      "kind": "declared-no-answer",
+      "absence": "independent-identity",
+      "modes": [
+        "nearfind",
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000406:phone"
+      ],
+      "returnedCount": 1,
+      "topMatches": [
+        {
+          "id": "row-000406:phone",
+          "score": 0.5539809384260437
+        }
+      ],
+      "topScore": 0.5539809384260437,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-development-amounts-0",
+      "category": "amounts",
+      "language": "structured",
+      "typo": "three-edits",
+      "target": "EUR 310613.42",
+      "modes": [
+        "nearfind",
+        "combined"
+      ],
+      "id": "r2-development-amounts-0-three-edits",
+      "query": "ZOUR 31061.42",
+      "expectedIds": [
+        "r2-development-amounts-0"
+      ],
+      "kind": "structured-positive",
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "r2-development-amounts-0-neighbor"
+      ],
+      "returnedCount": 1,
+      "topMatches": [
+        {
+          "id": "r2-development-amounts-0-neighbor",
+          "score": 0.6597743662075193
+        }
+      ],
+      "topScore": 0.6597743662075193,
+      "topTieIds": [
+        "r2-development-amounts-0-neighbor"
+      ]
+    },
+    {
+      "family": "r2-development-amounts-2",
+      "category": "amounts",
+      "language": "structured",
+      "typo": "three-edits",
+      "target": "kg 288742.59",
+      "modes": [
+        "nearfind",
+        "combined"
+      ],
+      "id": "r2-development-amounts-2-three-edits",
+      "query": "kg 898942.59",
+      "expectedIds": [
+        "r2-development-amounts-2"
+      ],
+      "kind": "structured-positive",
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [],
+      "returnedCount": 0,
+      "topMatches": [],
+      "topScore": null,
+      "topTieIds": []
+    },
+    {
+      "family": "r2-development-amounts-4",
+      "category": "amounts",
+      "language": "structured",
+      "typo": "absent-value",
+      "id": "r2-development-amounts-4-absent-shared-scaffold",
+      "query": "EUR 189476.46",
+      "expectedIds": [],
+      "kind": "declared-no-answer",
+      "absence": "shared-scaffold",
+      "modes": [
+        "nearfind",
+        "combined"
+      ],
+      "pack": "r2-development-large-20000",
+      "cohort": "large",
+      "layout": "mixed",
+      "mode": "combined",
+      "status": "valid",
+      "returnedIds": [
+        "row-000428:amount"
+      ],
+      "returnedCount": 1,
+      "topMatches": [
+        {
+          "id": "row-000428:amount",
+          "score": 0.5674257931502292
+        }
+      ],
+      "topScore": 0.5674257931502292,
+      "topTieIds": []
+    }
+  ],
+  "details": [
+    {
+      "id": "r2-development-large-20000",
+      "cohort": "large",
+      "rows": 20000,
+      "cases": 267,
+      "preparationMs": 4434.23596,
+      "elapsedMs": 16343.485748000001
+    }
+  ],
+  "elapsedMs": 21038.777381,
+  "caveats": [
+    "Synthetic conditional source intent, not observed-user relevance.",
+    "Catalog rows are shuffled using a frozen seed; top1 ties are separately credited fractionally.",
+    "Many queries share families and templates; case count is not independent population sample size.",
+    "Exact literal collisions are declared ambiguity diagnostics before outcomes; old round1 failures remain unchanged in regression reports.",
+    "No target count cap, no score-based relabeling and no thresholds used to define relevance.",
+    "The large cohort reuses selected existing cases with distractors; it is not a fresh holdout by itself."
+  ]
+}

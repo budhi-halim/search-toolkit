@@ -1,0 +1,1005 @@
+{
+  "date": "2026-11-27T22:53:24.600Z",
+  "baseline": "/workspace/scratch/c5a1cc86b1b2/round3-final-frozen",
+  "candidate": "/workspace/scratch/c5a1cc86b1b2/round3-final-frozen",
+  "samples": 50,
+  "hashes": {
+    "beforeWasm": "2bafd5754ea58c0374724863ca072635c546f283c1dc055110893ee978d0b3ab",
+    "afterWasm": "2bafd5754ea58c0374724863ca072635c546f283c1dc055110893ee978d0b3ab",
+    "scorer": "f8b6557a03369934cb9e6c98957f76f34f15d68269784c0fa01ff9f2b130be11"
+  },
+  "method": "Paired, interleaved searches; order alternates. Native optimization uses cache disabled in both builds. Cold tests use previously unseen complete leaf strings; typing tests retain a shared NOT clause while the positive text changes. All scored memberships are compared exactly. No result cache.",
+  "cases": [
+    {
+      "layout": "mixed",
+      "size": 500,
+      "phases": [
+        {
+          "label": "cold-preparation-cache-off-vs-on",
+          "mode": "combined",
+          "queries": [
+            "BBQ-21/B",
+            "29 Gartenstraße, 59628 Lübeck",
+            "adjustable bracke — premium (bi5d)",
+            "https://www.hajnal-pecs.example/catalog/kis-jegyzetfuzet/djh1",
+            "https://lumiere.eample/docs/Étude",
+            "41 Đường Lê Lợi, 11304 Huế",
+            "estojo pequeno  travel (c6l9)",
+            "https://willow-bristol.example/catalog/linen-notebook/e7wx",
+            "Anaïs eroux",
+            "53 Puistokatu, 42980 Turku",
+            "krabice na díly  premium (cv15)",
+            "BBQ-022/B",
+            "GözdeÇelik",
+            "65 Jalan Melati, 74656 Bogor",
+            "vászontáska —travel (djh1)",
+            "joanna.wojcik@brzoza.example",
+            "Göran Brgström",
+            "77 Gartenstraße, 26332 Lübeck",
+            "adjustable bracke — premium (e7wx)",
+            "Lumière Coöperatie Dijon",
+            "Bethan Lewellyn",
+            "89 Đường Lê Lợi, 58008 Huế",
+            "cheese seasoning nd bbq seasoning",
+            "Yelken Coöperatie Ankara",
+            "101 Puistokatu, 89684 Turku",
+            "ops+backup@xample.test",
+            "Björk Coöperatie Örebro",
+            "113 Jalan Melati, 41360 Bogor",
+            "alvaro.cortes.9apq@risa-toledo.example",
+            "Bedwen Coöperatie Caernarfon",
+            "Élodie Martin",
+            "joanna.wojcik.9z5m@bzoza-poznan.example",
+            "https://api.example/v1/orders?tenant=a",
+            "catalin.popescu.anli@msteacan-brasov.example",
+            "2029-08-18T02:14:00Z",
+            "aoife.o.briain.bc1e@bith-gaillimh.example",
+            "Case Wrkshop",
+            "2033-10-15T06:42:00Z",
+            "alvaro.cortes.c0ha@risa-toledo.example",
+            "24983.80",
+            "2029-03-21T10:10:00Z",
+            "joanna.wojcik.cox6@bzoza-poznan.example",
+            "DV-9TP+B",
+            "2033-04-24T14:38:00Z",
+            "catalin.popescu.ddd2@msteacan-brasov.example",
+            "PHR-002",
+            "DV-A9L+B",
+            "2029-09-24T18:06:00Z",
+            "aoife.o.briain.e1sy@bith-gaillimh.example",
+            "smoked cheese seasoning 8yhs"
+          ],
+          "comparisons": 50,
+          "left": {
+            "search": {
+              "samples": 50,
+              "meanMs": 1.1120622800000002,
+              "stdMs": 0.5263474206175023,
+              "medianMs": 1.0250169999999912,
+              "p95Ms": 2.1508460000000014
+            },
+            "queryPreparation": {
+              "samples": 50,
+              "meanMs": 0.2591998600000022,
+              "stdMs": 0.15184605478710442,
+              "medianMs": 0.26217500000001337,
+              "p95Ms": 0.4512809999999945
+            },
+            "native": {
+              "samples": 50,
+              "meanMs": 0.8122851200000014,
+              "stdMs": 0.4504117421355433,
+              "medianMs": 0.7412380000000098,
+              "p95Ms": 1.760766999999987
+            },
+            "memoryAfterSearch": {
+              "wasmCommittedBytes": 2424832,
+              "retainedJsTypedArrayBytes": 275592,
+              "preparedQueryCacheBytes": 0,
+              "preparedQueryCacheTypedArrayBytes": 0,
+              "preparedQueryHistoryBytes": 0,
+              "nearfindNativeBytes": 884829,
+              "unifiedDataBytes": 40302,
+              "queryWorkspaceBytes": 4574,
+              "bridgeBufferBytes": 145856,
+              "note": "WASM committed bytes are a high-water allocation, not live heap. Retained JS typed-array bytes include prepared-clause arrays. Prepared-clause cache bytes additionally account for UTF-16 keys and 128 bytes per entry; this is a budget counter, not a JavaScript heap measurement. Native and typed-array counters exclude other JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation."
+            },
+            "preparedQueryCache": {
+              "limitBytes": 0,
+              "entries": 0,
+              "historyEntries": 0,
+              "admission": "second-use",
+              "hits": 0,
+              "misses": 53,
+              "evictions": 0,
+              "resultCache": false
+            }
+          },
+          "right": {
+            "search": {
+              "samples": 50,
+              "meanMs": 1.1195549600000003,
+              "stdMs": 0.5036957761984865,
+              "medianMs": 1.0680610000000001,
+              "p95Ms": 2.2359239999999545
+            },
+            "queryPreparation": {
+              "samples": 50,
+              "meanMs": 0.27251465999999597,
+              "stdMs": 0.14816572488934393,
+              "medianMs": 0.24730399999998554,
+              "p95Ms": 0.5002449999999499
+            },
+            "native": {
+              "samples": 50,
+              "meanMs": 0.803903200000002,
+              "stdMs": 0.43689480395450675,
+              "medianMs": 0.708609000000024,
+              "p95Ms": 1.7221289999999954
+            },
+            "memoryAfterSearch": {
+              "wasmCommittedBytes": 2424832,
+              "retainedJsTypedArrayBytes": 275592,
+              "preparedQueryCacheBytes": 9786,
+              "preparedQueryCacheTypedArrayBytes": 0,
+              "preparedQueryHistoryBytes": 9786,
+              "nearfindNativeBytes": 884829,
+              "unifiedDataBytes": 40302,
+              "queryWorkspaceBytes": 4574,
+              "bridgeBufferBytes": 145856,
+              "note": "WASM committed bytes are a high-water allocation, not live heap. Retained JS typed-array bytes include prepared-clause arrays. Prepared-clause cache bytes additionally account for UTF-16 keys and 128 bytes per entry; this is a budget counter, not a JavaScript heap measurement. Native and typed-array counters exclude other JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation."
+            },
+            "preparedQueryCache": {
+              "limitBytes": 4194304,
+              "entries": 0,
+              "historyEntries": 53,
+              "admission": "second-use",
+              "hits": 0,
+              "misses": 53,
+              "evictions": 0,
+              "resultCache": false
+            }
+          }
+        },
+        {
+          "label": "changing-positive-shared-negative-cache-off-vs-on",
+          "mode": "combined",
+          "queries": [
+            "smo NOT archived",
+            "smok NOT archived",
+            "smoke NOT archived",
+            "smoked NOT archived",
+            "smoked c NOT archived",
+            "smoked ch NOT archived",
+            "smoked che NOT archived",
+            "smoked chee NOT archived",
+            "smoked chees NOT archived",
+            "smoked cheese NOT archived",
+            "smoked cheese s NOT archived",
+            "smoked cheese se NOT archived",
+            "smoked cheese sea NOT archived",
+            "smoked cheese seas NOT archived",
+            "smoked cheese seaso NOT archived",
+            "smoked cheese season NOT archived",
+            "smoked cheese seasoni NOT archived",
+            "smoked cheese seasonin NOT archived",
+            "smoked cheese seasoning NOT archived",
+            "Ast NOT archived",
+            "Aste NOT archived",
+            "Aster NOT archived",
+            "Aster P NOT archived",
+            "Aster Pa NOT archived",
+            "Aster Pan NOT archived",
+            "Aster Pant NOT archived",
+            "Aster Pantr NOT archived",
+            "Aster Pantry NOT archived",
+            "+62 NOT archived",
+            "+62 8 NOT archived",
+            "+62 81 NOT archived",
+            "+62 812 NOT archived",
+            "+62 812- NOT archived",
+            "+62 812-3 NOT archived",
+            "+62 812-34 NOT archived",
+            "+62 812-345 NOT archived",
+            "+62 812-3456 NOT archived",
+            "+62 812-3456- NOT archived",
+            "+62 812-3456-7 NOT archived",
+            "+62 812-3456-78 NOT archived",
+            "+62 812-3456-789 NOT archived",
+            "+62 812-3456-7890 NOT archived",
+            "sal NOT archived",
+            "sale NOT archived",
+            "sales NOT archived",
+            "sales@ NOT archived",
+            "sales@a NOT archived",
+            "sales@as NOT archived",
+            "sales@ast NOT archived",
+            "sales@aste NOT archived"
+          ],
+          "comparisons": 50,
+          "left": {
+            "search": {
+              "samples": 50,
+              "meanMs": 1.9032430199999966,
+              "stdMs": 1.151690087638707,
+              "medianMs": 1.331248999999957,
+              "p95Ms": 4.376694000000043
+            },
+            "queryPreparation": {
+              "samples": 50,
+              "meanMs": 0.2049651199999937,
+              "stdMs": 0.28905614324532836,
+              "medianMs": 0.15837899999996807,
+              "p95Ms": 0.2655110000000036
+            },
+            "native": {
+              "samples": 50,
+              "meanMs": 1.6349504400000001,
+              "stdMs": 1.1456472163613103,
+              "medianMs": 1.1141009999998914,
+              "p95Ms": 4.141067999999962
+            },
+            "memoryAfterSearch": {
+              "wasmCommittedBytes": 2424832,
+              "retainedJsTypedArrayBytes": 275592,
+              "preparedQueryCacheBytes": 0,
+              "preparedQueryCacheTypedArrayBytes": 0,
+              "preparedQueryHistoryBytes": 0,
+              "nearfindNativeBytes": 884957,
+              "unifiedDataBytes": 40302,
+              "queryWorkspaceBytes": 8766,
+              "bridgeBufferBytes": 161752,
+              "note": "WASM committed bytes are a high-water allocation, not live heap. Retained JS typed-array bytes include prepared-clause arrays. Prepared-clause cache bytes additionally account for UTF-16 keys and 128 bytes per entry; this is a budget counter, not a JavaScript heap measurement. Native and typed-array counters exclude other JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation."
+            },
+            "preparedQueryCache": {
+              "limitBytes": 0,
+              "entries": 0,
+              "historyEntries": 0,
+              "admission": "second-use",
+              "hits": 0,
+              "misses": 153,
+              "evictions": 0,
+              "resultCache": false
+            }
+          },
+          "right": {
+            "search": {
+              "samples": 50,
+              "meanMs": 1.7616829800000016,
+              "stdMs": 1.0935177725656011,
+              "medianMs": 1.2385590000000093,
+              "p95Ms": 4.206046000000015
+            },
+            "queryPreparation": {
+              "samples": 50,
+              "meanMs": 0.13756157999999347,
+              "stdMs": 0.039294363602721434,
+              "medianMs": 0.12643099999991136,
+              "p95Ms": 0.23505499999998847
+            },
+            "native": {
+              "samples": 50,
+              "meanMs": 1.5393853400000115,
+              "stdMs": 1.0659414879521025,
+              "medianMs": 1.0059679999999958,
+              "p95Ms": 3.9812970000000405
+            },
+            "memoryAfterSearch": {
+              "wasmCommittedBytes": 2424832,
+              "retainedJsTypedArrayBytes": 290953,
+              "preparedQueryCacheBytes": 32933,
+              "preparedQueryCacheTypedArrayBytes": 15361,
+              "preparedQueryHistoryBytes": 17424,
+              "nearfindNativeBytes": 884957,
+              "unifiedDataBytes": 40302,
+              "queryWorkspaceBytes": 8766,
+              "bridgeBufferBytes": 161752,
+              "note": "WASM committed bytes are a high-water allocation, not live heap. Retained JS typed-array bytes include prepared-clause arrays. Prepared-clause cache bytes additionally account for UTF-16 keys and 128 bytes per entry; this is a budget counter, not a JavaScript heap measurement. Native and typed-array counters exclude other JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation."
+            },
+            "preparedQueryCache": {
+              "limitBytes": 4194304,
+              "entries": 1,
+              "historyEntries": 103,
+              "admission": "second-use",
+              "hits": 48,
+              "misses": 105,
+              "evictions": 0,
+              "resultCache": false
+            }
+          }
+        }
+      ],
+      "currentOffPreparation": {
+        "preparationMs": 82.93795700000001,
+        "memoryAfterPreparation": {
+          "wasmCommittedBytes": 1900544,
+          "retainedJsTypedArrayBytes": 275592,
+          "preparedQueryCacheBytes": 0,
+          "preparedQueryCacheTypedArrayBytes": 0,
+          "preparedQueryHistoryBytes": 0,
+          "nearfindNativeBytes": 707341,
+          "unifiedDataBytes": 40302,
+          "queryWorkspaceBytes": 446,
+          "bridgeBufferBytes": 0,
+          "note": "WASM committed bytes are a high-water allocation, not live heap. Retained JS typed-array bytes include prepared-clause arrays. Prepared-clause cache bytes additionally account for UTF-16 keys and 128 bytes per entry; this is a budget counter, not a JavaScript heap measurement. Native and typed-array counters exclude other JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation."
+        }
+      },
+      "cachePreparation": {
+        "preparationMs": 70.10527599999998,
+        "memoryAfterPreparation": {
+          "wasmCommittedBytes": 1900544,
+          "retainedJsTypedArrayBytes": 275592,
+          "preparedQueryCacheBytes": 0,
+          "preparedQueryCacheTypedArrayBytes": 0,
+          "preparedQueryHistoryBytes": 0,
+          "nearfindNativeBytes": 707341,
+          "unifiedDataBytes": 40302,
+          "queryWorkspaceBytes": 446,
+          "bridgeBufferBytes": 0,
+          "note": "WASM committed bytes are a high-water allocation, not live heap. Retained JS typed-array bytes include prepared-clause arrays. Prepared-clause cache bytes additionally account for UTF-16 keys and 128 bytes per entry; this is a budget counter, not a JavaScript heap measurement. Native and typed-array counters exclude other JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation."
+        }
+      }
+    },
+    {
+      "layout": "mixed",
+      "size": 20000,
+      "phases": [
+        {
+          "label": "cold-preparation-cache-off-vs-on",
+          "mode": "combined",
+          "queries": [
+            "BBQ-21/B",
+            "29 Gartenstraße, 59628 Lübeck",
+            "adjustable bracke — premium (bi5d)",
+            "https://www.hajnal-pecs.example/catalog/kis-jegyzetfuzet/djh1",
+            "IDR 8874.74",
+            "+62 551 081-3902",
+            "./documents/bedwen/llfr-nodiadau-jb83.csv",
+            "liten anteckningsbok workshop lcjr",
+            "AZ-N7G/R2",
+            "2034-09-19T23:05:00+07:00",
+            "agnes.kovacs.r4at@ajnal-pecs.example",
+            "Brzoza Studio Poznań",
+            "ÁlvaroCortés",
+            "440 Heol y Parc, 24531 Caernarfon",
+            "túi vải gấp — ompact (yr9k)",
+            "https://birke-lubeck.example/docs/kleine-werkzeugtasche/10sl8",
+            "EUR 377.77",
+            "+49 289 189-8805",
+            "/var/data/brzoza/mal-notatnik-16kca.pdf",
+            "plain garlic flakes 18lny",
+            "BN-1AVN[A]",
+            "2027-04-07T16:04:00Z",
+            "bjorn.kuhn.1edf0@brke-lubeck.example",
+            "Willow Laboratorium Bristol",
+            "Ágnes ovács",
+            "851 Ulica Leśna, 69434 Poznań",
+            "boîte à outils  refill (1m0dr)",
+            "https://bedwen-caernarfon.example/catalog/llyfr-nodiadau/1o1pf?view=detail#spec",
+            "USD 880.80",
+            "+1 356 298-3708",
+            "./documents/willow/linn-notebook-1ttgh.yaml",
+            "kis jegyzetfüzet travel 1vus5",
+            "CT-1XZU_01",
+            "2028-03-18T09:03:00+07:00",
+            "bethan.llewellyn.21mj7@bdwen-caernarfon.example",
+            "Bình Minh Atelier Huế",
+            "BjörnKühn",
+            "1262 Willow Lane, 34337 Bristol",
+            "cutie pentru piese— workshop (299hy)",
+            "https://www.brzoza-poznan.example/docs/maly-notatnik/2batm",
+            "mL 1383.83",
+            "+44 818 406-8611",
+            "/var/data/binh-minh/o-tay-nho-2h2ko.json",
+            "kleine Werkzeugtasche archive 2j3wc",
+            "DV-2K41+B",
+            "2029-08-26T02:02:00Z",
+            "joanna.wojcik.2ovne@rzoza-poznan.example",
+            "Lumière Coöperatie Dijon",
+            "Bethan Lewellyn",
+            "1673 Đường Lê Lợi, 79240 Huế"
+          ],
+          "comparisons": 50,
+          "left": {
+            "search": {
+              "samples": 50,
+              "meanMs": 19.763206539999985,
+              "stdMs": 18.696221836140637,
+              "medianMs": 11.73701200000005,
+              "p95Ms": 70.13109599999916
+            },
+            "queryPreparation": {
+              "samples": 50,
+              "meanMs": 1.1525291800000013,
+              "stdMs": 0.38298089552033254,
+              "medianMs": 1.0514169999996739,
+              "p95Ms": 1.9642739999999321
+            },
+            "native": {
+              "samples": 50,
+              "meanMs": 18.534254219999983,
+              "stdMs": 18.58764128021659,
+              "medianMs": 9.592494999999872,
+              "p95Ms": 68.95905599999969
+            },
+            "memoryAfterSearch": {
+              "wasmCommittedBytes": 29294592,
+              "retainedJsTypedArrayBytes": 679836,
+              "preparedQueryCacheBytes": 0,
+              "preparedQueryCacheTypedArrayBytes": 0,
+              "preparedQueryHistoryBytes": 0,
+              "nearfindNativeBytes": 23972711,
+              "unifiedDataBytes": 1791440,
+              "queryWorkspaceBytes": 180433,
+              "bridgeBufferBytes": 291504,
+              "note": "WASM committed bytes are a high-water allocation, not live heap. Retained JS typed-array bytes include prepared-clause arrays. Prepared-clause cache bytes additionally account for UTF-16 keys and 128 bytes per entry; this is a budget counter, not a JavaScript heap measurement. Native and typed-array counters exclude other JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation."
+            },
+            "preparedQueryCache": {
+              "limitBytes": 0,
+              "entries": 0,
+              "historyEntries": 0,
+              "admission": "second-use",
+              "hits": 0,
+              "misses": 53,
+              "evictions": 0,
+              "resultCache": false
+            }
+          },
+          "right": {
+            "search": {
+              "samples": 50,
+              "meanMs": 19.96811999999998,
+              "stdMs": 18.708198633934913,
+              "medianMs": 12.298667999999452,
+              "p95Ms": 70.53339400000004
+            },
+            "queryPreparation": {
+              "samples": 50,
+              "meanMs": 1.1769243199999802,
+              "stdMs": 0.5961792697480959,
+              "medianMs": 1.0233950000001641,
+              "p95Ms": 1.8143780000000334
+            },
+            "native": {
+              "samples": 50,
+              "meanMs": 18.723338820000027,
+              "stdMs": 18.70712238496528,
+              "medianMs": 10.3640690000002,
+              "p95Ms": 69.59263499999997
+            },
+            "memoryAfterSearch": {
+              "wasmCommittedBytes": 29294592,
+              "retainedJsTypedArrayBytes": 679836,
+              "preparedQueryCacheBytes": 9864,
+              "preparedQueryCacheTypedArrayBytes": 0,
+              "preparedQueryHistoryBytes": 9864,
+              "nearfindNativeBytes": 23972711,
+              "unifiedDataBytes": 1791440,
+              "queryWorkspaceBytes": 180433,
+              "bridgeBufferBytes": 291504,
+              "note": "WASM committed bytes are a high-water allocation, not live heap. Retained JS typed-array bytes include prepared-clause arrays. Prepared-clause cache bytes additionally account for UTF-16 keys and 128 bytes per entry; this is a budget counter, not a JavaScript heap measurement. Native and typed-array counters exclude other JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation."
+            },
+            "preparedQueryCache": {
+              "limitBytes": 4194304,
+              "entries": 0,
+              "historyEntries": 53,
+              "admission": "second-use",
+              "hits": 0,
+              "misses": 53,
+              "evictions": 0,
+              "resultCache": false
+            }
+          }
+        },
+        {
+          "label": "changing-positive-shared-negative-cache-off-vs-on",
+          "mode": "combined",
+          "queries": [
+            "smo NOT archived",
+            "smok NOT archived",
+            "smoke NOT archived",
+            "smoked NOT archived",
+            "smoked c NOT archived",
+            "smoked ch NOT archived",
+            "smoked che NOT archived",
+            "smoked chee NOT archived",
+            "smoked chees NOT archived",
+            "smoked cheese NOT archived",
+            "smoked cheese s NOT archived",
+            "smoked cheese se NOT archived",
+            "smoked cheese sea NOT archived",
+            "smoked cheese seas NOT archived",
+            "smoked cheese seaso NOT archived",
+            "smoked cheese season NOT archived",
+            "smoked cheese seasoni NOT archived",
+            "smoked cheese seasonin NOT archived",
+            "smoked cheese seasoning NOT archived",
+            "Ast NOT archived",
+            "Aste NOT archived",
+            "Aster NOT archived",
+            "Aster P NOT archived",
+            "Aster Pa NOT archived",
+            "Aster Pan NOT archived",
+            "Aster Pant NOT archived",
+            "Aster Pantr NOT archived",
+            "Aster Pantry NOT archived",
+            "+62 NOT archived",
+            "+62 8 NOT archived",
+            "+62 81 NOT archived",
+            "+62 812 NOT archived",
+            "+62 812- NOT archived",
+            "+62 812-3 NOT archived",
+            "+62 812-34 NOT archived",
+            "+62 812-345 NOT archived",
+            "+62 812-3456 NOT archived",
+            "+62 812-3456- NOT archived",
+            "+62 812-3456-7 NOT archived",
+            "+62 812-3456-78 NOT archived",
+            "+62 812-3456-789 NOT archived",
+            "+62 812-3456-7890 NOT archived",
+            "sal NOT archived",
+            "sale NOT archived",
+            "sales NOT archived",
+            "sales@ NOT archived",
+            "sales@a NOT archived",
+            "sales@as NOT archived",
+            "sales@ast NOT archived",
+            "sales@aste NOT archived"
+          ],
+          "comparisons": 50,
+          "left": {
+            "search": {
+              "samples": 50,
+              "meanMs": 24.845792900000088,
+              "stdMs": 8.611490153230056,
+              "medianMs": 21.274561999999605,
+              "p95Ms": 43.60367700000006
+            },
+            "queryPreparation": {
+              "samples": 50,
+              "meanMs": 1.959298760000056,
+              "stdMs": 0.3117978118725837,
+              "medianMs": 1.90820900000017,
+              "p95Ms": 2.5271630000006553
+            },
+            "native": {
+              "samples": 50,
+              "meanMs": 22.747274999999973,
+              "stdMs": 8.586069896950432,
+              "medianMs": 19.10761300000013,
+              "p95Ms": 41.573153000000275
+            },
+            "memoryAfterSearch": {
+              "wasmCommittedBytes": 29294592,
+              "retainedJsTypedArrayBytes": 679836,
+              "preparedQueryCacheBytes": 0,
+              "preparedQueryCacheTypedArrayBytes": 0,
+              "preparedQueryHistoryBytes": 0,
+              "nearfindNativeBytes": 23981787,
+              "unifiedDataBytes": 1791440,
+              "queryWorkspaceBytes": 346577,
+              "bridgeBufferBytes": 450168,
+              "note": "WASM committed bytes are a high-water allocation, not live heap. Retained JS typed-array bytes include prepared-clause arrays. Prepared-clause cache bytes additionally account for UTF-16 keys and 128 bytes per entry; this is a budget counter, not a JavaScript heap measurement. Native and typed-array counters exclude other JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation."
+            },
+            "preparedQueryCache": {
+              "limitBytes": 0,
+              "entries": 0,
+              "historyEntries": 0,
+              "admission": "second-use",
+              "hits": 0,
+              "misses": 153,
+              "evictions": 0,
+              "resultCache": false
+            }
+          },
+          "right": {
+            "search": {
+              "samples": 50,
+              "meanMs": 25.009523820000048,
+              "stdMs": 9.188175417057021,
+              "medianMs": 20.94336199999998,
+              "p95Ms": 42.69889199999943
+            },
+            "queryPreparation": {
+              "samples": 50,
+              "meanMs": 1.5119605999999113,
+              "stdMs": 1.5309616085271534,
+              "medianMs": 1.27781799999957,
+              "p95Ms": 1.810842999999295
+            },
+            "native": {
+              "samples": 50,
+              "meanMs": 23.352354560000077,
+              "stdMs": 9.06305323221186,
+              "medianMs": 19.518944999999803,
+              "p95Ms": 41.236715000000004
+            },
+            "memoryAfterSearch": {
+              "wasmCommittedBytes": 29294592,
+              "retainedJsTypedArrayBytes": 838197,
+              "preparedQueryCacheBytes": 176011,
+              "preparedQueryCacheTypedArrayBytes": 158361,
+              "preparedQueryHistoryBytes": 17502,
+              "nearfindNativeBytes": 23981787,
+              "unifiedDataBytes": 1791440,
+              "queryWorkspaceBytes": 346577,
+              "bridgeBufferBytes": 450168,
+              "note": "WASM committed bytes are a high-water allocation, not live heap. Retained JS typed-array bytes include prepared-clause arrays. Prepared-clause cache bytes additionally account for UTF-16 keys and 128 bytes per entry; this is a budget counter, not a JavaScript heap measurement. Native and typed-array counters exclude other JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation."
+            },
+            "preparedQueryCache": {
+              "limitBytes": 4194304,
+              "entries": 1,
+              "historyEntries": 103,
+              "admission": "second-use",
+              "hits": 48,
+              "misses": 105,
+              "evictions": 0,
+              "resultCache": false
+            }
+          }
+        }
+      ],
+      "currentOffPreparation": {
+        "preparationMs": 1484.38398,
+        "memoryAfterPreparation": {
+          "wasmCommittedBytes": 26345472,
+          "retainedJsTypedArrayBytes": 679836,
+          "preparedQueryCacheBytes": 0,
+          "preparedQueryCacheTypedArrayBytes": 0,
+          "preparedQueryHistoryBytes": 0,
+          "nearfindNativeBytes": 21775899,
+          "unifiedDataBytes": 1791440,
+          "queryWorkspaceBytes": 18321,
+          "bridgeBufferBytes": 0,
+          "note": "WASM committed bytes are a high-water allocation, not live heap. Retained JS typed-array bytes include prepared-clause arrays. Prepared-clause cache bytes additionally account for UTF-16 keys and 128 bytes per entry; this is a budget counter, not a JavaScript heap measurement. Native and typed-array counters exclude other JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation."
+        }
+      },
+      "cachePreparation": {
+        "preparationMs": 977.762635,
+        "memoryAfterPreparation": {
+          "wasmCommittedBytes": 26345472,
+          "retainedJsTypedArrayBytes": 679836,
+          "preparedQueryCacheBytes": 0,
+          "preparedQueryCacheTypedArrayBytes": 0,
+          "preparedQueryHistoryBytes": 0,
+          "nearfindNativeBytes": 21775899,
+          "unifiedDataBytes": 1791440,
+          "queryWorkspaceBytes": 18321,
+          "bridgeBufferBytes": 0,
+          "note": "WASM committed bytes are a high-water allocation, not live heap. Retained JS typed-array bytes include prepared-clause arrays. Prepared-clause cache bytes additionally account for UTF-16 keys and 128 bytes per entry; this is a budget counter, not a JavaScript heap measurement. Native and typed-array counters exclude other JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation."
+        }
+      }
+    },
+    {
+      "layout": "records",
+      "size": 500,
+      "phases": [
+        {
+          "label": "cold-preparation-cache-off-vs-on",
+          "mode": "combined",
+          "queries": [
+            "Cedar antry",
+            "IDR 31404.04",
+            "spicy cheese easoning d154",
+            "ondrej.novotny.fksp@lipa-olomouc.example",
+            "+62 206 84-5578",
+            "./documents/yelken/kucuk-not-defteri-ko3v.csv",
+            "kariertes Notizbuc — archive (n7rg)",
+            "Björn Kühn",
+            "http://laranjeira-evora.exampl/catalog/pasta-de-arquivo/sh6l",
+            "407 Calle del Río, 17422 Toledo",
+            "EUR 3607.07",
+            "carnet quadrillé compact 10a9b",
+            "dewi.kusuma.12tww@nuantara-bogor.example",
+            "+49 348 193-0481",
+            "/var/data/beith/leahar-notai-17x82.pdf",
+            "bag lliain — portable (1agvn)",
+            "Bethan Lewellyn",
+            "https://www.koivu-turku.example/docs/pieni-muistikirja/1fqas?view=detail#spec",
+            "818 Kert utc, 62325 Pécs",
+            "USD 41210.10",
+            "caiet de notiț compact 1njdi",
+            "goran.bergstrom.1q313@bjork-orebro.example",
+            "+1 328 01-5384",
+            "./documents/lipa/maly-zapisnik-1v6c9.yaml",
+            "płócienna torba —standard (1xpzu)",
+            "Joanna Wójcik",
+            "https://yelken-ankara.example/atalog/kucuk-not-defteri/22zez",
+            "1229 Gartenstraße, 27228 Lübeck",
+            "mL 4613.13",
+            "mild almond drink 2ashp",
+            "alvaro.cortes.2dc5a@risa-toledo.example",
+            "+44 695 410-0287",
+            "Birch antry",
+            "do.ngoc.lan.abdk@binh-minh-hue.example",
+            "+49 591 60-0089",
+            "/var/data/brzoza/maly-notatnik-feoq.pdf",
+            "bez taşıma çantası— portable (hycb)",
+            "Gözde Çelik",
+            "https://www.birke-lubeck.example/docs/kline-werkzeugtasche/n7rg?view=detail#spec",
+            "314 Rua da Fonte, 11933 Évora",
+            "USD 6018.18",
+            "cuaderno pequeño standard v0u6",
+            "anais.leroux.xkhr@lmiere-dijon.example",
+            "+1 699 168-4992",
+            "./documents/willow/linn-notebook-12nsx.yaml",
+            "mála éadaigh — standard (157gi)",
+            "Aoife ÓBriain",
+            "https://bedwen-caernarfon.example/catalog/llyfr-nodiadau/1agvn",
+            "725 Puistokat, 56836 Turku",
+            "mL 65721.21"
+          ],
+          "comparisons": 50,
+          "left": {
+            "search": {
+              "samples": 50,
+              "meanMs": 6.310991699999867,
+              "stdMs": 3.87231615280467,
+              "medianMs": 5.674603000001298,
+              "p95Ms": 13.712902999999642
+            },
+            "queryPreparation": {
+              "samples": 50,
+              "meanMs": 0.3496568000000116,
+              "stdMs": 0.0593115792623734,
+              "medianMs": 0.3360870000014984,
+              "p95Ms": 0.45791099999951257
+            },
+            "native": {
+              "samples": 50,
+              "meanMs": 5.9159944400000315,
+              "stdMs": 3.873557416052985,
+              "medianMs": 5.220577999998568,
+              "p95Ms": 13.344676999999137
+            },
+            "memoryAfterSearch": {
+              "wasmCommittedBytes": 10354688,
+              "retainedJsTypedArrayBytes": 388304,
+              "preparedQueryCacheBytes": 0,
+              "preparedQueryCacheTypedArrayBytes": 0,
+              "preparedQueryHistoryBytes": 0,
+              "nearfindNativeBytes": 7592757,
+              "unifiedDataBytes": 509354,
+              "queryWorkspaceBytes": 9930,
+              "bridgeBufferBytes": 185312,
+              "note": "WASM committed bytes are a high-water allocation, not live heap. Retained JS typed-array bytes include prepared-clause arrays. Prepared-clause cache bytes additionally account for UTF-16 keys and 128 bytes per entry; this is a budget counter, not a JavaScript heap measurement. Native and typed-array counters exclude other JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation."
+            },
+            "preparedQueryCache": {
+              "limitBytes": 0,
+              "entries": 0,
+              "historyEntries": 0,
+              "admission": "second-use",
+              "hits": 0,
+              "misses": 53,
+              "evictions": 0,
+              "resultCache": false
+            }
+          },
+          "right": {
+            "search": {
+              "samples": 50,
+              "meanMs": 6.555982820000026,
+              "stdMs": 3.968977484299496,
+              "medianMs": 5.828304999999091,
+              "p95Ms": 13.822847999999794
+            },
+            "queryPreparation": {
+              "samples": 50,
+              "meanMs": 0.45515730000006444,
+              "stdMs": 0.13416094078630802,
+              "medianMs": 0.43907300000137184,
+              "p95Ms": 0.8181839999997464
+            },
+            "native": {
+              "samples": 50,
+              "meanMs": 6.058070360000056,
+              "stdMs": 3.9201301975190184,
+              "medianMs": 5.348810999999841,
+              "p95Ms": 13.478398000001107
+            },
+            "memoryAfterSearch": {
+              "wasmCommittedBytes": 10354688,
+              "retainedJsTypedArrayBytes": 388304,
+              "preparedQueryCacheBytes": 10074,
+              "preparedQueryCacheTypedArrayBytes": 0,
+              "preparedQueryHistoryBytes": 10074,
+              "nearfindNativeBytes": 7592757,
+              "unifiedDataBytes": 509354,
+              "queryWorkspaceBytes": 9930,
+              "bridgeBufferBytes": 185312,
+              "note": "WASM committed bytes are a high-water allocation, not live heap. Retained JS typed-array bytes include prepared-clause arrays. Prepared-clause cache bytes additionally account for UTF-16 keys and 128 bytes per entry; this is a budget counter, not a JavaScript heap measurement. Native and typed-array counters exclude other JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation."
+            },
+            "preparedQueryCache": {
+              "limitBytes": 4194304,
+              "entries": 0,
+              "historyEntries": 53,
+              "admission": "second-use",
+              "hits": 0,
+              "misses": 53,
+              "evictions": 0,
+              "resultCache": false
+            }
+          }
+        },
+        {
+          "label": "changing-positive-shared-negative-cache-off-vs-on",
+          "mode": "combined",
+          "queries": [
+            "smo NOT archived",
+            "smok NOT archived",
+            "smoke NOT archived",
+            "smoked NOT archived",
+            "smoked c NOT archived",
+            "smoked ch NOT archived",
+            "smoked che NOT archived",
+            "smoked chee NOT archived",
+            "smoked chees NOT archived",
+            "smoked cheese NOT archived",
+            "smoked cheese s NOT archived",
+            "smoked cheese se NOT archived",
+            "smoked cheese sea NOT archived",
+            "smoked cheese seas NOT archived",
+            "smoked cheese seaso NOT archived",
+            "smoked cheese season NOT archived",
+            "smoked cheese seasoni NOT archived",
+            "smoked cheese seasonin NOT archived",
+            "smoked cheese seasoning NOT archived",
+            "Ast NOT archived",
+            "Aste NOT archived",
+            "Aster NOT archived",
+            "Aster P NOT archived",
+            "Aster Pa NOT archived",
+            "Aster Pan NOT archived",
+            "Aster Pant NOT archived",
+            "Aster Pantr NOT archived",
+            "Aster Pantry NOT archived",
+            "sal NOT archived",
+            "sale NOT archived",
+            "sales NOT archived",
+            "sales@ NOT archived",
+            "sales@a NOT archived",
+            "sales@as NOT archived",
+            "sales@ast NOT archived",
+            "sales@aste NOT archived",
+            "sales@aster NOT archived",
+            "sales@aster. NOT archived",
+            "sales@aster.e NOT archived",
+            "sales@aster.ex NOT archived",
+            "sales@aster.exa NOT archived",
+            "sales@aster.exam NOT archived",
+            "sales@aster.examp NOT archived",
+            "sales@aster.exampl NOT archived",
+            "sales@aster.example NOT archived",
+            "htt NOT archived",
+            "http NOT archived",
+            "https NOT archived",
+            "https: NOT archived",
+            "https:/ NOT archived"
+          ],
+          "comparisons": 50,
+          "left": {
+            "search": {
+              "samples": 50,
+              "meanMs": 8.348909160000039,
+              "stdMs": 2.5767543807664244,
+              "medianMs": 7.428228000000672,
+              "p95Ms": 12.602366999999504
+            },
+            "queryPreparation": {
+              "samples": 50,
+              "meanMs": 0.6421643200001199,
+              "stdMs": 0.23000267592464163,
+              "medianMs": 0.5835100000003877,
+              "p95Ms": 0.9167029999989609
+            },
+            "native": {
+              "samples": 50,
+              "meanMs": 7.572735339999854,
+              "stdMs": 2.529937527957347,
+              "medianMs": 6.775314000000435,
+              "p95Ms": 12.014788999998927
+            },
+            "memoryAfterSearch": {
+              "wasmCommittedBytes": 10354688,
+              "retainedJsTypedArrayBytes": 388304,
+              "preparedQueryCacheBytes": 0,
+              "preparedQueryCacheTypedArrayBytes": 0,
+              "preparedQueryHistoryBytes": 0,
+              "nearfindNativeBytes": 7669637,
+              "unifiedDataBytes": 509354,
+              "queryWorkspaceBytes": 21610,
+              "bridgeBufferBytes": 240632,
+              "note": "WASM committed bytes are a high-water allocation, not live heap. Retained JS typed-array bytes include prepared-clause arrays. Prepared-clause cache bytes additionally account for UTF-16 keys and 128 bytes per entry; this is a budget counter, not a JavaScript heap measurement. Native and typed-array counters exclude other JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation."
+            },
+            "preparedQueryCache": {
+              "limitBytes": 0,
+              "entries": 0,
+              "historyEntries": 0,
+              "admission": "second-use",
+              "hits": 0,
+              "misses": 153,
+              "evictions": 0,
+              "resultCache": false
+            }
+          },
+          "right": {
+            "search": {
+              "samples": 50,
+              "meanMs": 8.081620140000123,
+              "stdMs": 2.5477436807079306,
+              "medianMs": 7.2115020000001095,
+              "p95Ms": 12.600144
+            },
+            "queryPreparation": {
+              "samples": 50,
+              "meanMs": 0.559513220000008,
+              "stdMs": 0.19594894436221563,
+              "medianMs": 0.5133850000001985,
+              "p95Ms": 0.9161530000001221
+            },
+            "native": {
+              "samples": 50,
+              "meanMs": 7.440377200000039,
+              "stdMs": 2.5609444620137043,
+              "medianMs": 6.563194000000294,
+              "p95Ms": 12.010653999999704
+            },
+            "memoryAfterSearch": {
+              "wasmCommittedBytes": 10354688,
+              "retainedJsTypedArrayBytes": 442929,
+              "preparedQueryCacheBytes": 72513,
+              "preparedQueryCacheTypedArrayBytes": 54625,
+              "preparedQueryHistoryBytes": 17740,
+              "nearfindNativeBytes": 7669637,
+              "unifiedDataBytes": 509354,
+              "queryWorkspaceBytes": 21610,
+              "bridgeBufferBytes": 240632,
+              "note": "WASM committed bytes are a high-water allocation, not live heap. Retained JS typed-array bytes include prepared-clause arrays. Prepared-clause cache bytes additionally account for UTF-16 keys and 128 bytes per entry; this is a budget counter, not a JavaScript heap measurement. Native and typed-array counters exclude other JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation."
+            },
+            "preparedQueryCache": {
+              "limitBytes": 4194304,
+              "entries": 1,
+              "historyEntries": 103,
+              "admission": "second-use",
+              "hits": 48,
+              "misses": 105,
+              "evictions": 0,
+              "resultCache": false
+            }
+          }
+        }
+      ],
+      "currentOffPreparation": {
+        "preparationMs": 226.4025670000001,
+        "memoryAfterPreparation": {
+          "wasmCommittedBytes": 8716288,
+          "retainedJsTypedArrayBytes": 388304,
+          "preparedQueryCacheBytes": 0,
+          "preparedQueryCacheTypedArrayBytes": 0,
+          "preparedQueryHistoryBytes": 0,
+          "nearfindNativeBytes": 6618861,
+          "unifiedDataBytes": 509354,
+          "queryWorkspaceBytes": 5354,
+          "bridgeBufferBytes": 0,
+          "note": "WASM committed bytes are a high-water allocation, not live heap. Retained JS typed-array bytes include prepared-clause arrays. Prepared-clause cache bytes additionally account for UTF-16 keys and 128 bytes per entry; this is a budget counter, not a JavaScript heap measurement. Native and typed-array counters exclude other JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation."
+        }
+      },
+      "cachePreparation": {
+        "preparationMs": 228.31244799999968,
+        "memoryAfterPreparation": {
+          "wasmCommittedBytes": 8716288,
+          "retainedJsTypedArrayBytes": 388304,
+          "preparedQueryCacheBytes": 0,
+          "preparedQueryCacheTypedArrayBytes": 0,
+          "preparedQueryHistoryBytes": 0,
+          "nearfindNativeBytes": 6618861,
+          "unifiedDataBytes": 509354,
+          "queryWorkspaceBytes": 5354,
+          "bridgeBufferBytes": 0,
+          "note": "WASM committed bytes are a high-water allocation, not live heap. Retained JS typed-array bytes include prepared-clause arrays. Prepared-clause cache bytes additionally account for UTF-16 keys and 128 bytes per entry; this is a budget counter, not a JavaScript heap measurement. Native and typed-array counters exclude other JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation."
+        }
+      }
+    }
+  ],
+  "notes": "These are descriptive paired timing samples, not a claim of statistical significance or independent user observations. Preparation is a single observed build per engine; WASM committed memory is an allocation high-water mark. The caller can explicitly disable prepared-clause caching."
+}

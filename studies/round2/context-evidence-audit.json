@@ -1,0 +1,79 @@
+{
+  "scope": "Frozen round-two development contrasts only; no heldout data inspected.",
+  "modelAtAudit": "Before enabling controlled wordEvidence route; ordinary short-word queries unaffected by the reorder completion.",
+  "negativeQueries": 1099,
+  "blockedRowOpportunities": 3297,
+  "missedBlockedRows": 584,
+  "missesWhereAnotherCopyOfSameTargetWordMatched": 158,
+  "missesRecoveredWithoutCompetition": 145,
+  "missesBelowCutoffBeforeCompetition": 439,
+  "byTypo": {
+    "deletion": {
+      "misses": 124,
+      "recoverableWithoutCompetition": 12,
+      "belowCutoffBeforeCompetition": 112
+    },
+    "two-edits": {
+      "misses": 238,
+      "recoverableWithoutCompetition": 20,
+      "belowCutoffBeforeCompetition": 218
+    },
+    "insertion": {
+      "misses": 50,
+      "recoverableWithoutCompetition": 44,
+      "belowCutoffBeforeCompetition": 6
+    },
+    "transposition": {
+      "misses": 16,
+      "recoverableWithoutCompetition": 15,
+      "belowCutoffBeforeCompetition": 1
+    }
+  },
+  "examples": [
+    {
+      "query": "pame",
+      "intendedWord": "paume",
+      "queryScale": 1.9,
+      "firstWord": {
+        "text": "paume registre east",
+        "baseCost": 0.9095,
+        "finalCost": 0.9095,
+        "score": 0.6195981163650247
+      },
+      "middleWord": {
+        "text": "pomme paume registre central",
+        "baseCost": 1.0625,
+        "finalCost": 1.3532,
+        "score": 0.490558605331513
+      }
+    },
+    {
+      "query": "pku",
+      "intendedWord": "paku",
+      "queryScale": 1.2,
+      "cutoffCost": 0.7618539269231636,
+      "baseCost": 0.9095,
+      "score": 0.46864174767243993,
+      "diagnosis": "The observed three-letter query uses the short scale; the intended four-letter matched word lies across the 1.9 minimum-scale boundary."
+    },
+    {
+      "query": "pau",
+      "indistinguishableWords": [
+        "palu",
+        "paku"
+      ],
+      "wholeWordBaseCostEach": 0.8075,
+      "diagnosis": "Equal correction evidence. Length-based acceptance cannot recover one source without also accepting its equal-cost alternative."
+    },
+    {
+      "query": "ablie",
+      "indistinguishableWords": [
+        "cable",
+        "table"
+      ],
+      "wholeWordBaseCostEach": 1.615,
+      "diagnosis": "Two damaged characters erase the distinction between both authored source hypotheses under this model."
+    }
+  ],
+  "proposal": "Compare intrinsic whole-word typo evidence separately from document context charges; normalize a complete word explanation by the larger of query and matched-word scales. Apply the same predicate in both polarities. Keep controlled flag off until diverse development and heldout checks."
+}

@@ -1,0 +1,93 @@
+{
+  "label": "Development-only diagnostic, not applied to production and not a holdout result.",
+  "results": [
+    {
+      "competition": 1,
+      "summary": {
+        "count": 369,
+        "retrievalQueries": 278,
+        "targetRecall": 0.9418465227817747,
+        "anyTargetRecall": 0.9640287769784173,
+        "top1": 0.9640287769784173,
+        "top5": 0.9640287769784173,
+        "mrr": 0.9640287769784173,
+        "noAnswerQueries": 0,
+        "noAnswerRejection": null,
+        "exclusionQueries": 206,
+        "intendedExclusion": 0.9045307443365694,
+        "protectedQueries": 206,
+        "protectedRetention": 0.9029126213592233,
+        "falseExclusionRate": 0.0970873786407767,
+        "completeQueryProtectedRetention": 0.9029126213592233,
+        "meanReturned": 2.997289972899729,
+        "invalidQueries": 0
+      }
+    },
+    {
+      "competition": 1.25,
+      "summary": {
+        "count": 369,
+        "retrievalQueries": 278,
+        "targetRecall": 0.9442446043165468,
+        "anyTargetRecall": 0.9640287769784173,
+        "top1": 0.9640287769784173,
+        "top5": 0.9640287769784173,
+        "mrr": 0.9640287769784173,
+        "noAnswerQueries": 0,
+        "noAnswerRejection": null,
+        "exclusionQueries": 206,
+        "intendedExclusion": 0.9045307443365694,
+        "protectedQueries": 206,
+        "protectedRetention": 0.912621359223301,
+        "falseExclusionRate": 0.08737864077669903,
+        "completeQueryProtectedRetention": 0.912621359223301,
+        "meanReturned": 3.002710027100271,
+        "invalidQueries": 0
+      }
+    },
+    {
+      "competition": 1.5,
+      "summary": {
+        "count": 369,
+        "retrievalQueries": 278,
+        "targetRecall": 0.9442446043165468,
+        "anyTargetRecall": 0.9640287769784173,
+        "top1": 0.9640287769784173,
+        "top5": 0.9640287769784173,
+        "mrr": 0.9640287769784173,
+        "noAnswerQueries": 0,
+        "noAnswerRejection": null,
+        "exclusionQueries": 206,
+        "intendedExclusion": 0.9045307443365694,
+        "protectedQueries": 206,
+        "protectedRetention": 0.912621359223301,
+        "falseExclusionRate": 0.08737864077669903,
+        "completeQueryProtectedRetention": 0.912621359223301,
+        "meanReturned": 3.002710027100271,
+        "invalidQueries": 0
+      }
+    },
+    {
+      "competition": 2,
+      "summary": {
+        "count": 369,
+        "retrievalQueries": 278,
+        "targetRecall": 0.9442446043165468,
+        "anyTargetRecall": 0.9640287769784173,
+        "top1": 0.9640287769784173,
+        "top5": 0.9640287769784173,
+        "mrr": 0.9640287769784173,
+        "noAnswerQueries": 0,
+        "noAnswerRejection": null,
+        "exclusionQueries": 206,
+        "intendedExclusion": 0.9029126213592233,
+        "protectedQueries": 206,
+        "protectedRetention": 0.912621359223301,
+        "falseExclusionRate": 0.08737864077669903,
+        "completeQueryProtectedRetention": 0.912621359223301,
+        "meanReturned": 3.005420054200542,
+        "invalidQueries": 0
+      }
+    }
+  ]
+}

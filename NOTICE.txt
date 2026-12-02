@@ -1,0 +1,11 @@
+Search Toolkit
+Copyright (c) 2026 budhi-halim. MIT License; see LICENSE.
+
+site/design.css derives from Frontend Toolkit by budhi-halim, under the MIT License.
+The original Search Lab, Nearfind engine and phrase-language implementation are
+retained as Search Toolkit components. Historical studies retain their original
+names and version identifiers for reproducibility.
+
+The vendor directory contains comparison implementations. Their original license
+headers and notices must remain intact when redistributing those files. They are
+not dependencies of the public Search Toolkit library entry.

@@ -1,0 +1,2950 @@
+{
+  "date": "2026-11-27T23:00:53.020Z",
+  "settings": {
+    "layout": "records",
+    "size": 20000
+  },
+  "baseline": "/workspace/scratch/c5a1cc86b1b2/round2-frozen",
+  "candidate": "/workspace/scratch/c5a1cc86b1b2/round3-no-index-trial",
+  "comparisons": 180,
+  "method": "The same60 frozen stress queries,3 rounds, logical mode only, paired alternating version order. One explicit GC occurs before timed samples; none occurs intentionally between searches. Both indexes remain resident. This follow-up isolates exact matching from the fuzzy-work allocation stream; it supplements rather than replaces the full original timings.",
+  "originalObservation": "The full mixed-mode run had one139.479ms logical call,134.874ms of it in JS setup. Native time on that call was4.338ms. There is no GC trace proving the cause; a runtime/allocator pause is an inference.",
+  "observations": {
+    "before": [
+      {
+        "round": 1,
+        "queryIndex": 0,
+        "query": "https://www.aster.exmple/catalog/cheese",
+        "elapsedMs": 3.9732349999976577,
+        "queryPrepareMs": 0.053069999998115236,
+        "nativeMs": 3.8359980000022915
+      },
+      {
+        "round": 1,
+        "queryIndex": 1,
+        "query": "Grove Pantry",
+        "elapsedMs": 2.350757000000158,
+        "queryPrepareMs": 0.0452789999981178,
+        "nativeMs": 2.2114570000012463
+      },
+      {
+        "round": 1,
+        "queryIndex": 2,
+        "query": "https://github.example/dewi-kusuma/erp-tools",
+        "elapsedMs": 4.772021000000677,
+        "queryPrepareMs": 0.04533900000024005,
+        "nativeMs": 4.611568000000261
+      },
+      {
+        "round": 1,
+        "queryIndex": 3,
+        "query": "Releaseservice",
+        "elapsedMs": 1.9231120000004012,
+        "queryPrepareMs": 0.038839000000734814,
+        "nativeMs": 1.7714129999985744
+      },
+      {
+        "round": 1,
+        "queryIndex": 4,
+        "query": "Álvaro Cortés",
+        "elapsedMs": 2.5777500000003783,
+        "queryPrepareMs": 0.01931900000272435,
+        "nativeMs": 2.3420439999972587
+      },
+      {
+        "round": 1,
+        "queryIndex": 5,
+        "query": "http://yelken-ankara.example/catalog/kucuk-not-defteri/9t1n",
+        "elapsedMs": 2.374672999998438,
+        "queryPrepareMs": 0.028413000000000466,
+        "nativeMs": 2.244847000001755
+      },
+      {
+        "round": 1,
+        "queryIndex": 6,
+        "query": "smoked cheese easoning ahhj",
+        "elapsedMs": 1.3160160000006726,
+        "queryPrepareMs": 0.021021000000473578,
+        "nativeMs": 1.2272620000003371
+      },
+      {
+        "round": 1,
+        "queryIndex": 7,
+        "query": "vaino.hamalainen.aztg@koivu-turku.example",
+        "elapsedMs": 3.7733140000018466,
+        "queryPrepareMs": 0.019318999999086373,
+        "nativeMs": 3.6966680000005
+      },
+      {
+        "round": 1,
+        "queryIndex": 8,
+        "query": "+49 884 053-6737",
+        "elapsedMs": 1.5660029999999097,
+        "queryPrepareMs": 0.02138299999933224,
+        "nativeMs": 1.4983000000029278
+      },
+      {
+        "round": 1,
+        "queryIndex": 9,
+        "query": "GonçaloRibeiro",
+        "elapsedMs": 1.8911640000005718,
+        "queryPrepareMs": 0.018137999999453314,
+        "nativeMs": 1.8397960000002058
+      },
+      {
+        "round": 1,
+        "queryIndex": 10,
+        "query": "https://brzoza-poznan.example/docs/maly-notatnik/cox6",
+        "elapsedMs": 2.6657930000001215,
+        "queryPrepareMs": 0.023105000000214204,
+        "nativeMs": 2.5718010000018694
+      },
+      {
+        "round": 1,
+        "queryIndex": 11,
+        "query": "caiet de notițe premium ddd2",
+        "elapsedMs": 1.3500270000004093,
+        "queryPrepareMs": 0.028543000000354368,
+        "nativeMs": 1.2179580000010901
+      },
+      {
+        "round": 1,
+        "queryIndex": 12,
+        "query": "bethan.llewellyn.dvoz@bdwen-caernarfon.example",
+        "elapsedMs": 3.283755000000383,
+        "queryPrepareMs": 0.017937000000529224,
+        "nativeMs": 3.230554999998276
+      },
+      {
+        "round": 1,
+        "queryIndex": 13,
+        "query": "+1 208 067-1360",
+        "elapsedMs": 1.8244730000005802,
+        "queryPrepareMs": 0.019298999999591615,
+        "nativeMs": 1.7706619999989925
+      },
+      {
+        "round": 1,
+        "queryIndex": 14,
+        "query": "Björn Kühn",
+        "elapsedMs": 3.1677999999992608,
+        "queryPrepareMs": 0.022514000000228407,
+        "nativeMs": 2.958384000001388
+      },
+      {
+        "round": 1,
+        "queryIndex": 15,
+        "query": "https://www.lipa-olomouc.examle/catalog/maly-zapisnik/fksp",
+        "elapsedMs": 2.0533590000013646,
+        "queryPrepareMs": 0.028292999999393942,
+        "nativeMs": 1.9800480000012612
+      },
+      {
+        "round": 1,
+        "queryIndex": 16,
+        "query": "kis jegyzetfüzet compact g98l",
+        "elapsedMs": 1.3977300000005926,
+        "queryPrepareMs": 0.021172000000660773,
+        "nativeMs": 1.3332420000006096
+      },
+      {
+        "round": 1,
+        "queryIndex": 17,
+        "query": "aoife.o.briain.grki@beith-gaillimh.example",
+        "elapsedMs": 3.533611999999266,
+        "queryPrepareMs": 0.020941999999195104,
+        "nativeMs": 3.4756840000009106
+      },
+      {
+        "round": 1,
+        "queryIndex": 18,
+        "query": "+44 826 80-5983",
+        "elapsedMs": 1.892345000000205,
+        "queryPrepareMs": 0.021142000001418637,
+        "nativeMs": 1.8303519999972195
+      },
+      {
+        "round": 1,
+        "queryIndex": 19,
+        "query": "Gözde Çelik",
+        "elapsedMs": 2.813285000000178,
+        "queryPrepareMs": 0.017066000000340864,
+        "nativeMs": 2.6055520000008983
+      },
+      {
+        "round": 1,
+        "queryIndex": 20,
+        "query": "https://binh-minh-hue.example/docs/so-tay-nho/igo8?view=detail#spec",
+        "elapsedMs": 1.454424999999901,
+        "queryPrepareMs": 0.024687000000994885,
+        "nativeMs": 1.3601529999978084
+      },
+      {
+        "round": 1,
+        "queryIndex": 21,
+        "query": "mild bbq sesoning j544",
+        "elapsedMs": 1.616238999999041,
+        "queryPrepareMs": 0.020501000002695946,
+        "nativeMs": 1.5369189999983064
+      },
+      {
+        "round": 1,
+        "queryIndex": 22,
+        "query": "elinor.blackwell.jng1@willow-bristol.example",
+        "elapsedMs": 3.9518330000028072,
+        "queryPrepareMs": 0.019420000000536675,
+        "nativeMs": 3.89781099999891
+      },
+      {
+        "round": 1,
+        "queryIndex": 23,
+        "query": "+62 535 094-0606",
+        "elapsedMs": 1.4876539999968372,
+        "queryPrepareMs": 0.015974000001733657,
+        "nativeMs": 1.4422559999984514
+      },
+      {
+        "round": 1,
+        "queryIndex": 24,
+        "query": "JoannaWójcik",
+        "elapsedMs": 1.8540680000005523,
+        "queryPrepareMs": 0.02129199999762932,
+        "nativeMs": 1.7995950000004086
+      },
+      {
+        "round": 1,
+        "queryIndex": 25,
+        "query": "https://bjork-orebro.example/catalog/liten-anteckningsbok/lcjr",
+        "elapsedMs": 1.5201930000002903,
+        "queryPrepareMs": 0.023345000001427252,
+        "nativeMs": 1.45291300000099
+      },
+      {
+        "round": 1,
+        "queryIndex": 26,
+        "query": "llyfr nodiadau workshop m0zn",
+        "elapsedMs": 1.289386000000377,
+        "queryPrepareMs": 0.018097000000125263,
+        "nativeMs": 1.2387689999995928
+      },
+      {
+        "round": 1,
+        "queryIndex": 27,
+        "query": "dewi.kusuma.mjbk@nusntara-bogor.example",
+        "elapsedMs": 3.2937000000019907,
+        "queryPrepareMs": 0.03937900000164518,
+        "nativeMs": 3.2283519999982673
+      },
+      {
+        "round": 1,
+        "queryIndex": 28,
+        "query": "+49 887 107-5229",
+        "elapsedMs": 1.5482260000026145,
+        "queryPrepareMs": 0.02104200000030687,
+        "nativeMs": 1.4915000000000873
+      },
+      {
+        "round": 1,
+        "queryIndex": 29,
+        "query": "Ondřej Novotný",
+        "elapsedMs": 2.477608000001055,
+        "queryPrepareMs": 0.026960999999573687,
+        "nativeMs": 2.235753000000841
+      },
+      {
+        "round": 1,
+        "queryIndex": 30,
+        "query": "(https://www.aster.exmple/catalog/cheese OR vaino.hamalainen.aztg@koivu-turku.example)",
+        "elapsedMs": 4.272877999999764,
+        "queryPrepareMs": 0.08916500000123051,
+        "nativeMs": 3.6031269999984943
+      },
+      {
+        "round": 1,
+        "queryIndex": 31,
+        "query": "Grove Pantry NOT creamy",
+        "elapsedMs": 6.040093999999954,
+        "queryPrepareMs": 0.023976000000402564,
+        "nativeMs": 5.834944000001997
+      },
+      {
+        "round": 1,
+        "queryIndex": 32,
+        "query": "https://github.example/dewi-kusuma/erp-tools AND GonçaloRibeiro",
+        "elapsedMs": 6.547049000000698,
+        "queryPrepareMs": 0.05423199999859207,
+        "nativeMs": 6.302400000000489
+      },
+      {
+        "round": 1,
+        "queryIndex": 33,
+        "query": "Releaseservice OR https://brzoza-poznan.example/docs/maly-notatnik/cox6 NOT archived",
+        "elapsedMs": 6.001255999999557,
+        "queryPrepareMs": 0.055583999997907085,
+        "nativeMs": 5.692760000001726
+      },
+      {
+        "round": 1,
+        "queryIndex": 34,
+        "query": "NOT (Álvaro Cortés OR caiet de notițe premium ddd2)",
+        "elapsedMs": 6.91337200000271,
+        "queryPrepareMs": 0.04517900000064401,
+        "nativeMs": 4.277012999998988
+      },
+      {
+        "round": 1,
+        "queryIndex": 35,
+        "query": "(http://yelken-ankara.example/catalog/kucuk-not-defteri/9t1n OR bethan.llewellyn.dvoz@bdwen-caernarfon.example)",
+        "elapsedMs": 5.760182000001805,
+        "queryPrepareMs": 0.06977499999993597,
+        "nativeMs": 5.5413619999999355
+      },
+      {
+        "round": 1,
+        "queryIndex": 36,
+        "query": "smoked cheese easoning ahhj NOT creamy",
+        "elapsedMs": 4.8303390000000945,
+        "queryPrepareMs": 0.025838999998086365,
+        "nativeMs": 4.690808000003017
+      },
+      {
+        "round": 1,
+        "queryIndex": 37,
+        "query": "vaino.hamalainen.aztg@koivu-turku.example AND Björn Kühn",
+        "elapsedMs": 6.307127999996737,
+        "queryPrepareMs": 0.023355999997875188,
+        "nativeMs": 6.186194000001706
+      },
+      {
+        "round": 1,
+        "queryIndex": 38,
+        "query": "+49 884 053-6737 OR https://www.lipa-olomouc.examle/catalog/maly-zapisnik/fksp NOT archived",
+        "elapsedMs": 5.045203000001493,
+        "queryPrepareMs": 0.048664000001735985,
+        "nativeMs": 4.888907000000472
+      },
+      {
+        "round": 1,
+        "queryIndex": 39,
+        "query": "NOT (GonçaloRibeiro OR kis jegyzetfüzet compact g98l)",
+        "elapsedMs": 6.621901999998954,
+        "queryPrepareMs": 0.04821300000185147,
+        "nativeMs": 3.3544419999998354
+      },
+      {
+        "round": 1,
+        "queryIndex": 40,
+        "query": "(https://brzoza-poznan.example/docs/maly-notatnik/cox6 OR aoife.o.briain.grki@beith-gaillimh.example)",
+        "elapsedMs": 5.4640850000032515,
+        "queryPrepareMs": 0.0619040000019595,
+        "nativeMs": 5.25251500000013
+      },
+      {
+        "round": 1,
+        "queryIndex": 41,
+        "query": "caiet de notițe premium ddd2 NOT creamy",
+        "elapsedMs": 5.247639000001072,
+        "queryPrepareMs": 0.027532000000064727,
+        "nativeMs": 5.0581920000004175
+      },
+      {
+        "round": 1,
+        "queryIndex": 42,
+        "query": "bethan.llewellyn.dvoz@bdwen-caernarfon.example AND Gözde Çelik",
+        "elapsedMs": 6.9183499999999185,
+        "queryPrepareMs": 0.04070200000205659,
+        "nativeMs": 6.803675999999541
+      },
+      {
+        "round": 1,
+        "queryIndex": 43,
+        "query": "+1 208 067-1360 OR https://binh-minh-hue.example/docs/so-tay-nho/igo8?view=detail#spec NOT archived",
+        "elapsedMs": 5.4938099999999395,
+        "queryPrepareMs": 0.09912999999869498,
+        "nativeMs": 5.25323600000047
+      },
+      {
+        "round": 1,
+        "queryIndex": 44,
+        "query": "NOT (Björn Kühn OR mild bbq sesoning j544)",
+        "elapsedMs": 5.556414999999106,
+        "queryPrepareMs": 0.037036000001535285,
+        "nativeMs": 4.225686999998288
+      },
+      {
+        "round": 1,
+        "queryIndex": 45,
+        "query": "(https://www.lipa-olomouc.examle/catalog/maly-zapisnik/fksp OR elinor.blackwell.jng1@willow-bristol.example)",
+        "elapsedMs": 6.171872999999323,
+        "queryPrepareMs": 0.04761200000211829,
+        "nativeMs": 6.0040289999997185
+      },
+      {
+        "round": 1,
+        "queryIndex": 46,
+        "query": "kis jegyzetfüzet compact g98l NOT creamy",
+        "elapsedMs": 4.914474999997765,
+        "queryPrepareMs": 0.030566000001272187,
+        "nativeMs": 4.764519000000291
+      },
+      {
+        "round": 1,
+        "queryIndex": 47,
+        "query": "aoife.o.briain.grki@beith-gaillimh.example AND JoannaWójcik",
+        "elapsedMs": 5.7337120000011055,
+        "queryPrepareMs": 0.02580899999884423,
+        "nativeMs": 5.628343000000314
+      },
+      {
+        "round": 1,
+        "queryIndex": 48,
+        "query": "+44 826 80-5983 OR https://bjork-orebro.example/catalog/liten-anteckningsbok/lcjr NOT archived",
+        "elapsedMs": 5.48930300000211,
+        "queryPrepareMs": 0.04050199999983306,
+        "nativeMs": 5.316111000000092
+      },
+      {
+        "round": 1,
+        "queryIndex": 49,
+        "query": "NOT (Gözde Çelik OR llyfr nodiadau workshop m0zn)",
+        "elapsedMs": 5.059653999996954,
+        "queryPrepareMs": 0.07570399999895017,
+        "nativeMs": 3.6945750000013504
+      },
+      {
+        "round": 1,
+        "queryIndex": 50,
+        "query": "(https://binh-minh-hue.example/docs/so-tay-nho/igo8?view=detail#spec OR dewi.kusuma.mjbk@nusntara-bogor.example)",
+        "elapsedMs": 3.7986520000013115,
+        "queryPrepareMs": 0.0367660000010801,
+        "nativeMs": 3.6852709999984654
+      },
+      {
+        "round": 1,
+        "queryIndex": 51,
+        "query": "mild bbq sesoning j544 NOT creamy",
+        "elapsedMs": 5.5541510000002745,
+        "queryPrepareMs": 0.01941899999656016,
+        "nativeMs": 5.425226000003022
+      },
+      {
+        "round": 1,
+        "queryIndex": 52,
+        "query": "elinor.blackwell.jng1@willow-bristol.example AND Ondřej Novotný",
+        "elapsedMs": 6.840071999999054,
+        "queryPrepareMs": 0.028052000001480337,
+        "nativeMs": 6.728532999997697
+      },
+      {
+        "round": 1,
+        "queryIndex": 53,
+        "query": "+62 535 094-0606 OR https://www.aster.exmple/catalog/cheese NOT archived",
+        "elapsedMs": 5.123421000000235,
+        "queryPrepareMs": 0.037196000001131324,
+        "nativeMs": 4.997250000000349
+      },
+      {
+        "round": 1,
+        "queryIndex": 54,
+        "query": "NOT (JoannaWójcik OR Grove Pantry)",
+        "elapsedMs": 6.096779999999853,
+        "queryPrepareMs": 0.03355100000044331,
+        "nativeMs": 4.825882000001002
+      },
+      {
+        "round": 1,
+        "queryIndex": 55,
+        "query": "(https://bjork-orebro.example/catalog/liten-anteckningsbok/lcjr OR https://github.example/dewi-kusuma/erp-tools)",
+        "elapsedMs": 5.591135999999096,
+        "queryPrepareMs": 0.05392099999880884,
+        "nativeMs": 5.41104500000074
+      },
+      {
+        "round": 1,
+        "queryIndex": 56,
+        "query": "llyfr nodiadau workshop m0zn NOT creamy",
+        "elapsedMs": 4.865280999998504,
+        "queryPrepareMs": 0.030415999997785548,
+        "nativeMs": 4.756427000000258
+      },
+      {
+        "round": 1,
+        "queryIndex": 57,
+        "query": "dewi.kusuma.mjbk@nusntara-bogor.example AND Álvaro Cortés",
+        "elapsedMs": 3.876689000000624,
+        "queryPrepareMs": 0.029995999997481704,
+        "nativeMs": 3.769847999999911
+      },
+      {
+        "round": 1,
+        "queryIndex": 58,
+        "query": "+49 887 107-5229 OR http://yelken-ankara.example/catalog/kucuk-not-defteri/9t1n NOT archived",
+        "elapsedMs": 5.0593340000013995,
+        "queryPrepareMs": 0.03366000000096392,
+        "nativeMs": 4.93966399999772
+      },
+      {
+        "round": 1,
+        "queryIndex": 59,
+        "query": "NOT (Ondřej Novotný OR smoked cheese easoning ahhj)",
+        "elapsedMs": 4.289962999999261,
+        "queryPrepareMs": 0.036955999999918276,
+        "nativeMs": 3.0482999999985623
+      },
+      {
+        "round": 2,
+        "queryIndex": 0,
+        "query": "https://www.aster.exmple/catalog/cheese",
+        "elapsedMs": 4.1231709999992745,
+        "queryPrepareMs": 0.09922999999980675,
+        "nativeMs": 3.9576909999996133
+      },
+      {
+        "round": 2,
+        "queryIndex": 1,
+        "query": "Grove Pantry",
+        "elapsedMs": 2.257966999997734,
+        "queryPrepareMs": 0.019770000002608867,
+        "nativeMs": 2.196974999998929
+      },
+      {
+        "round": 2,
+        "queryIndex": 2,
+        "query": "https://github.example/dewi-kusuma/erp-tools",
+        "elapsedMs": 4.059235000000626,
+        "queryPrepareMs": 0.022703999999066582,
+        "nativeMs": 4.002469999999448
+      },
+      {
+        "round": 2,
+        "queryIndex": 3,
+        "query": "Releaseservice",
+        "elapsedMs": 1.813677000001917,
+        "queryPrepareMs": 0.01680599999963306,
+        "nativeMs": 1.7696900000009919
+      },
+      {
+        "round": 2,
+        "queryIndex": 4,
+        "query": "Álvaro Cortés",
+        "elapsedMs": 2.789440000000468,
+        "queryPrepareMs": 0.015793999999004882,
+        "nativeMs": 2.2925990000003367
+      },
+      {
+        "round": 2,
+        "queryIndex": 5,
+        "query": "http://yelken-ankara.example/catalog/kucuk-not-defteri/9t1n",
+        "elapsedMs": 2.326069999999163,
+        "queryPrepareMs": 0.021251999998639803,
+        "nativeMs": 2.2728300000017043
+      },
+      {
+        "round": 2,
+        "queryIndex": 6,
+        "query": "smoked cheese easoning ahhj",
+        "elapsedMs": 1.2980590000006487,
+        "queryPrepareMs": 0.014140999999654014,
+        "nativeMs": 1.2613639999981388
+      },
+      {
+        "round": 2,
+        "queryIndex": 7,
+        "query": "vaino.hamalainen.aztg@koivu-turku.example",
+        "elapsedMs": 3.8737850000034086,
+        "queryPrepareMs": 0.01948900000206777,
+        "nativeMs": 3.8230990000010934
+      },
+      {
+        "round": 2,
+        "queryIndex": 8,
+        "query": "+49 884 053-6737",
+        "elapsedMs": 1.4954470000011497,
+        "queryPrepareMs": 0.013810000000376021,
+        "nativeMs": 1.4556870000014897
+      },
+      {
+        "round": 2,
+        "queryIndex": 9,
+        "query": "GonçaloRibeiro",
+        "elapsedMs": 1.9066270000002987,
+        "queryPrepareMs": 0.013319999998202547,
+        "nativeMs": 1.8699820000001637
+      },
+      {
+        "round": 2,
+        "queryIndex": 10,
+        "query": "https://brzoza-poznan.example/docs/maly-notatnik/cox6",
+        "elapsedMs": 1.645803999999771,
+        "queryPrepareMs": 0.01909900000100606,
+        "nativeMs": 1.600094999997964
+      },
+      {
+        "round": 2,
+        "queryIndex": 11,
+        "query": "caiet de notițe premium ddd2",
+        "elapsedMs": 1.2473830000017188,
+        "queryPrepareMs": 0.017987999999604654,
+        "nativeMs": 1.2012720000020636
+      },
+      {
+        "round": 2,
+        "queryIndex": 12,
+        "query": "bethan.llewellyn.dvoz@bdwen-caernarfon.example",
+        "elapsedMs": 2.386410999999498,
+        "queryPrepareMs": 0.013339999997697305,
+        "nativeMs": 2.3504270000012184
+      },
+      {
+        "round": 2,
+        "queryIndex": 13,
+        "query": "+1 208 067-1360",
+        "elapsedMs": 1.7826600000007602,
+        "queryPrepareMs": 0.013010000002395827,
+        "nativeMs": 1.7389139999977488
+      },
+      {
+        "round": 2,
+        "queryIndex": 14,
+        "query": "Björn Kühn",
+        "elapsedMs": 2.842149000000063,
+        "queryPrepareMs": 0.013269999999465654,
+        "nativeMs": 2.4028760000001057
+      },
+      {
+        "round": 2,
+        "queryIndex": 15,
+        "query": "https://www.lipa-olomouc.examle/catalog/maly-zapisnik/fksp",
+        "elapsedMs": 2.0923880000009376,
+        "queryPrepareMs": 0.024025999999139458,
+        "nativeMs": 2.0314460000008694
+      },
+      {
+        "round": 2,
+        "queryIndex": 16,
+        "query": "kis jegyzetfüzet compact g98l",
+        "elapsedMs": 1.3365069999999832,
+        "queryPrepareMs": 0.019349000001966488,
+        "nativeMs": 1.2538219999987632
+      },
+      {
+        "round": 2,
+        "queryIndex": 17,
+        "query": "aoife.o.briain.grki@beith-gaillimh.example",
+        "elapsedMs": 3.6839789999976347,
+        "queryPrepareMs": 0.021662999999534804,
+        "nativeMs": 3.6238780000021507
+      },
+      {
+        "round": 2,
+        "queryIndex": 18,
+        "query": "+44 826 80-5983",
+        "elapsedMs": 1.881268999997701,
+        "queryPrepareMs": 0.015423000000737375,
+        "nativeMs": 1.835019000001921
+      },
+      {
+        "round": 2,
+        "queryIndex": 19,
+        "query": "Gözde Çelik",
+        "elapsedMs": 2.8973020000012184,
+        "queryPrepareMs": 0.017125999998825137,
+        "nativeMs": 2.452099999998609
+      },
+      {
+        "round": 2,
+        "queryIndex": 20,
+        "query": "https://binh-minh-hue.example/docs/so-tay-nho/igo8?view=detail#spec",
+        "elapsedMs": 1.3431369999998424,
+        "queryPrepareMs": 0.019089000001258682,
+        "nativeMs": 1.2918900000004214
+      },
+      {
+        "round": 2,
+        "queryIndex": 21,
+        "query": "mild bbq sesoning j544",
+        "elapsedMs": 1.425770999998349,
+        "queryPrepareMs": 0.015643999999156222,
+        "nativeMs": 1.3844989999997779
+      },
+      {
+        "round": 2,
+        "queryIndex": 22,
+        "query": "elinor.blackwell.jng1@willow-bristol.example",
+        "elapsedMs": 3.2656580000002577,
+        "queryPrepareMs": 0.015563999997539213,
+        "nativeMs": 3.223364000001311
+      },
+      {
+        "round": 2,
+        "queryIndex": 23,
+        "query": "+62 535 094-0606",
+        "elapsedMs": 1.4786910000002536,
+        "queryPrepareMs": 0.013981000000057975,
+        "nativeMs": 1.4371289999980945
+      },
+      {
+        "round": 2,
+        "queryIndex": 24,
+        "query": "JoannaWójcik",
+        "elapsedMs": 1.8670569999994768,
+        "queryPrepareMs": 0.012067999999999302,
+        "nativeMs": 1.8361909999985073
+      },
+      {
+        "round": 2,
+        "queryIndex": 25,
+        "query": "https://bjork-orebro.example/catalog/liten-anteckningsbok/lcjr",
+        "elapsedMs": 1.4058609999992768,
+        "queryPrepareMs": 0.016845000001922017,
+        "nativeMs": 1.36670199999935
+      },
+      {
+        "round": 2,
+        "queryIndex": 26,
+        "query": "llyfr nodiadau workshop m0zn",
+        "elapsedMs": 1.228824000001623,
+        "queryPrepareMs": 0.011686999998346437,
+        "nativeMs": 1.1982979999993404
+      },
+      {
+        "round": 2,
+        "queryIndex": 27,
+        "query": "dewi.kusuma.mjbk@nusntara-bogor.example",
+        "elapsedMs": 3.233658999997715,
+        "queryPrepareMs": 0.015763999999762746,
+        "nativeMs": 3.191034999999829
+      },
+      {
+        "round": 2,
+        "queryIndex": 28,
+        "query": "+49 887 107-5229",
+        "elapsedMs": 1.596880000000965,
+        "queryPrepareMs": 0.018267999999807216,
+        "nativeMs": 1.539373000003252
+      },
+      {
+        "round": 2,
+        "queryIndex": 29,
+        "query": "Ondřej Novotný",
+        "elapsedMs": 2.691050000001269,
+        "queryPrepareMs": 0.01708599999983562,
+        "nativeMs": 2.2900659999977506
+      },
+      {
+        "round": 2,
+        "queryIndex": 30,
+        "query": "(https://www.aster.exmple/catalog/cheese OR vaino.hamalainen.aztg@koivu-turku.example)",
+        "elapsedMs": 3.0547499999993306,
+        "queryPrepareMs": 0.02973500000007334,
+        "nativeMs": 2.956680999999662
+      },
+      {
+        "round": 2,
+        "queryIndex": 31,
+        "query": "Grove Pantry NOT creamy",
+        "elapsedMs": 5.679739999999583,
+        "queryPrepareMs": 0.01946999999927357,
+        "nativeMs": 5.603886000000784
+      },
+      {
+        "round": 2,
+        "queryIndex": 32,
+        "query": "https://github.example/dewi-kusuma/erp-tools AND GonçaloRibeiro",
+        "elapsedMs": 5.6029339999986405,
+        "queryPrepareMs": 0.02621999999973923,
+        "nativeMs": 5.520830000001297
+      },
+      {
+        "round": 2,
+        "queryIndex": 33,
+        "query": "Releaseservice OR https://brzoza-poznan.example/docs/maly-notatnik/cox6 NOT archived",
+        "elapsedMs": 5.987635000001319,
+        "queryPrepareMs": 0.0595000000030268,
+        "nativeMs": 5.8302569999978004
+      },
+      {
+        "round": 2,
+        "queryIndex": 34,
+        "query": "NOT (Álvaro Cortés OR caiet de notițe premium ddd2)",
+        "elapsedMs": 5.332355999998981,
+        "queryPrepareMs": 0.0557539999972505,
+        "nativeMs": 3.4001200000020617
+      },
+      {
+        "round": 2,
+        "queryIndex": 35,
+        "query": "(http://yelken-ankara.example/catalog/kucuk-not-defteri/9t1n OR bethan.llewellyn.dvoz@bdwen-caernarfon.example)",
+        "elapsedMs": 5.381360000003042,
+        "queryPrepareMs": 0.03494200000204728,
+        "nativeMs": 5.279887000000599
+      },
+      {
+        "round": 2,
+        "queryIndex": 36,
+        "query": "smoked cheese easoning ahhj NOT creamy",
+        "elapsedMs": 4.900524000000587,
+        "queryPrepareMs": 0.02149199999985285,
+        "nativeMs": 4.822637000001123
+      },
+      {
+        "round": 2,
+        "queryIndex": 37,
+        "query": "vaino.hamalainen.aztg@koivu-turku.example AND Björn Kühn",
+        "elapsedMs": 6.566097999999329,
+        "queryPrepareMs": 0.03073699999731616,
+        "nativeMs": 6.465255000002799
+      },
+      {
+        "round": 2,
+        "queryIndex": 38,
+        "query": "+49 884 053-6737 OR https://www.lipa-olomouc.examle/catalog/maly-zapisnik/fksp NOT archived",
+        "elapsedMs": 4.978430999999546,
+        "queryPrepareMs": 0.03571400000146241,
+        "nativeMs": 4.867583999999624
+      },
+      {
+        "round": 2,
+        "queryIndex": 39,
+        "query": "NOT (GonçaloRibeiro OR kis jegyzetfüzet compact g98l)",
+        "elapsedMs": 4.857629999998608,
+        "queryPrepareMs": 0.04017099999691709,
+        "nativeMs": 3.4335310000024037
+      },
+      {
+        "round": 2,
+        "queryIndex": 40,
+        "query": "(https://brzoza-poznan.example/docs/maly-notatnik/cox6 OR aoife.o.briain.grki@beith-gaillimh.example)",
+        "elapsedMs": 4.856308000002173,
+        "queryPrepareMs": 0.0455389999988256,
+        "nativeMs": 4.71875
+      },
+      {
+        "round": 2,
+        "queryIndex": 41,
+        "query": "caiet de notițe premium ddd2 NOT creamy",
+        "elapsedMs": 5.136529999999766,
+        "queryPrepareMs": 0.02808300000106101,
+        "nativeMs": 5.032042999999248
+      },
+      {
+        "round": 2,
+        "queryIndex": 42,
+        "query": "bethan.llewellyn.dvoz@bdwen-caernarfon.example AND Gözde Çelik",
+        "elapsedMs": 3.7711400000007416,
+        "queryPrepareMs": 0.02803200000198558,
+        "nativeMs": 3.682847000000038
+      },
+      {
+        "round": 2,
+        "queryIndex": 43,
+        "query": "+1 208 067-1360 OR https://binh-minh-hue.example/docs/so-tay-nho/igo8?view=detail#spec NOT archived",
+        "elapsedMs": 5.382100999999238,
+        "queryPrepareMs": 0.08884399999806192,
+        "nativeMs": 5.212094999998953
+      },
+      {
+        "round": 2,
+        "queryIndex": 44,
+        "query": "NOT (Björn Kühn OR mild bbq sesoning j544)",
+        "elapsedMs": 5.028027000000293,
+        "queryPrepareMs": 0.03918999999950756,
+        "nativeMs": 3.800544000001537
+      },
+      {
+        "round": 2,
+        "queryIndex": 45,
+        "query": "(https://www.lipa-olomouc.examle/catalog/maly-zapisnik/fksp OR elinor.blackwell.jng1@willow-bristol.example)",
+        "elapsedMs": 5.90209600000162,
+        "queryPrepareMs": 0.03756699999939883,
+        "nativeMs": 5.767713000001095
+      },
+      {
+        "round": 2,
+        "queryIndex": 46,
+        "query": "kis jegyzetfüzet compact g98l NOT creamy",
+        "elapsedMs": 4.799573000000237,
+        "queryPrepareMs": 0.021602999997412553,
+        "nativeMs": 4.717698000000382
+      },
+      {
+        "round": 2,
+        "queryIndex": 47,
+        "query": "aoife.o.briain.grki@beith-gaillimh.example AND JoannaWójcik",
+        "elapsedMs": 5.984280000000581,
+        "queryPrepareMs": 0.024596999999630498,
+        "nativeMs": 5.903227999999217
+      },
+      {
+        "round": 2,
+        "queryIndex": 48,
+        "query": "+44 826 80-5983 OR https://bjork-orebro.example/catalog/liten-anteckningsbok/lcjr NOT archived",
+        "elapsedMs": 5.268970999997691,
+        "queryPrepareMs": 0.04102199999761069,
+        "nativeMs": 5.149851000001945
+      },
+      {
+        "round": 2,
+        "queryIndex": 49,
+        "query": "NOT (Gözde Çelik OR llyfr nodiadau workshop m0zn)",
+        "elapsedMs": 5.270953000002919,
+        "queryPrepareMs": 0.032869999999093125,
+        "nativeMs": 4.071474000000308
+      },
+      {
+        "round": 2,
+        "queryIndex": 50,
+        "query": "(https://binh-minh-hue.example/docs/so-tay-nho/igo8?view=detail#spec OR dewi.kusuma.mjbk@nusntara-bogor.example)",
+        "elapsedMs": 3.8291280000012193,
+        "queryPrepareMs": 0.04554900000221096,
+        "nativeMs": 3.694585000001098
+      },
+      {
+        "round": 2,
+        "queryIndex": 51,
+        "query": "mild bbq sesoning j544 NOT creamy",
+        "elapsedMs": 5.115388999998686,
+        "queryPrepareMs": 0.021091999999043765,
+        "nativeMs": 5.0357679999979155
+      },
+      {
+        "round": 2,
+        "queryIndex": 52,
+        "query": "elinor.blackwell.jng1@willow-bristol.example AND Ondřej Novotný",
+        "elapsedMs": 6.060065000001487,
+        "queryPrepareMs": 0.030866999997670064,
+        "nativeMs": 5.959562000000005
+      },
+      {
+        "round": 2,
+        "queryIndex": 53,
+        "query": "+62 535 094-0606 OR https://www.aster.exmple/catalog/cheese NOT archived",
+        "elapsedMs": 5.265344999999797,
+        "queryPrepareMs": 0.04497800000171992,
+        "nativeMs": 5.10841900000014
+      },
+      {
+        "round": 2,
+        "queryIndex": 54,
+        "query": "NOT (JoannaWójcik OR Grove Pantry)",
+        "elapsedMs": 6.228718999998819,
+        "queryPrepareMs": 0.04059100000085891,
+        "nativeMs": 4.924551000000065
+      },
+      {
+        "round": 2,
+        "queryIndex": 55,
+        "query": "(https://bjork-orebro.example/catalog/liten-anteckningsbok/lcjr OR https://github.example/dewi-kusuma/erp-tools)",
+        "elapsedMs": 5.77190999999948,
+        "queryPrepareMs": 0.035683999998582294,
+        "nativeMs": 5.665929000002507
+      },
+      {
+        "round": 2,
+        "queryIndex": 56,
+        "query": "llyfr nodiadau workshop m0zn NOT creamy",
+        "elapsedMs": 4.796657999999297,
+        "queryPrepareMs": 0.017856999998912215,
+        "nativeMs": 4.725220000000263
+      },
+      {
+        "round": 2,
+        "queryIndex": 57,
+        "query": "dewi.kusuma.mjbk@nusntara-bogor.example AND Álvaro Cortés",
+        "elapsedMs": 5.706700999999157,
+        "queryPrepareMs": 0.021982999998726882,
+        "nativeMs": 5.635263000000123
+      },
+      {
+        "round": 2,
+        "queryIndex": 58,
+        "query": "+49 887 107-5229 OR http://yelken-ankara.example/catalog/kucuk-not-defteri/9t1n NOT archived",
+        "elapsedMs": 5.123461000002862,
+        "queryPrepareMs": 0.038028000002668705,
+        "nativeMs": 5.003719999996974
+      },
+      {
+        "round": 2,
+        "queryIndex": 59,
+        "query": "NOT (Ondřej Novotný OR smoked cheese easoning ahhj)",
+        "elapsedMs": 4.6994010000016715,
+        "queryPrepareMs": 0.04239400000005844,
+        "nativeMs": 3.4593800000002375
+      },
+      {
+        "round": 3,
+        "queryIndex": 0,
+        "query": "https://www.aster.exmple/catalog/cheese",
+        "elapsedMs": 3.555164000001241,
+        "queryPrepareMs": 0.02362599999833037,
+        "nativeMs": 3.489686000000802
+      },
+      {
+        "round": 3,
+        "queryIndex": 1,
+        "query": "Grove Pantry",
+        "elapsedMs": 2.2290240000002086,
+        "queryPrepareMs": 0.015873999996983912,
+        "nativeMs": 2.17740600000252
+      },
+      {
+        "round": 3,
+        "queryIndex": 2,
+        "query": "https://github.example/dewi-kusuma/erp-tools",
+        "elapsedMs": 3.9559189999999944,
+        "queryPrepareMs": 0.017777000000933185,
+        "nativeMs": 3.9049120000017865
+      },
+      {
+        "round": 3,
+        "queryIndex": 3,
+        "query": "Releaseservice",
+        "elapsedMs": 1.8794759999982489,
+        "queryPrepareMs": 0.017145999998319894,
+        "nativeMs": 1.832605000003241
+      },
+      {
+        "round": 3,
+        "queryIndex": 4,
+        "query": "Álvaro Cortés",
+        "elapsedMs": 2.5035270000007586,
+        "queryPrepareMs": 0.017556999999214895,
+        "nativeMs": 2.349976000001334
+      },
+      {
+        "round": 3,
+        "queryIndex": 5,
+        "query": "http://yelken-ankara.example/catalog/kucuk-not-defteri/9t1n",
+        "elapsedMs": 1.7114829999991343,
+        "queryPrepareMs": 0.024476999999023974,
+        "nativeMs": 1.6522140000015497
+      },
+      {
+        "round": 3,
+        "queryIndex": 6,
+        "query": "smoked cheese easoning ahhj",
+        "elapsedMs": 1.3039169999974547,
+        "queryPrepareMs": 0.015903999999864027,
+        "nativeMs": 1.2640570000003208
+      },
+      {
+        "round": 3,
+        "queryIndex": 7,
+        "query": "vaino.hamalainen.aztg@koivu-turku.example",
+        "elapsedMs": 3.785201999999117,
+        "queryPrepareMs": 0.020872000000963453,
+        "nativeMs": 3.740273999999772
+      },
+      {
+        "round": 3,
+        "queryIndex": 8,
+        "query": "+49 884 053-6737",
+        "elapsedMs": 1.4945149999985006,
+        "queryPrepareMs": 0.016243999998550862,
+        "nativeMs": 1.450088000001415
+      },
+      {
+        "round": 3,
+        "queryIndex": 9,
+        "query": "GonçaloRibeiro",
+        "elapsedMs": 1.9050639999986743,
+        "queryPrepareMs": 0.013579999998910353,
+        "nativeMs": 1.8524749999996857
+      },
+      {
+        "round": 3,
+        "queryIndex": 10,
+        "query": "https://brzoza-poznan.example/docs/maly-notatnik/cox6",
+        "elapsedMs": 2.854576999998244,
+        "queryPrepareMs": 0.02127199999813456,
+        "nativeMs": 2.8039610000014363
+      },
+      {
+        "round": 3,
+        "queryIndex": 11,
+        "query": "caiet de notițe premium ddd2",
+        "elapsedMs": 1.2878129999990051,
+        "queryPrepareMs": 0.023875999999290798,
+        "nativeMs": 1.2305770000020857
+      },
+      {
+        "round": 3,
+        "queryIndex": 12,
+        "query": "bethan.llewellyn.dvoz@bdwen-caernarfon.example",
+        "elapsedMs": 3.471448000000237,
+        "queryPrepareMs": 0.018246999999973923,
+        "nativeMs": 3.4279330000026675
+      },
+      {
+        "round": 3,
+        "queryIndex": 13,
+        "query": "+1 208 067-1360",
+        "elapsedMs": 1.8785150000003341,
+        "queryPrepareMs": 0.012979999999515712,
+        "nativeMs": 1.8405070000007981
+      },
+      {
+        "round": 3,
+        "queryIndex": 14,
+        "query": "Björn Kühn",
+        "elapsedMs": 2.608565999998973,
+        "queryPrepareMs": 0.03283900000315043,
+        "nativeMs": 2.4496870000002673
+      },
+      {
+        "round": 3,
+        "queryIndex": 15,
+        "query": "https://www.lipa-olomouc.examle/catalog/maly-zapisnik/fksp",
+        "elapsedMs": 1.8598070000007283,
+        "queryPrepareMs": 0.019049000002269167,
+        "nativeMs": 1.814567999997962
+      },
+      {
+        "round": 3,
+        "queryIndex": 16,
+        "query": "kis jegyzetfüzet compact g98l",
+        "elapsedMs": 1.3086350000012317,
+        "queryPrepareMs": 0.014251000000513159,
+        "nativeMs": 1.2702270000008866
+      },
+      {
+        "round": 3,
+        "queryIndex": 17,
+        "query": "aoife.o.briain.grki@beith-gaillimh.example",
+        "elapsedMs": 3.608025000001362,
+        "queryPrepareMs": 0.01409100000091712,
+        "nativeMs": 3.568445000000793
+      },
+      {
+        "round": 3,
+        "queryIndex": 18,
+        "query": "+44 826 80-5983",
+        "elapsedMs": 1.752494000000297,
+        "queryPrepareMs": 0.014751999999134568,
+        "nativeMs": 1.7131349999981467
+      },
+      {
+        "round": 3,
+        "queryIndex": 19,
+        "query": "Gözde Çelik",
+        "elapsedMs": 2.9632019999990007,
+        "queryPrepareMs": 0.014271000000007916,
+        "nativeMs": 2.8215980000022682
+      },
+      {
+        "round": 3,
+        "queryIndex": 20,
+        "query": "https://binh-minh-hue.example/docs/so-tay-nho/igo8?view=detail#spec",
+        "elapsedMs": 1.3149740000008023,
+        "queryPrepareMs": 0.021813000003021443,
+        "nativeMs": 1.258759000000282
+      },
+      {
+        "round": 3,
+        "queryIndex": 21,
+        "query": "mild bbq sesoning j544",
+        "elapsedMs": 1.4233779999995022,
+        "queryPrepareMs": 0.013200000001234002,
+        "nativeMs": 1.3883249999998952
+      },
+      {
+        "round": 3,
+        "queryIndex": 22,
+        "query": "elinor.blackwell.jng1@willow-bristol.example",
+        "elapsedMs": 3.9675869999991846,
+        "queryPrepareMs": 0.018597999998746673,
+        "nativeMs": 3.899094000000332
+      },
+      {
+        "round": 3,
+        "queryIndex": 23,
+        "query": "+62 535 094-0606",
+        "elapsedMs": 1.518471999999747,
+        "queryPrepareMs": 0.013390000000072177,
+        "nativeMs": 1.480464000000211
+      },
+      {
+        "round": 3,
+        "queryIndex": 24,
+        "query": "JoannaWójcik",
+        "elapsedMs": 1.9757120000031136,
+        "queryPrepareMs": 0.017697000002954155,
+        "nativeMs": 1.9248249999982363
+      },
+      {
+        "round": 3,
+        "queryIndex": 25,
+        "query": "https://bjork-orebro.example/catalog/liten-anteckningsbok/lcjr",
+        "elapsedMs": 1.641286999998556,
+        "queryPrepareMs": 0.022402999999030726,
+        "nativeMs": 1.58627400000114
+      },
+      {
+        "round": 3,
+        "queryIndex": 26,
+        "query": "llyfr nodiadau workshop m0zn",
+        "elapsedMs": 1.2798710000024585,
+        "queryPrepareMs": 0.01553300000159652,
+        "nativeMs": 1.236745999998675
+      },
+      {
+        "round": 3,
+        "queryIndex": 27,
+        "query": "dewi.kusuma.mjbk@nusntara-bogor.example",
+        "elapsedMs": 3.321272000001045,
+        "queryPrepareMs": 0.01725599999917904,
+        "nativeMs": 3.276664000000892
+      },
+      {
+        "round": 3,
+        "queryIndex": 28,
+        "query": "+49 887 107-5229",
+        "elapsedMs": 1.5380609999992885,
+        "queryPrepareMs": 0.016494999999849824,
+        "nativeMs": 1.492871999998897
+      },
+      {
+        "round": 3,
+        "queryIndex": 29,
+        "query": "Ondřej Novotný",
+        "elapsedMs": 2.3716089999979886,
+        "queryPrepareMs": 0.01868800000011106,
+        "nativeMs": 2.228912999999011
+      },
+      {
+        "round": 3,
+        "queryIndex": 30,
+        "query": "(https://www.aster.exmple/catalog/cheese OR vaino.hamalainen.aztg@koivu-turku.example)",
+        "elapsedMs": 3.2555719999982102,
+        "queryPrepareMs": 0.028622999998333398,
+        "nativeMs": 3.1682509999991453
+      },
+      {
+        "round": 3,
+        "queryIndex": 31,
+        "query": "Grove Pantry NOT creamy",
+        "elapsedMs": 5.665888999999879,
+        "queryPrepareMs": 0.015704000001278473,
+        "nativeMs": 5.593159000000014
+      },
+      {
+        "round": 3,
+        "queryIndex": 32,
+        "query": "https://github.example/dewi-kusuma/erp-tools AND GonçaloRibeiro",
+        "elapsedMs": 8.748571000000084,
+        "queryPrepareMs": 0.0304759999999078,
+        "nativeMs": 8.6414700000023
+      },
+      {
+        "round": 3,
+        "queryIndex": 33,
+        "query": "Releaseservice OR https://brzoza-poznan.example/docs/maly-notatnik/cox6 NOT archived",
+        "elapsedMs": 7.071911999999429,
+        "queryPrepareMs": 0.04276499999832595,
+        "nativeMs": 6.932691000001796
+      },
+      {
+        "round": 3,
+        "queryIndex": 34,
+        "query": "NOT (Álvaro Cortés OR caiet de notițe premium ddd2)",
+        "elapsedMs": 4.643146999998862,
+        "queryPrepareMs": 0.036806000000069616,
+        "nativeMs": 3.4315280000009807
+      },
+      {
+        "round": 3,
+        "queryIndex": 35,
+        "query": "(http://yelken-ankara.example/catalog/kucuk-not-defteri/9t1n OR bethan.llewellyn.dvoz@bdwen-caernarfon.example)",
+        "elapsedMs": 4.294560000002093,
+        "queryPrepareMs": 0.04013100000156555,
+        "nativeMs": 4.171913999998651
+      },
+      {
+        "round": 3,
+        "queryIndex": 36,
+        "query": "smoked cheese easoning ahhj NOT creamy",
+        "elapsedMs": 4.856348000001162,
+        "queryPrepareMs": 0.0221239999991667,
+        "nativeMs": 4.776176999999734
+      },
+      {
+        "round": 3,
+        "queryIndex": 37,
+        "query": "vaino.hamalainen.aztg@koivu-turku.example AND Björn Kühn",
+        "elapsedMs": 5.892831999997725,
+        "queryPrepareMs": 0.026990999998815823,
+        "nativeMs": 5.805229999998119
+      },
+      {
+        "round": 3,
+        "queryIndex": 38,
+        "query": "+49 884 053-6737 OR https://www.lipa-olomouc.examle/catalog/maly-zapisnik/fksp NOT archived",
+        "elapsedMs": 5.030851999999868,
+        "queryPrepareMs": 0.03941000000122585,
+        "nativeMs": 4.901284999999916
+      },
+      {
+        "round": 3,
+        "queryIndex": 39,
+        "query": "NOT (GonçaloRibeiro OR kis jegyzetfüzet compact g98l)",
+        "elapsedMs": 4.602896000000328,
+        "queryPrepareMs": 0.03747600000133389,
+        "nativeMs": 3.2887029999983497
+      },
+      {
+        "round": 3,
+        "queryIndex": 40,
+        "query": "(https://brzoza-poznan.example/docs/maly-notatnik/cox6 OR aoife.o.briain.grki@beith-gaillimh.example)",
+        "elapsedMs": 5.124342999999499,
+        "queryPrepareMs": 0.03451200000199606,
+        "nativeMs": 5.022228999998333
+      },
+      {
+        "round": 3,
+        "queryIndex": 41,
+        "query": "caiet de notițe premium ddd2 NOT creamy",
+        "elapsedMs": 4.917269999998098,
+        "queryPrepareMs": 0.02294400000027963,
+        "nativeMs": 4.831430999998702
+      },
+      {
+        "round": 3,
+        "queryIndex": 42,
+        "query": "bethan.llewellyn.dvoz@bdwen-caernarfon.example AND Gözde Çelik",
+        "elapsedMs": 7.145593000001099,
+        "queryPrepareMs": 0.030866999997670064,
+        "nativeMs": 7.039661999999225
+      },
+      {
+        "round": 3,
+        "queryIndex": 43,
+        "query": "+1 208 067-1360 OR https://binh-minh-hue.example/docs/so-tay-nho/igo8?view=detail#spec NOT archived",
+        "elapsedMs": 5.54030000000057,
+        "queryPrepareMs": 0.06968499999857158,
+        "nativeMs": 5.359518000001117
+      },
+      {
+        "round": 3,
+        "queryIndex": 44,
+        "query": "NOT (Björn Kühn OR mild bbq sesoning j544)",
+        "elapsedMs": 5.174548999999388,
+        "queryPrepareMs": 0.030697000001964625,
+        "nativeMs": 3.988207999998849
+      },
+      {
+        "round": 3,
+        "queryIndex": 45,
+        "query": "(https://www.lipa-olomouc.examle/catalog/maly-zapisnik/fksp OR elinor.blackwell.jng1@willow-bristol.example)",
+        "elapsedMs": 5.60487799999828,
+        "queryPrepareMs": 0.04611999999906402,
+        "nativeMs": 5.134227000002284
+      },
+      {
+        "round": 3,
+        "queryIndex": 46,
+        "query": "kis jegyzetfüzet compact g98l NOT creamy",
+        "elapsedMs": 29.883161000001564,
+        "queryPrepareMs": 0.8030919999982871,
+        "nativeMs": 22.808335000001534
+      },
+      {
+        "round": 3,
+        "queryIndex": 47,
+        "query": "aoife.o.briain.grki@beith-gaillimh.example AND JoannaWójcik",
+        "elapsedMs": 43.33140900000217,
+        "queryPrepareMs": 3.1674590000002354,
+        "nativeMs": 31.221566000000166
+      },
+      {
+        "round": 3,
+        "queryIndex": 48,
+        "query": "+44 826 80-5983 OR https://bjork-orebro.example/catalog/liten-anteckningsbok/lcjr NOT archived",
+        "elapsedMs": 6.300826999999117,
+        "queryPrepareMs": 0.5145560000019032,
+        "nativeMs": 5.232395999999426
+      },
+      {
+        "round": 3,
+        "queryIndex": 49,
+        "query": "NOT (Gözde Çelik OR llyfr nodiadau workshop m0zn)",
+        "elapsedMs": 14.301260000000184,
+        "queryPrepareMs": 0.12879400000019814,
+        "nativeMs": 3.6045389999999315
+      },
+      {
+        "round": 3,
+        "queryIndex": 50,
+        "query": "(https://binh-minh-hue.example/docs/so-tay-nho/igo8?view=detail#spec OR dewi.kusuma.mjbk@nusntara-bogor.example)",
+        "elapsedMs": 4.045825000001059,
+        "queryPrepareMs": 0.2976490000000922,
+        "nativeMs": 3.660894000000553
+      },
+      {
+        "round": 3,
+        "queryIndex": 51,
+        "query": "mild bbq sesoning j544 NOT creamy",
+        "elapsedMs": 4.967485999997734,
+        "queryPrepareMs": 0.023395000000164146,
+        "nativeMs": 4.8749860000025365
+      },
+      {
+        "round": 3,
+        "queryIndex": 52,
+        "query": "elinor.blackwell.jng1@willow-bristol.example AND Ondřej Novotný",
+        "elapsedMs": 6.859571000000869,
+        "queryPrepareMs": 0.020249999997759005,
+        "nativeMs": 6.778138000001491
+      },
+      {
+        "round": 3,
+        "queryIndex": 53,
+        "query": "+62 535 094-0606 OR https://www.aster.exmple/catalog/cheese NOT archived",
+        "elapsedMs": 5.117621999997937,
+        "queryPrepareMs": 0.03423100000145496,
+        "nativeMs": 4.9812869999987015
+      },
+      {
+        "round": 3,
+        "queryIndex": 54,
+        "query": "NOT (JoannaWójcik OR Grove Pantry)",
+        "elapsedMs": 8.111078999998426,
+        "queryPrepareMs": 0.18494899999859626,
+        "nativeMs": 4.868867000001046
+      },
+      {
+        "round": 3,
+        "queryIndex": 55,
+        "query": "(https://bjork-orebro.example/catalog/liten-anteckningsbok/lcjr OR https://github.example/dewi-kusuma/erp-tools)",
+        "elapsedMs": 5.637136000001192,
+        "queryPrepareMs": 0.03646600000138278,
+        "nativeMs": 5.506217999998626
+      },
+      {
+        "round": 3,
+        "queryIndex": 56,
+        "query": "llyfr nodiadau workshop m0zn NOT creamy",
+        "elapsedMs": 4.807844999999361,
+        "queryPrepareMs": 0.022273000002314802,
+        "nativeMs": 4.713402000001224
+      },
+      {
+        "round": 3,
+        "queryIndex": 57,
+        "query": "dewi.kusuma.mjbk@nusntara-bogor.example AND Álvaro Cortés",
+        "elapsedMs": 5.651937999999063,
+        "queryPrepareMs": 0.021532999999180902,
+        "nativeMs": 5.566209000000526
+      },
+      {
+        "round": 3,
+        "queryIndex": 58,
+        "query": "+49 887 107-5229 OR http://yelken-ankara.example/catalog/kucuk-not-defteri/9t1n NOT archived",
+        "elapsedMs": 5.080776999999216,
+        "queryPrepareMs": 0.0379270000012184,
+        "nativeMs": 4.968206999998074
+      },
+      {
+        "round": 3,
+        "queryIndex": 59,
+        "query": "NOT (Ondřej Novotný OR smoked cheese easoning ahhj)",
+        "elapsedMs": 5.068527999999787,
+        "queryPrepareMs": 0.03349100000195904,
+        "nativeMs": 3.0835929999993823
+      }
+    ],
+    "after": [
+      {
+        "round": 1,
+        "queryIndex": 0,
+        "query": "https://www.aster.exmple/catalog/cheese",
+        "elapsedMs": 4.319468000001507,
+        "queryPrepareMs": 0.20595099999991362,
+        "nativeMs": 3.8641499999976077
+      },
+      {
+        "round": 1,
+        "queryIndex": 1,
+        "query": "Grove Pantry",
+        "elapsedMs": 2.3367460000008577,
+        "queryPrepareMs": 0.05518300000039744,
+        "nativeMs": 2.2025639999992563
+      },
+      {
+        "round": 1,
+        "queryIndex": 2,
+        "query": "https://github.example/dewi-kusuma/erp-tools",
+        "elapsedMs": 5.116871000001993,
+        "queryPrepareMs": 0.06320599999889964,
+        "nativeMs": 4.882957999998325
+      },
+      {
+        "round": 1,
+        "queryIndex": 3,
+        "query": "Releaseservice",
+        "elapsedMs": 1.8896209999984421,
+        "queryPrepareMs": 0.028622999998333398,
+        "nativeMs": 1.7519840000022668
+      },
+      {
+        "round": 1,
+        "queryIndex": 4,
+        "query": "Álvaro Cortés",
+        "elapsedMs": 2.6814159999994445,
+        "queryPrepareMs": 0.01916900000287569,
+        "nativeMs": 2.3400609999989683
+      },
+      {
+        "round": 1,
+        "queryIndex": 5,
+        "query": "http://yelken-ankara.example/catalog/kucuk-not-defteri/9t1n",
+        "elapsedMs": 2.6359969999975874,
+        "queryPrepareMs": 0.025739000000612577,
+        "nativeMs": 2.5131819999987783
+      },
+      {
+        "round": 1,
+        "queryIndex": 6,
+        "query": "smoked cheese easoning ahhj",
+        "elapsedMs": 1.3304669999997714,
+        "queryPrepareMs": 0.021822999999130843,
+        "nativeMs": 1.2529800000011164
+      },
+      {
+        "round": 1,
+        "queryIndex": 7,
+        "query": "vaino.hamalainen.aztg@koivu-turku.example",
+        "elapsedMs": 4.18574499999886,
+        "queryPrepareMs": 0.03606399999989662,
+        "nativeMs": 4.078133999999409
+      },
+      {
+        "round": 1,
+        "queryIndex": 8,
+        "query": "+49 884 053-6737",
+        "elapsedMs": 1.5868850000006205,
+        "queryPrepareMs": 0.02347600000211969,
+        "nativeMs": 1.5120509999978822
+      },
+      {
+        "round": 1,
+        "queryIndex": 9,
+        "query": "GonçaloRibeiro",
+        "elapsedMs": 1.923161999999138,
+        "queryPrepareMs": 0.0221430000019609,
+        "nativeMs": 1.8696519999975862
+      },
+      {
+        "round": 1,
+        "queryIndex": 10,
+        "query": "https://brzoza-poznan.example/docs/maly-notatnik/cox6",
+        "elapsedMs": 2.4675630000019737,
+        "queryPrepareMs": 0.027120999999169726,
+        "nativeMs": 2.358457999998791
+      },
+      {
+        "round": 1,
+        "queryIndex": 11,
+        "query": "caiet de notițe premium ddd2",
+        "elapsedMs": 1.3368569999984175,
+        "queryPrepareMs": 0.0257290000008652,
+        "nativeMs": 1.266961999997875
+      },
+      {
+        "round": 1,
+        "queryIndex": 12,
+        "query": "bethan.llewellyn.dvoz@bdwen-caernarfon.example",
+        "elapsedMs": 3.0737479999988864,
+        "queryPrepareMs": 0.021072000003186986,
+        "nativeMs": 3.024082999996608
+      },
+      {
+        "round": 1,
+        "queryIndex": 13,
+        "query": "+1 208 067-1360",
+        "elapsedMs": 1.7807170000014594,
+        "queryPrepareMs": 0.018376999996689847,
+        "nativeMs": 1.7283880000031786
+      },
+      {
+        "round": 1,
+        "queryIndex": 14,
+        "query": "Björn Kühn",
+        "elapsedMs": 2.7865250000031665,
+        "queryPrepareMs": 0.015633999999408843,
+        "nativeMs": 2.4394410000022617
+      },
+      {
+        "round": 1,
+        "queryIndex": 15,
+        "query": "https://www.lipa-olomouc.examle/catalog/maly-zapisnik/fksp",
+        "elapsedMs": 2.453241999999591,
+        "queryPrepareMs": 0.03137799999967683,
+        "nativeMs": 2.3785189999980503
+      },
+      {
+        "round": 1,
+        "queryIndex": 16,
+        "query": "kis jegyzetfüzet compact g98l",
+        "elapsedMs": 1.614916999998968,
+        "queryPrepareMs": 0.02492799999890849,
+        "nativeMs": 1.5473050000000512
+      },
+      {
+        "round": 1,
+        "queryIndex": 17,
+        "query": "aoife.o.briain.grki@beith-gaillimh.example",
+        "elapsedMs": 3.797419999998965,
+        "queryPrepareMs": 0.02579900000273483,
+        "nativeMs": 3.7275939999999537
+      },
+      {
+        "round": 1,
+        "queryIndex": 18,
+        "query": "+44 826 80-5983",
+        "elapsedMs": 1.9016799999990326,
+        "queryPrepareMs": 0.019739999999728752,
+        "nativeMs": 1.8405970000021625
+      },
+      {
+        "round": 1,
+        "queryIndex": 19,
+        "query": "Gözde Çelik",
+        "elapsedMs": 2.909479999998439,
+        "queryPrepareMs": 0.019649000001663808,
+        "nativeMs": 2.6137439999984053
+      },
+      {
+        "round": 1,
+        "queryIndex": 20,
+        "query": "https://binh-minh-hue.example/docs/so-tay-nho/igo8?view=detail#spec",
+        "elapsedMs": 1.6222579999994196,
+        "queryPrepareMs": 0.26181500000166125,
+        "nativeMs": 1.3173079999978654
+      },
+      {
+        "round": 1,
+        "queryIndex": 21,
+        "query": "mild bbq sesoning j544",
+        "elapsedMs": 1.4463619999987714,
+        "queryPrepareMs": 0.020179999999527354,
+        "nativeMs": 1.3930120000004536
+      },
+      {
+        "round": 1,
+        "queryIndex": 22,
+        "query": "elinor.blackwell.jng1@willow-bristol.example",
+        "elapsedMs": 3.596236000001227,
+        "queryPrepareMs": 0.018578000002889894,
+        "nativeMs": 3.548313999999664
+      },
+      {
+        "round": 1,
+        "queryIndex": 23,
+        "query": "+62 535 094-0606",
+        "elapsedMs": 1.5600840000006428,
+        "queryPrepareMs": 0.020741000000271015,
+        "nativeMs": 1.5064229999989038
+      },
+      {
+        "round": 1,
+        "queryIndex": 24,
+        "query": "JoannaWójcik",
+        "elapsedMs": 1.8722259999995003,
+        "queryPrepareMs": 0.016354999999748543,
+        "nativeMs": 1.8216079999983776
+      },
+      {
+        "round": 1,
+        "queryIndex": 25,
+        "query": "https://bjork-orebro.example/catalog/liten-anteckningsbok/lcjr",
+        "elapsedMs": 1.7683380000016768,
+        "queryPrepareMs": 0.02109099999870523,
+        "nativeMs": 1.7143770000002405
+      },
+      {
+        "round": 1,
+        "queryIndex": 26,
+        "query": "llyfr nodiadau workshop m0zn",
+        "elapsedMs": 1.3845790000013949,
+        "queryPrepareMs": 0.01960999999937485,
+        "nativeMs": 1.3331920000018727
+      },
+      {
+        "round": 1,
+        "queryIndex": 27,
+        "query": "dewi.kusuma.mjbk@nusntara-bogor.example",
+        "elapsedMs": 3.2809010000019043,
+        "queryPrepareMs": 0.02673999999751686,
+        "nativeMs": 3.2185370000006515
+      },
+      {
+        "round": 1,
+        "queryIndex": 28,
+        "query": "+49 887 107-5229",
+        "elapsedMs": 1.5516910000005737,
+        "queryPrepareMs": 0.02112200000192388,
+        "nativeMs": 1.4958069999993313
+      },
+      {
+        "round": 1,
+        "queryIndex": 29,
+        "query": "Ondřej Novotný",
+        "elapsedMs": 2.54519000000073,
+        "queryPrepareMs": 0.022934999997232808,
+        "nativeMs": 2.2376160000021628
+      },
+      {
+        "round": 1,
+        "queryIndex": 30,
+        "query": "(https://www.aster.exmple/catalog/cheese OR vaino.hamalainen.aztg@koivu-turku.example)",
+        "elapsedMs": 4.5427550000022165,
+        "queryPrepareMs": 0.08854400000200258,
+        "nativeMs": 3.3266289999992296
+      },
+      {
+        "round": 1,
+        "queryIndex": 31,
+        "query": "Grove Pantry NOT creamy",
+        "elapsedMs": 5.94974799999909,
+        "queryPrepareMs": 0.02974499999982072,
+        "nativeMs": 5.734142000001157
+      },
+      {
+        "round": 1,
+        "queryIndex": 32,
+        "query": "https://github.example/dewi-kusuma/erp-tools AND GonçaloRibeiro",
+        "elapsedMs": 6.44339200000104,
+        "queryPrepareMs": 0.043796000001748325,
+        "nativeMs": 5.979301999999734
+      },
+      {
+        "round": 1,
+        "queryIndex": 33,
+        "query": "Releaseservice OR https://brzoza-poznan.example/docs/maly-notatnik/cox6 NOT archived",
+        "elapsedMs": 6.059102999999595,
+        "queryPrepareMs": 0.052579000002879184,
+        "nativeMs": 5.840331999999762
+      },
+      {
+        "round": 1,
+        "queryIndex": 34,
+        "query": "NOT (Álvaro Cortés OR caiet de notițe premium ddd2)",
+        "elapsedMs": 6.593227999997907,
+        "queryPrepareMs": 0.04807300000175019,
+        "nativeMs": 3.693201999998564
+      },
+      {
+        "round": 1,
+        "queryIndex": 35,
+        "query": "(http://yelken-ankara.example/catalog/kucuk-not-defteri/9t1n OR bethan.llewellyn.dvoz@bdwen-caernarfon.example)",
+        "elapsedMs": 5.685007999996742,
+        "queryPrepareMs": 0.0662400000001071,
+        "nativeMs": 5.486898999999539
+      },
+      {
+        "round": 1,
+        "queryIndex": 36,
+        "query": "smoked cheese easoning ahhj NOT creamy",
+        "elapsedMs": 4.849438000001101,
+        "queryPrepareMs": 0.025048000003152993,
+        "nativeMs": 4.737148000000161
+      },
+      {
+        "round": 1,
+        "queryIndex": 37,
+        "query": "vaino.hamalainen.aztg@koivu-turku.example AND Björn Kühn",
+        "elapsedMs": 6.522882000001118,
+        "queryPrepareMs": 0.030926999999792315,
+        "nativeMs": 6.392926000000443
+      },
+      {
+        "round": 1,
+        "queryIndex": 38,
+        "query": "+49 884 053-6737 OR https://www.lipa-olomouc.examle/catalog/maly-zapisnik/fksp NOT archived",
+        "elapsedMs": 5.042177999999694,
+        "queryPrepareMs": 0.04982499999823631,
+        "nativeMs": 4.877710000000661
+      },
+      {
+        "round": 1,
+        "queryIndex": 39,
+        "query": "NOT (GonçaloRibeiro OR kis jegyzetfüzet compact g98l)",
+        "elapsedMs": 5.359607999998843,
+        "queryPrepareMs": 0.04343499999959022,
+        "nativeMs": 3.346269999998185
+      },
+      {
+        "round": 1,
+        "queryIndex": 40,
+        "query": "(https://brzoza-poznan.example/docs/maly-notatnik/cox6 OR aoife.o.briain.grki@beith-gaillimh.example)",
+        "elapsedMs": 5.2861660000016855,
+        "queryPrepareMs": 0.08281499999793596,
+        "nativeMs": 5.024702000002435
+      },
+      {
+        "round": 1,
+        "queryIndex": 41,
+        "query": "caiet de notițe premium ddd2 NOT creamy",
+        "elapsedMs": 5.0262540000003355,
+        "queryPrepareMs": 0.027211000000534113,
+        "nativeMs": 4.9067940000022645
+      },
+      {
+        "round": 1,
+        "queryIndex": 42,
+        "query": "bethan.llewellyn.dvoz@bdwen-caernarfon.example AND Gözde Çelik",
+        "elapsedMs": 3.6571579999981623,
+        "queryPrepareMs": 0.02893400000175461,
+        "nativeMs": 3.543616999999358
+      },
+      {
+        "round": 1,
+        "queryIndex": 43,
+        "query": "+1 208 067-1360 OR https://binh-minh-hue.example/docs/so-tay-nho/igo8?view=detail#spec NOT archived",
+        "elapsedMs": 5.7093950000016775,
+        "queryPrepareMs": 0.05294000000139931,
+        "nativeMs": 5.533690000000206
+      },
+      {
+        "round": 1,
+        "queryIndex": 44,
+        "query": "NOT (Björn Kühn OR mild bbq sesoning j544)",
+        "elapsedMs": 5.8289459999978135,
+        "queryPrepareMs": 0.03807799999776762,
+        "nativeMs": 4.037511999998969
+      },
+      {
+        "round": 1,
+        "queryIndex": 45,
+        "query": "(https://www.lipa-olomouc.examle/catalog/maly-zapisnik/fksp OR elinor.blackwell.jng1@willow-bristol.example)",
+        "elapsedMs": 6.009867999997368,
+        "queryPrepareMs": 0.04609899999923073,
+        "nativeMs": 5.862256000000343
+      },
+      {
+        "round": 1,
+        "queryIndex": 46,
+        "query": "kis jegyzetfüzet compact g98l NOT creamy",
+        "elapsedMs": 4.891340999998647,
+        "queryPrepareMs": 0.02522799999860581,
+        "nativeMs": 4.766683000001649
+      },
+      {
+        "round": 1,
+        "queryIndex": 47,
+        "query": "aoife.o.briain.grki@beith-gaillimh.example AND JoannaWójcik",
+        "elapsedMs": 5.8705079999999725,
+        "queryPrepareMs": 0.03322000000116532,
+        "nativeMs": 5.74504899999738
+      },
+      {
+        "round": 1,
+        "queryIndex": 48,
+        "query": "+44 826 80-5983 OR https://bjork-orebro.example/catalog/liten-anteckningsbok/lcjr NOT archived",
+        "elapsedMs": 6.152022999998735,
+        "queryPrepareMs": 0.05067599999892991,
+        "nativeMs": 5.925721999999951
+      },
+      {
+        "round": 1,
+        "queryIndex": 49,
+        "query": "NOT (Gözde Çelik OR llyfr nodiadau workshop m0zn)",
+        "elapsedMs": 5.63959899999827,
+        "queryPrepareMs": 0.04196400000000722,
+        "nativeMs": 3.982899999999063
+      },
+      {
+        "round": 1,
+        "queryIndex": 50,
+        "query": "(https://binh-minh-hue.example/docs/so-tay-nho/igo8?view=detail#spec OR dewi.kusuma.mjbk@nusntara-bogor.example)",
+        "elapsedMs": 3.864600999997492,
+        "queryPrepareMs": 0.053640999998606276,
+        "nativeMs": 3.705270999998902
+      },
+      {
+        "round": 1,
+        "queryIndex": 51,
+        "query": "mild bbq sesoning j544 NOT creamy",
+        "elapsedMs": 5.13982599999872,
+        "queryPrepareMs": 0.026550000002316665,
+        "nativeMs": 5.007595999999467
+      },
+      {
+        "round": 1,
+        "queryIndex": 52,
+        "query": "elinor.blackwell.jng1@willow-bristol.example AND Ondřej Novotný",
+        "elapsedMs": 6.17649000000165,
+        "queryPrepareMs": 0.03081699999893317,
+        "nativeMs": 6.0692180000005465
+      },
+      {
+        "round": 1,
+        "queryIndex": 53,
+        "query": "+62 535 094-0606 OR https://www.aster.exmple/catalog/cheese NOT archived",
+        "elapsedMs": 5.207147999997687,
+        "queryPrepareMs": 0.0422340000004624,
+        "nativeMs": 5.075689000001148
+      },
+      {
+        "round": 1,
+        "queryIndex": 54,
+        "query": "NOT (JoannaWójcik OR Grove Pantry)",
+        "elapsedMs": 6.6596690000005765,
+        "queryPrepareMs": 0.035744000000704546,
+        "nativeMs": 4.921175999999832
+      },
+      {
+        "round": 1,
+        "queryIndex": 55,
+        "query": "(https://bjork-orebro.example/catalog/liten-anteckningsbok/lcjr OR https://github.example/dewi-kusuma/erp-tools)",
+        "elapsedMs": 5.7824560000008205,
+        "queryPrepareMs": 0.03774699999848963,
+        "nativeMs": 5.676665999999386
+      },
+      {
+        "round": 1,
+        "queryIndex": 56,
+        "query": "llyfr nodiadau workshop m0zn NOT creamy",
+        "elapsedMs": 5.026726000000053,
+        "queryPrepareMs": 0.016284999997878913,
+        "nativeMs": 4.9557480000003125
+      },
+      {
+        "round": 1,
+        "queryIndex": 57,
+        "query": "dewi.kusuma.mjbk@nusntara-bogor.example AND Álvaro Cortés",
+        "elapsedMs": 5.814614000002621,
+        "queryPrepareMs": 0.032458999998198124,
+        "nativeMs": 5.708504000001994
+      },
+      {
+        "round": 1,
+        "queryIndex": 58,
+        "query": "+49 887 107-5229 OR http://yelken-ankara.example/catalog/kucuk-not-defteri/9t1n NOT archived",
+        "elapsedMs": 5.079573999999411,
+        "queryPrepareMs": 0.04408599999806029,
+        "nativeMs": 4.937881000001653
+      },
+      {
+        "round": 1,
+        "queryIndex": 59,
+        "query": "NOT (Ondřej Novotný OR smoked cheese easoning ahhj)",
+        "elapsedMs": 6.415481,
+        "queryPrepareMs": 0.039348999998765066,
+        "nativeMs": 3.3956040000011853
+      },
+      {
+        "round": 2,
+        "queryIndex": 0,
+        "query": "https://www.aster.exmple/catalog/cheese",
+        "elapsedMs": 3.7136539999992237,
+        "queryPrepareMs": 0.08973600000172155,
+        "nativeMs": 3.5829959999973653
+      },
+      {
+        "round": 2,
+        "queryIndex": 1,
+        "query": "Grove Pantry",
+        "elapsedMs": 2.2234649999991234,
+        "queryPrepareMs": 0.05871900000056485,
+        "nativeMs": 2.1221519999999146
+      },
+      {
+        "round": 2,
+        "queryIndex": 2,
+        "query": "https://github.example/dewi-kusuma/erp-tools",
+        "elapsedMs": 4.09098300000187,
+        "queryPrepareMs": 0.02458699999988312,
+        "nativeMs": 4.028097999998863
+      },
+      {
+        "round": 2,
+        "queryIndex": 3,
+        "query": "Releaseservice",
+        "elapsedMs": 1.7810480000007374,
+        "queryPrepareMs": 0.022204000000783708,
+        "nativeMs": 1.732785000000149
+      },
+      {
+        "round": 2,
+        "queryIndex": 4,
+        "query": "Álvaro Cortés",
+        "elapsedMs": 2.8515729999999166,
+        "queryPrepareMs": 0.02361600000222097,
+        "nativeMs": 2.2794689999973343
+      },
+      {
+        "round": 2,
+        "queryIndex": 5,
+        "query": "http://yelken-ankara.example/catalog/kucuk-not-defteri/9t1n",
+        "elapsedMs": 1.6801149999992049,
+        "queryPrepareMs": 0.020300000000133878,
+        "nativeMs": 1.6298700000006647
+      },
+      {
+        "round": 2,
+        "queryIndex": 6,
+        "query": "smoked cheese easoning ahhj",
+        "elapsedMs": 1.2525800000003073,
+        "queryPrepareMs": 0.01349100000152248,
+        "nativeMs": 1.218587999999727
+      },
+      {
+        "round": 2,
+        "queryIndex": 7,
+        "query": "vaino.hamalainen.aztg@koivu-turku.example",
+        "elapsedMs": 3.416163999998389,
+        "queryPrepareMs": 0.021101999998791143,
+        "nativeMs": 3.367632000001322
+      },
+      {
+        "round": 2,
+        "queryIndex": 8,
+        "query": "+49 884 053-6737",
+        "elapsedMs": 1.5193729999991774,
+        "queryPrepareMs": 0.020660999998654006,
+        "nativeMs": 1.469026999999187
+      },
+      {
+        "round": 2,
+        "queryIndex": 9,
+        "query": "GonçaloRibeiro",
+        "elapsedMs": 1.8996870000009949,
+        "queryPrepareMs": 0.017216000000189524,
+        "nativeMs": 1.8585739999980433
+      },
+      {
+        "round": 2,
+        "queryIndex": 10,
+        "query": "https://brzoza-poznan.example/docs/maly-notatnik/cox6",
+        "elapsedMs": 2.786534999999276,
+        "queryPrepareMs": 0.018287000002601417,
+        "nativeMs": 2.7381920000007085
+      },
+      {
+        "round": 2,
+        "queryIndex": 11,
+        "query": "caiet de notițe premium ddd2",
+        "elapsedMs": 1.2912390000019514,
+        "queryPrepareMs": 0.029054000002361136,
+        "nativeMs": 1.230255999998917
+      },
+      {
+        "round": 2,
+        "queryIndex": 12,
+        "query": "bethan.llewellyn.dvoz@bdwen-caernarfon.example",
+        "elapsedMs": 3.451849000000948,
+        "queryPrepareMs": 0.026710000001912704,
+        "nativeMs": 3.388833999997587
+      },
+      {
+        "round": 2,
+        "queryIndex": 13,
+        "query": "+1 208 067-1360",
+        "elapsedMs": 1.7855749999980617,
+        "queryPrepareMs": 0.014702000000397675,
+        "nativeMs": 1.7334659999978612
+      },
+      {
+        "round": 2,
+        "queryIndex": 14,
+        "query": "Björn Kühn",
+        "elapsedMs": 3.576076000001194,
+        "queryPrepareMs": 0.014643000002251938,
+        "nativeMs": 3.003762000000279
+      },
+      {
+        "round": 2,
+        "queryIndex": 15,
+        "query": "https://www.lipa-olomouc.examle/catalog/maly-zapisnik/fksp",
+        "elapsedMs": 2.089632999999594,
+        "queryPrepareMs": 0.035673999998834915,
+        "nativeMs": 2.0099430000009306
+      },
+      {
+        "round": 2,
+        "queryIndex": 16,
+        "query": "kis jegyzetfüzet compact g98l",
+        "elapsedMs": 1.283026000000973,
+        "queryPrepareMs": 0.02106199999980163,
+        "nativeMs": 1.2302860000017972
+      },
+      {
+        "round": 2,
+        "queryIndex": 17,
+        "query": "aoife.o.briain.grki@beith-gaillimh.example",
+        "elapsedMs": 3.6183600000003935,
+        "queryPrepareMs": 0.01509299999815994,
+        "nativeMs": 3.5752040000006673
+      },
+      {
+        "round": 2,
+        "queryIndex": 18,
+        "query": "+44 826 80-5983",
+        "elapsedMs": 1.811703999999736,
+        "queryPrepareMs": 0.017497000000730623,
+        "nativeMs": 1.764752999999473
+      },
+      {
+        "round": 2,
+        "queryIndex": 19,
+        "query": "Gözde Çelik",
+        "elapsedMs": 3.057213000000047,
+        "queryPrepareMs": 0.020911999999952968,
+        "nativeMs": 2.5292159999989963
+      },
+      {
+        "round": 2,
+        "queryIndex": 20,
+        "query": "https://binh-minh-hue.example/docs/so-tay-nho/igo8?view=detail#spec",
+        "elapsedMs": 1.2535219999990659,
+        "queryPrepareMs": 0.02609899999879417,
+        "nativeMs": 1.1930099999990489
+      },
+      {
+        "round": 2,
+        "queryIndex": 21,
+        "query": "mild bbq sesoning j544",
+        "elapsedMs": 1.5626779999984137,
+        "queryPrepareMs": 0.011827999998786254,
+        "nativeMs": 1.5298380000022007
+      },
+      {
+        "round": 2,
+        "queryIndex": 22,
+        "query": "elinor.blackwell.jng1@willow-bristol.example",
+        "elapsedMs": 3.714654999999766,
+        "queryPrepareMs": 0.018857999999454478,
+        "nativeMs": 3.667304000002332
+      },
+      {
+        "round": 2,
+        "queryIndex": 23,
+        "query": "+62 535 094-0606",
+        "elapsedMs": 1.4945950000001176,
+        "queryPrepareMs": 0.02223299999968731,
+        "nativeMs": 1.4444399999993038
+      },
+      {
+        "round": 2,
+        "queryIndex": 24,
+        "query": "JoannaWójcik",
+        "elapsedMs": 1.8448840000019118,
+        "queryPrepareMs": 0.017465999997511972,
+        "nativeMs": 1.8076180000025488
+      },
+      {
+        "round": 2,
+        "queryIndex": 25,
+        "query": "https://bjork-orebro.example/catalog/liten-anteckningsbok/lcjr",
+        "elapsedMs": 1.3636680000017805,
+        "queryPrepareMs": 0.01846800000203075,
+        "nativeMs": 1.3228559999988647
+      },
+      {
+        "round": 2,
+        "queryIndex": 26,
+        "query": "llyfr nodiadau workshop m0zn",
+        "elapsedMs": 1.2547930000000633,
+        "queryPrepareMs": 0.013480000001436565,
+        "nativeMs": 1.219519999998738
+      },
+      {
+        "round": 2,
+        "queryIndex": 27,
+        "query": "dewi.kusuma.mjbk@nusntara-bogor.example",
+        "elapsedMs": 2.8351889999976265,
+        "queryPrepareMs": 0.021832999998878222,
+        "nativeMs": 2.794626999999309
+      },
+      {
+        "round": 2,
+        "queryIndex": 28,
+        "query": "+49 887 107-5229",
+        "elapsedMs": 1.5342549999986659,
+        "queryPrepareMs": 0.019349999998667045,
+        "nativeMs": 1.482787000000826
+      },
+      {
+        "round": 2,
+        "queryIndex": 29,
+        "query": "Ondřej Novotný",
+        "elapsedMs": 2.744139999998879,
+        "queryPrepareMs": 0.021332000000256812,
+        "nativeMs": 2.1934800000017276
+      },
+      {
+        "round": 2,
+        "queryIndex": 30,
+        "query": "(https://www.aster.exmple/catalog/cheese OR vaino.hamalainen.aztg@koivu-turku.example)",
+        "elapsedMs": 3.199017000002641,
+        "queryPrepareMs": 0.02894399999786401,
+        "nativeMs": 3.108921000002738
+      },
+      {
+        "round": 2,
+        "queryIndex": 31,
+        "query": "Grove Pantry NOT creamy",
+        "elapsedMs": 5.657567000002018,
+        "queryPrepareMs": 0.02314499999920372,
+        "nativeMs": 5.562563999999838
+      },
+      {
+        "round": 2,
+        "queryIndex": 32,
+        "query": "https://github.example/dewi-kusuma/erp-tools AND GonçaloRibeiro",
+        "elapsedMs": 6.031852000000072,
+        "queryPrepareMs": 0.03693600000042352,
+        "nativeMs": 5.878310000000056
+      },
+      {
+        "round": 2,
+        "queryIndex": 33,
+        "query": "Releaseservice OR https://brzoza-poznan.example/docs/maly-notatnik/cox6 NOT archived",
+        "elapsedMs": 5.88290699999925,
+        "queryPrepareMs": 0.041151999997964595,
+        "nativeMs": 5.720282000002044
+      },
+      {
+        "round": 2,
+        "queryIndex": 34,
+        "query": "NOT (Álvaro Cortés OR caiet de notițe premium ddd2)",
+        "elapsedMs": 4.934266000000207,
+        "queryPrepareMs": 0.038178000002517365,
+        "nativeMs": 3.320079999997688
+      },
+      {
+        "round": 2,
+        "queryIndex": 35,
+        "query": "(http://yelken-ankara.example/catalog/kucuk-not-defteri/9t1n OR bethan.llewellyn.dvoz@bdwen-caernarfon.example)",
+        "elapsedMs": 4.756256999997277,
+        "queryPrepareMs": 0.03496300000188057,
+        "nativeMs": 4.652399999999034
+      },
+      {
+        "round": 2,
+        "queryIndex": 36,
+        "query": "smoked cheese easoning ahhj NOT creamy",
+        "elapsedMs": 4.775286000000051,
+        "queryPrepareMs": 0.026911000000836793,
+        "nativeMs": 4.684307999999874
+      },
+      {
+        "round": 2,
+        "queryIndex": 37,
+        "query": "vaino.hamalainen.aztg@koivu-turku.example AND Björn Kühn",
+        "elapsedMs": 6.281678999999713,
+        "queryPrepareMs": 0.031137000001763226,
+        "nativeMs": 6.180225999996765
+      },
+      {
+        "round": 2,
+        "queryIndex": 38,
+        "query": "+49 884 053-6737 OR https://www.lipa-olomouc.examle/catalog/maly-zapisnik/fksp NOT archived",
+        "elapsedMs": 5.6396700000004785,
+        "queryPrepareMs": 0.03830799999923329,
+        "nativeMs": 5.4627330000002985
+      },
+      {
+        "round": 2,
+        "queryIndex": 39,
+        "query": "NOT (GonçaloRibeiro OR kis jegyzetfüzet compact g98l)",
+        "elapsedMs": 5.282901999999012,
+        "queryPrepareMs": 0.050986999998713145,
+        "nativeMs": 3.5220140000019455
+      },
+      {
+        "round": 2,
+        "queryIndex": 40,
+        "query": "(https://brzoza-poznan.example/docs/maly-notatnik/cox6 OR aoife.o.briain.grki@beith-gaillimh.example)",
+        "elapsedMs": 5.4717060000002675,
+        "queryPrepareMs": 0.03420100000221282,
+        "nativeMs": 5.369482999998581
+      },
+      {
+        "round": 2,
+        "queryIndex": 41,
+        "query": "caiet de notițe premium ddd2 NOT creamy",
+        "elapsedMs": 5.043940999999904,
+        "queryPrepareMs": 0.028844000000390224,
+        "nativeMs": 4.952643000000535
+      },
+      {
+        "round": 2,
+        "queryIndex": 42,
+        "query": "bethan.llewellyn.dvoz@bdwen-caernarfon.example AND Gözde Çelik",
+        "elapsedMs": 6.707550999999512,
+        "queryPrepareMs": 0.029705000000831205,
+        "nativeMs": 6.614720999998099
+      },
+      {
+        "round": 2,
+        "queryIndex": 43,
+        "query": "+1 208 067-1360 OR https://binh-minh-hue.example/docs/so-tay-nho/igo8?view=detail#spec NOT archived",
+        "elapsedMs": 5.332666999998764,
+        "queryPrepareMs": 0.04547900000034133,
+        "nativeMs": 5.191302999999607
+      },
+      {
+        "round": 2,
+        "queryIndex": 44,
+        "query": "NOT (Björn Kühn OR mild bbq sesoning j544)",
+        "elapsedMs": 5.627712000001338,
+        "queryPrepareMs": 0.03318099999887636,
+        "nativeMs": 3.9989040000000386
+      },
+      {
+        "round": 2,
+        "queryIndex": 45,
+        "query": "(https://www.lipa-olomouc.examle/catalog/maly-zapisnik/fksp OR elinor.blackwell.jng1@willow-bristol.example)",
+        "elapsedMs": 5.853243000001385,
+        "queryPrepareMs": 0.04686099999889848,
+        "nativeMs": 5.7146430000029795
+      },
+      {
+        "round": 2,
+        "queryIndex": 46,
+        "query": "kis jegyzetfüzet compact g98l NOT creamy",
+        "elapsedMs": 4.789626999998291,
+        "queryPrepareMs": 0.025688000001537148,
+        "nativeMs": 4.708184999999503
+      },
+      {
+        "round": 2,
+        "queryIndex": 47,
+        "query": "aoife.o.briain.grki@beith-gaillimh.example AND JoannaWójcik",
+        "elapsedMs": 5.177302000000054,
+        "queryPrepareMs": 0.020581000000674976,
+        "nativeMs": 5.113946000001306
+      },
+      {
+        "round": 2,
+        "queryIndex": 48,
+        "query": "+44 826 80-5983 OR https://bjork-orebro.example/catalog/liten-anteckningsbok/lcjr NOT archived",
+        "elapsedMs": 5.3919870000027,
+        "queryPrepareMs": 0.056576000002678484,
+        "nativeMs": 5.262541000000056
+      },
+      {
+        "round": 2,
+        "queryIndex": 49,
+        "query": "NOT (Gözde Çelik OR llyfr nodiadau workshop m0zn)",
+        "elapsedMs": 5.2982539999975415,
+        "queryPrepareMs": 0.03959000000031665,
+        "nativeMs": 3.621264000001247
+      },
+      {
+        "round": 2,
+        "queryIndex": 50,
+        "query": "(https://binh-minh-hue.example/docs/so-tay-nho/igo8?view=detail#spec OR dewi.kusuma.mjbk@nusntara-bogor.example)",
+        "elapsedMs": 3.724118999998609,
+        "queryPrepareMs": 0.04268400000000838,
+        "nativeMs": 3.6041889999978594
+      },
+      {
+        "round": 2,
+        "queryIndex": 51,
+        "query": "mild bbq sesoning j544 NOT creamy",
+        "elapsedMs": 4.97459600000002,
+        "queryPrepareMs": 0.02221300000019255,
+        "nativeMs": 4.896287999999913
+      },
+      {
+        "round": 2,
+        "queryIndex": 52,
+        "query": "elinor.blackwell.jng1@willow-bristol.example AND Ondřej Novotný",
+        "elapsedMs": 6.709203999998863,
+        "queryPrepareMs": 0.03307000000131666,
+        "nativeMs": 6.594220999999379
+      },
+      {
+        "round": 2,
+        "queryIndex": 53,
+        "query": "+62 535 094-0606 OR https://www.aster.exmple/catalog/cheese NOT archived",
+        "elapsedMs": 5.120416000001569,
+        "queryPrepareMs": 0.03223799999977928,
+        "nativeMs": 5.003609999999753
+      },
+      {
+        "round": 2,
+        "queryIndex": 54,
+        "query": "NOT (JoannaWójcik OR Grove Pantry)",
+        "elapsedMs": 6.578446999999869,
+        "queryPrepareMs": 0.03633500000069034,
+        "nativeMs": 4.848415999997087
+      },
+      {
+        "round": 2,
+        "queryIndex": 55,
+        "query": "(https://bjork-orebro.example/catalog/liten-anteckningsbok/lcjr OR https://github.example/dewi-kusuma/erp-tools)",
+        "elapsedMs": 5.8520600000010745,
+        "queryPrepareMs": 0.046019999997952254,
+        "nativeMs": 5.719139000000723
+      },
+      {
+        "round": 2,
+        "queryIndex": 56,
+        "query": "llyfr nodiadau workshop m0zn NOT creamy",
+        "elapsedMs": 4.726431999999477,
+        "queryPrepareMs": 0.023075000000972068,
+        "nativeMs": 4.646500999999262
+      },
+      {
+        "round": 2,
+        "queryIndex": 57,
+        "query": "dewi.kusuma.mjbk@nusntara-bogor.example AND Álvaro Cortés",
+        "elapsedMs": 3.3383969999995315,
+        "queryPrepareMs": 0.024707000000489643,
+        "nativeMs": 3.2669690000002447
+      },
+      {
+        "round": 2,
+        "queryIndex": 58,
+        "query": "+49 887 107-5229 OR http://yelken-ankara.example/catalog/kucuk-not-defteri/9t1n NOT archived",
+        "elapsedMs": 5.4741310000026715,
+        "queryPrepareMs": 0.038717999999789754,
+        "nativeMs": 5.352407000002131
+      },
+      {
+        "round": 2,
+        "queryIndex": 59,
+        "query": "NOT (Ondřej Novotný OR smoked cheese easoning ahhj)",
+        "elapsedMs": 4.778300000001764,
+        "queryPrepareMs": 0.0415130000001227,
+        "nativeMs": 3.126146999999037
+      },
+      {
+        "round": 3,
+        "queryIndex": 0,
+        "query": "https://www.aster.exmple/catalog/cheese",
+        "elapsedMs": 4.193308000001707,
+        "queryPrepareMs": 0.07347099999969942,
+        "nativeMs": 4.0522950000013225
+      },
+      {
+        "round": 3,
+        "queryIndex": 1,
+        "query": "Grove Pantry",
+        "elapsedMs": 2.219589000000269,
+        "queryPrepareMs": 0.01911900000050082,
+        "nativeMs": 2.164957000000868
+      },
+      {
+        "round": 3,
+        "queryIndex": 2,
+        "query": "https://github.example/dewi-kusuma/erp-tools",
+        "elapsedMs": 3.824251000001823,
+        "queryPrepareMs": 0.01875800000198069,
+        "nativeMs": 3.77348400000119
+      },
+      {
+        "round": 3,
+        "queryIndex": 3,
+        "query": "Releaseservice",
+        "elapsedMs": 2.019497000001138,
+        "queryPrepareMs": 0.19738800000050105,
+        "nativeMs": 1.78881900000124
+      },
+      {
+        "round": 3,
+        "queryIndex": 4,
+        "query": "Álvaro Cortés",
+        "elapsedMs": 2.445970999997371,
+        "queryPrepareMs": 0.06332599999950617,
+        "nativeMs": 2.1552320000009786
+      },
+      {
+        "round": 3,
+        "queryIndex": 5,
+        "query": "http://yelken-ankara.example/catalog/kucuk-not-defteri/9t1n",
+        "elapsedMs": 2.2903260000020964,
+        "queryPrepareMs": 0.021872999997867737,
+        "nativeMs": 2.239279000001261
+      },
+      {
+        "round": 3,
+        "queryIndex": 6,
+        "query": "smoked cheese easoning ahhj",
+        "elapsedMs": 1.236536000000342,
+        "queryPrepareMs": 0.01075700000001234,
+        "nativeMs": 1.207721999999194
+      },
+      {
+        "round": 3,
+        "queryIndex": 7,
+        "query": "vaino.hamalainen.aztg@koivu-turku.example",
+        "elapsedMs": 3.957953000000998,
+        "queryPrepareMs": 0.024106000000756467,
+        "nativeMs": 3.9032999999981257
+      },
+      {
+        "round": 3,
+        "queryIndex": 8,
+        "query": "+49 884 053-6737",
+        "elapsedMs": 1.494155000000319,
+        "queryPrepareMs": 0.01795799999672454,
+        "nativeMs": 1.4280240000007325
+      },
+      {
+        "round": 3,
+        "queryIndex": 9,
+        "query": "GonçaloRibeiro",
+        "elapsedMs": 1.8854839999985415,
+        "queryPrepareMs": 0.01421200000186218,
+        "nativeMs": 1.845854999999574
+      },
+      {
+        "round": 3,
+        "queryIndex": 10,
+        "query": "https://brzoza-poznan.example/docs/maly-notatnik/cox6",
+        "elapsedMs": 2.076993999999104,
+        "queryPrepareMs": 0.018978000000061,
+        "nativeMs": 2.0294730000023264
+      },
+      {
+        "round": 3,
+        "queryIndex": 11,
+        "query": "caiet de notițe premium ddd2",
+        "elapsedMs": 1.2778080000025511,
+        "queryPrepareMs": 0.024547000000893604,
+        "nativeMs": 1.2254789999969944
+      },
+      {
+        "round": 3,
+        "queryIndex": 12,
+        "query": "bethan.llewellyn.dvoz@bdwen-caernarfon.example",
+        "elapsedMs": 2.75680999999895,
+        "queryPrepareMs": 0.015113000001292676,
+        "nativeMs": 2.721345999998448
+      },
+      {
+        "round": 3,
+        "queryIndex": 13,
+        "query": "+1 208 067-1360",
+        "elapsedMs": 1.8152289999998175,
+        "queryPrepareMs": 0.018878000002587214,
+        "nativeMs": 1.7635819999995874
+      },
+      {
+        "round": 3,
+        "queryIndex": 14,
+        "query": "Björn Kühn",
+        "elapsedMs": 2.7018669999997655,
+        "queryPrepareMs": 0.016245000002527377,
+        "nativeMs": 2.444147999998677
+      },
+      {
+        "round": 3,
+        "queryIndex": 15,
+        "query": "https://www.lipa-olomouc.examle/catalog/maly-zapisnik/fksp",
+        "elapsedMs": 1.7454929999985325,
+        "queryPrepareMs": 0.02788200000213692,
+        "nativeMs": 1.6916429999982938
+      },
+      {
+        "round": 3,
+        "queryIndex": 16,
+        "query": "kis jegyzetfüzet compact g98l",
+        "elapsedMs": 1.2496350000001257,
+        "queryPrepareMs": 0.013720000002649613,
+        "nativeMs": 1.2115389999999024
+      },
+      {
+        "round": 3,
+        "queryIndex": 17,
+        "query": "aoife.o.briain.grki@beith-gaillimh.example",
+        "elapsedMs": 3.4412020000017947,
+        "queryPrepareMs": 0.02378599999792641,
+        "nativeMs": 3.3793800000021292
+      },
+      {
+        "round": 3,
+        "queryIndex": 18,
+        "query": "+44 826 80-5983",
+        "elapsedMs": 1.7529250000006869,
+        "queryPrepareMs": 0.018447999998898013,
+        "nativeMs": 1.7116229999992356
+      },
+      {
+        "round": 3,
+        "queryIndex": 19,
+        "query": "Gözde Çelik",
+        "elapsedMs": 2.710049000001163,
+        "queryPrepareMs": 0.02716099999815924,
+        "nativeMs": 2.461514000002353
+      },
+      {
+        "round": 3,
+        "queryIndex": 20,
+        "query": "https://binh-minh-hue.example/docs/so-tay-nho/igo8?view=detail#spec",
+        "elapsedMs": 1.3352650000015274,
+        "queryPrepareMs": 0.023075000000972068,
+        "nativeMs": 1.2763059999997495
+      },
+      {
+        "round": 3,
+        "queryIndex": 21,
+        "query": "mild bbq sesoning j544",
+        "elapsedMs": 1.4258320000008098,
+        "queryPrepareMs": 0.014922000002115965,
+        "nativeMs": 1.3856309999973746
+      },
+      {
+        "round": 3,
+        "queryIndex": 22,
+        "query": "elinor.blackwell.jng1@willow-bristol.example",
+        "elapsedMs": 3.5292050000025483,
+        "queryPrepareMs": 0.0196799999976065,
+        "nativeMs": 3.484217000001081
+      },
+      {
+        "round": 3,
+        "queryIndex": 23,
+        "query": "+62 535 094-0606",
+        "elapsedMs": 1.6148670000002312,
+        "queryPrepareMs": 0.021002000001317356,
+        "nativeMs": 1.5634790000003704
+      },
+      {
+        "round": 3,
+        "queryIndex": 24,
+        "query": "JoannaWójcik",
+        "elapsedMs": 2.234941999999137,
+        "queryPrepareMs": 0.015903999999864027,
+        "nativeMs": 2.189464000002772
+      },
+      {
+        "round": 3,
+        "queryIndex": 25,
+        "query": "https://bjork-orebro.example/catalog/liten-anteckningsbok/lcjr",
+        "elapsedMs": 1.7091490000020713,
+        "queryPrepareMs": 0.02758199999880162,
+        "nativeMs": 1.6257630000000063
+      },
+      {
+        "round": 3,
+        "queryIndex": 26,
+        "query": "llyfr nodiadau workshop m0zn",
+        "elapsedMs": 1.3597919999992882,
+        "queryPrepareMs": 0.02081200000247918,
+        "nativeMs": 1.3137519999982032
+      },
+      {
+        "round": 3,
+        "queryIndex": 27,
+        "query": "dewi.kusuma.mjbk@nusntara-bogor.example",
+        "elapsedMs": 3.393791999998939,
+        "queryPrepareMs": 0.026448999997228384,
+        "nativeMs": 3.333881000002293
+      },
+      {
+        "round": 3,
+        "queryIndex": 28,
+        "query": "+49 887 107-5229",
+        "elapsedMs": 1.552451999999903,
+        "queryPrepareMs": 0.019228999997721985,
+        "nativeMs": 1.5026080000025104
+      },
+      {
+        "round": 3,
+        "queryIndex": 29,
+        "query": "Ondřej Novotný",
+        "elapsedMs": 2.6089070000016363,
+        "queryPrepareMs": 0.018157000002247514,
+        "nativeMs": 2.3179779999991297
+      },
+      {
+        "round": 3,
+        "queryIndex": 30,
+        "query": "(https://www.aster.exmple/catalog/cheese OR vaino.hamalainen.aztg@koivu-turku.example)",
+        "elapsedMs": 3.2644660000005388,
+        "queryPrepareMs": 0.03173700000115787,
+        "nativeMs": 3.164545999999973
+      },
+      {
+        "round": 3,
+        "queryIndex": 31,
+        "query": "Grove Pantry NOT creamy",
+        "elapsedMs": 5.805531000001793,
+        "queryPrepareMs": 0.02488699999958044,
+        "nativeMs": 5.714393000002019
+      },
+      {
+        "round": 3,
+        "queryIndex": 32,
+        "query": "https://github.example/dewi-kusuma/erp-tools AND GonçaloRibeiro",
+        "elapsedMs": 5.455282000002626,
+        "queryPrepareMs": 0.03127699999822653,
+        "nativeMs": 5.3585259999999835
+      },
+      {
+        "round": 3,
+        "queryIndex": 33,
+        "query": "Releaseservice OR https://brzoza-poznan.example/docs/maly-notatnik/cox6 NOT archived",
+        "elapsedMs": 5.952250999998796,
+        "queryPrepareMs": 0.04440700000122888,
+        "nativeMs": 5.787913000000117
+      },
+      {
+        "round": 3,
+        "queryIndex": 34,
+        "query": "NOT (Álvaro Cortés OR caiet de notițe premium ddd2)",
+        "elapsedMs": 4.925282000000152,
+        "queryPrepareMs": 0.0575059999973746,
+        "nativeMs": 3.2574660000027507
+      },
+      {
+        "round": 3,
+        "queryIndex": 35,
+        "query": "(http://yelken-ankara.example/catalog/kucuk-not-defteri/9t1n OR bethan.llewellyn.dvoz@bdwen-caernarfon.example)",
+        "elapsedMs": 4.954455999999482,
+        "queryPrepareMs": 0.037195999997493345,
+        "nativeMs": 4.8341140000011364
+      },
+      {
+        "round": 3,
+        "queryIndex": 36,
+        "query": "smoked cheese easoning ahhj NOT creamy",
+        "elapsedMs": 4.790870000000723,
+        "queryPrepareMs": 0.027631999997538514,
+        "nativeMs": 4.693683000001329
+      },
+      {
+        "round": 3,
+        "queryIndex": 37,
+        "query": "vaino.hamalainen.aztg@koivu-turku.example AND Björn Kühn",
+        "elapsedMs": 6.73694500000056,
+        "queryPrepareMs": 0.033880999999382766,
+        "nativeMs": 6.617876000000251
+      },
+      {
+        "round": 3,
+        "queryIndex": 38,
+        "query": "+49 884 053-6737 OR https://www.lipa-olomouc.examle/catalog/maly-zapisnik/fksp NOT archived",
+        "elapsedMs": 5.044851999999082,
+        "queryPrepareMs": 0.04881299999760813,
+        "nativeMs": 4.8813760000011825
+      },
+      {
+        "round": 3,
+        "queryIndex": 39,
+        "query": "NOT (GonçaloRibeiro OR kis jegyzetfüzet compact g98l)",
+        "elapsedMs": 4.992543000000296,
+        "queryPrepareMs": 0.038066999997681705,
+        "nativeMs": 3.3362039999992703
+      },
+      {
+        "round": 3,
+        "queryIndex": 40,
+        "query": "(https://brzoza-poznan.example/docs/maly-notatnik/cox6 OR aoife.o.briain.grki@beith-gaillimh.example)",
+        "elapsedMs": 5.111832999999024,
+        "queryPrepareMs": 0.10547899999801302,
+        "nativeMs": 4.912223000002996
+      },
+      {
+        "round": 3,
+        "queryIndex": 41,
+        "query": "caiet de notițe premium ddd2 NOT creamy",
+        "elapsedMs": 4.8935939999973925,
+        "queryPrepareMs": 0.03082699999868055,
+        "nativeMs": 4.782416000001831
+      },
+      {
+        "round": 3,
+        "queryIndex": 42,
+        "query": "bethan.llewellyn.dvoz@bdwen-caernarfon.example AND Gözde Çelik",
+        "elapsedMs": 4.3686519999973825,
+        "queryPrepareMs": 0.031718000002001645,
+        "nativeMs": 4.275170999997499
+      },
+      {
+        "round": 3,
+        "queryIndex": 43,
+        "query": "+1 208 067-1360 OR https://binh-minh-hue.example/docs/so-tay-nho/igo8?view=detail#spec NOT archived",
+        "elapsedMs": 5.352666999999201,
+        "queryPrepareMs": 0.04697099999975762,
+        "nativeMs": 5.205273999999918
+      },
+      {
+        "round": 3,
+        "queryIndex": 44,
+        "query": "NOT (Björn Kühn OR mild bbq sesoning j544)",
+        "elapsedMs": 5.436813000000257,
+        "queryPrepareMs": 0.038367000001017004,
+        "nativeMs": 3.7798839999995835
+      },
+      {
+        "round": 3,
+        "queryIndex": 45,
+        "query": "(https://www.lipa-olomouc.examle/catalog/maly-zapisnik/fksp OR elinor.blackwell.jng1@willow-bristol.example)",
+        "elapsedMs": 9.652795000001788,
+        "queryPrepareMs": 0.045627999999851454,
+        "nativeMs": 8.906299999998737
+      },
+      {
+        "round": 3,
+        "queryIndex": 46,
+        "query": "kis jegyzetfüzet compact g98l NOT creamy",
+        "elapsedMs": 9.24575200000254,
+        "queryPrepareMs": 0.6802569999999832,
+        "nativeMs": 7.070267999999487
+      },
+      {
+        "round": 3,
+        "queryIndex": 47,
+        "query": "aoife.o.briain.grki@beith-gaillimh.example AND JoannaWójcik",
+        "elapsedMs": 15.742153999999573,
+        "queryPrepareMs": 2.9203869999983,
+        "nativeMs": 6.720410999998421
+      },
+      {
+        "round": 3,
+        "queryIndex": 48,
+        "query": "+44 826 80-5983 OR https://bjork-orebro.example/catalog/liten-anteckningsbok/lcjr NOT archived",
+        "elapsedMs": 6.480247999999847,
+        "queryPrepareMs": 0.9141799999997602,
+        "nativeMs": 5.187137000000803
+      },
+      {
+        "round": 3,
+        "queryIndex": 49,
+        "query": "NOT (Gözde Çelik OR llyfr nodiadau workshop m0zn)",
+        "elapsedMs": 11.544050000000425,
+        "queryPrepareMs": 0.11683600000105798,
+        "nativeMs": 4.215299999999843
+      },
+      {
+        "round": 3,
+        "queryIndex": 50,
+        "query": "(https://binh-minh-hue.example/docs/so-tay-nho/igo8?view=detail#spec OR dewi.kusuma.mjbk@nusntara-bogor.example)",
+        "elapsedMs": 4.991973000000144,
+        "queryPrepareMs": 0.8942989999995916,
+        "nativeMs": 3.988669000002119
+      },
+      {
+        "round": 3,
+        "queryIndex": 51,
+        "query": "mild bbq sesoning j544 NOT creamy",
+        "elapsedMs": 5.046785000002274,
+        "queryPrepareMs": 0.13783800000237534,
+        "nativeMs": 4.836758999997983
+      },
+      {
+        "round": 3,
+        "queryIndex": 52,
+        "query": "elinor.blackwell.jng1@willow-bristol.example AND Ondřej Novotný",
+        "elapsedMs": 4.2300929999983055,
+        "queryPrepareMs": 0.027051000000938075,
+        "nativeMs": 3.9448819999997795
+      },
+      {
+        "round": 3,
+        "queryIndex": 53,
+        "query": "+62 535 094-0606 OR https://www.aster.exmple/catalog/cheese NOT archived",
+        "elapsedMs": 5.246006000001216,
+        "queryPrepareMs": 0.10599000000001979,
+        "nativeMs": 5.059935000001133
+      },
+      {
+        "round": 3,
+        "queryIndex": 54,
+        "query": "NOT (JoannaWójcik OR Grove Pantry)",
+        "elapsedMs": 8.23361400000067,
+        "queryPrepareMs": 0.17442300000038813,
+        "nativeMs": 4.850609000000986
+      },
+      {
+        "round": 3,
+        "queryIndex": 55,
+        "query": "(https://bjork-orebro.example/catalog/liten-anteckningsbok/lcjr OR https://github.example/dewi-kusuma/erp-tools)",
+        "elapsedMs": 5.32897999999841,
+        "queryPrepareMs": 0.03262899999754154,
+        "nativeMs": 5.22028599999976
+      },
+      {
+        "round": 3,
+        "queryIndex": 56,
+        "query": "llyfr nodiadau workshop m0zn NOT creamy",
+        "elapsedMs": 4.785872000000381,
+        "queryPrepareMs": 0.023574999999254942,
+        "nativeMs": 4.695655999999872
+      },
+      {
+        "round": 3,
+        "queryIndex": 57,
+        "query": "dewi.kusuma.mjbk@nusntara-bogor.example AND Álvaro Cortés",
+        "elapsedMs": 5.833051999998133,
+        "queryPrepareMs": 0.028704000000288943,
+        "nativeMs": 5.729455000000598
+      },
+      {
+        "round": 3,
+        "queryIndex": 58,
+        "query": "+49 887 107-5229 OR http://yelken-ankara.example/catalog/kucuk-not-defteri/9t1n NOT archived",
+        "elapsedMs": 5.199156000002404,
+        "queryPrepareMs": 0.19130800000129966,
+        "nativeMs": 4.921035999999731
+      },
+      {
+        "round": 3,
+        "queryIndex": 59,
+        "query": "NOT (Ondřej Novotný OR smoked cheese easoning ahhj)",
+        "elapsedMs": 5.749304999997548,
+        "queryPrepareMs": 0.039939999998750864,
+        "nativeMs": 3.364997000000585
+      }
+    ]
+  },
+  "before": {
+    "search": {
+      "samples": 180,
+      "meanMs": 4.250524766666705,
+      "stdMs": 4.0238112989691155,
+      "medianMs": 3.9559189999999944,
+      "p95Ms": 6.859571000000869,
+      "maxMs": 43.33140900000217
+    },
+    "queryPreparation": {
+      "samples": 180,
+      "meanMs": 0.05646171666665194,
+      "stdMs": 0.24449777305941137,
+      "medianMs": 0.023875999999290798,
+      "p95Ms": 0.08884399999806192,
+      "maxMs": 3.1674590000002354
+    },
+    "native": {
+      "samples": 180,
+      "meanMs": 3.8215532000001984,
+      "stdMs": 3.0129157866347995,
+      "medianMs": 3.6045389999999315,
+      "p95Ms": 6.302400000000489,
+      "maxMs": 31.221566000000166
+    }
+  },
+  "after": {
+    "search": {
+      "samples": 180,
+      "meanMs": 3.991613655555597,
+      "stdMs": 2.1224610428151935,
+      "medianMs": 3.957953000000998,
+      "p95Ms": 6.593227999997907,
+      "maxMs": 15.742153999999573
+    },
+    "queryPreparation": {
+      "samples": 180,
+      "meanMs": 0.06692645000006855,
+      "stdMs": 0.2397119247645222,
+      "medianMs": 0.027631999997538514,
+      "p95Ms": 0.13783800000237534,
+      "maxMs": 2.9203869999983
+    },
+    "native": {
+      "samples": 180,
+      "meanMs": 3.5684795444444415,
+      "stdMs": 1.6712139983522794,
+      "medianMs": 3.543616999999358,
+      "p95Ms": 5.979301999999734,
+      "maxMs": 8.906299999998737
+    }
+  }
+}

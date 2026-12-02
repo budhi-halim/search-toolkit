@@ -1,0 +1,114 @@
+{
+  "version": 3,
+  "createdAt": "2026-11-27T22:38:43.560Z",
+  "statement": "Labels, priority classes, ambiguity rules, catalog order, and large selections were fixed before any engine outcome on this new set.",
+  "providers": {
+    "src/evaluation-round3.js": "9aa94256aaefba5bf0874b064b1b0a00e4c08a4967e0ac796ab7181901c09057",
+    "src/evaluation.js": "b9687a8ea3ac295389dfea969d48c461fc472cc333d93802059b6ce8684c1c48",
+    "src/catalog.js": "d9f23d8b3b946187808dced19e3c06687b0a8910e3e6533ca1f0cefa3ba2592b"
+  },
+  "policyFile": "docs/ROUND3-PRIORITIES.md",
+  "policyHash": "ac02ea343d79cb7c40a82036a30122440d02a683636b2120867398f6500a35f4",
+  "splits": {
+    "development": {
+      "version": "3.0-frozen",
+      "totalCases": 4170,
+      "qualityCases": 3670,
+      "contractCases": 500,
+      "packs": 56,
+      "families": 112,
+      "byPriority": {
+        "core": 2732,
+        "extended": 254,
+        "stress": 684
+      },
+      "languages": [
+        "en",
+        "fr",
+        "id",
+        "es",
+        "pt",
+        "de",
+        "nl",
+        "sv",
+        "da",
+        "fi",
+        "pl",
+        "cs",
+        "ro",
+        "tr",
+        "vi",
+        "hu"
+      ],
+      "seeds": {
+        "development": 24358989,
+        "holdout": 46502279
+      },
+      "ambiguityDiagnostics": 3,
+      "labels": "Author-defined source identities and complete small-catalog acceptable top sets; no scoring-threshold labels.",
+      "priorityStatement": "Exact/literal and one-operation errors are core; reordered/multiple-clause queries extended; two/three operations stress. Exact-field and language/scope contracts are non-negotiable.",
+      "rankingStatement": "Complete small-catalog top labels are used for decision cost. Source-only large-catalog ranking is diagnostic and never treated as complete relevance.",
+      "sampling": "Case counts are correlated authored mutations, not independent user observations or observed traffic prevalence.",
+      "ordinaryFile": "fixtures-development.json.gz",
+      "ordinaryPayloadHash": "43a62adf80b8edb9905ee4a010de5b099386c4436aae63d8c38a3269b79e8971",
+      "largeFile": "fixtures-large-development.json.gz",
+      "largePayloadHash": "16862c01aa5ab5de382d2c67ad23bb3cd487a82370e4343d1ed640edc6978c56",
+      "large": {
+        "rows": 20000,
+        "cases": 214,
+        "families": 64,
+        "selection": "Metadata-selected exact/one-operation identity, word, phrase and exclusion replays. No outcome-dependent selection."
+      }
+    },
+    "holdout": {
+      "version": "3.0-frozen",
+      "totalCases": 4203,
+      "qualityCases": 3700,
+      "contractCases": 503,
+      "packs": 56,
+      "families": 112,
+      "byPriority": {
+        "core": 2761,
+        "extended": 251,
+        "stress": 688
+      },
+      "languages": [
+        "en",
+        "fr",
+        "id",
+        "es",
+        "pt",
+        "de",
+        "nl",
+        "sv",
+        "da",
+        "fi",
+        "pl",
+        "cs",
+        "ro",
+        "tr",
+        "vi",
+        "hu"
+      ],
+      "seeds": {
+        "development": 24358989,
+        "holdout": 46502279
+      },
+      "ambiguityDiagnostics": 6,
+      "labels": "Author-defined source identities and complete small-catalog acceptable top sets; no scoring-threshold labels.",
+      "priorityStatement": "Exact/literal and one-operation errors are core; reordered/multiple-clause queries extended; two/three operations stress. Exact-field and language/scope contracts are non-negotiable.",
+      "rankingStatement": "Complete small-catalog top labels are used for decision cost. Source-only large-catalog ranking is diagnostic and never treated as complete relevance.",
+      "sampling": "Case counts are correlated authored mutations, not independent user observations or observed traffic prevalence.",
+      "ordinaryFile": "fixtures-holdout.json.gz",
+      "ordinaryPayloadHash": "eb01e6ef9c04928a137390423cb4fafb88450ac782afa7587270f1a496193ebb",
+      "largeFile": "fixtures-large-holdout.json.gz",
+      "largePayloadHash": "72d6767e82b6d302e3ed3e7a8da8de22c1f68caf6ce872d108c26fc4025f9722",
+      "large": {
+        "rows": 20000,
+        "cases": 216,
+        "families": 64,
+        "selection": "Metadata-selected exact/one-operation identity, word, phrase and exclusion replays. No outcome-dependent selection."
+      }
+    }
+  }
+}
