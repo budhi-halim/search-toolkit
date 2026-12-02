@@ -11,3 +11,7 @@ names and version identifiers for reproducibility.
 The vendor directory contains comparison implementations. Their original license
 headers and notices must remain intact when redistributing those files. They are
 not dependencies of the public Search Toolkit library entry.
+
+The native Python extension embeds QuickJS-NG and uses PyO3, rquickjs, libm,
+and their Cargo dependencies. Their license notices are included under
+python/search_toolkit/licenses and in the installed Python package.

@@ -1,6 +1,6 @@
 # Search Toolkit
 
-Typo-aware matching, exact logical queries, and their combination, using one prepared catalog and a shared Rust/WebAssembly engine.
+Typo-aware matching, exact logical queries, and their combination, using one prepared catalog and a shared Rust engine (WebAssembly in browsers, native in Python).
 
 Use `fuzzySearch`, `logicalSearch`, or `combinedSearch` with the same field policies, permissions filter, and result envelope. Every qualifying match is returned. No runtime framework or third-party JavaScript package is required.
 
@@ -55,7 +55,7 @@ A filter cannot secure data already delivered to a browser. Authorize the catalo
 
 ## Node.js, Python, and Django
 
-Node.js can load the checked-in WASM bytes directly. The Python package runs a persistent Node.js bridge to the **same JavaScript preparation and Rust/WASM engine**, preserving the scorer and language rules. It requires Python 3.10+ and Node.js 22+; it is not a native PyO3 extension. Django integration is an application example, not an authorization system.
+Node.js can load the checked-in WASM bytes directly. The Python 3.10+ package uses a native PyO3 extension with the same Rust scorer and embedded shared query preparation. Its default backend needs no Node.js process. `DjangoSearchIndex` loads scoped QuerySets and refreshes after successful transaction commits. Applications remain responsible for authorization and invalidating stale snapshots.
 
 [Python and Django guide](docs/PYTHON.md) · [Django view example](examples/django-view.py)
 
@@ -65,13 +65,14 @@ Use Node.js 22 or newer and Python 3.10 or newer. In Bash or PowerShell, change 
 
 ```sh
 npm run build
+python -m pip install "./python[django]"
 npm run verify
 npm run preview
 ```
 
-No npm install is needed for these commands. Open `http://localhost:4173`. Build creates the demo, standalone library/source ZIPs, and the Python package's runtime files. The precompiled WASM allows these steps without installing Rust.
+No npm install is needed for these commands. Open `http://localhost:4173`. Build creates the demo, standalone library/source ZIPs, and the Python package's runtime files. The website build uses precompiled WASM and needs no Rust installation. Building the Python extension from source requires Rust and a C compiler; prebuilt Python wheels need neither. See the Python guide for Windows prerequisites and wheel downloads.
 
-To rebuild the engine itself, install Rust with `wasm32-unknown-unknown` and run `npm run build:wasm`. Source hashes and binary provenance are recorded in `prebuilt/build-info.json`. This release retains the verified Round 3 binary; it does not claim a new native compiler run.
+To rebuild the engine itself, install Rust with `wasm32-unknown-unknown` and run `npm run build:wasm`. Source hashes and binary provenance are recorded in `prebuilt/build-info.json`. The current binary was rebuilt from the shared source; historical study reports remain unchanged.
 
 ## Evidence and compatibility
 
@@ -88,7 +89,7 @@ src/              Public library, Worker client, parser, preparation
 rust/             Shared matching and Boolean evaluation engine
 prebuilt/         Compiled WASM and source/binary provenance
 site/             Shared Frontend Toolkit styling and theme
-python/           Python package and persistent runtime bridge
+python/           Native Python package and optional Node adapter
 examples/         Application integration examples
 docs/             General user and developer documentation
 studies/          Frozen evaluations, measurements, observations

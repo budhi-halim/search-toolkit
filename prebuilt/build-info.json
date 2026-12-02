@@ -2,10 +2,12 @@
   "schema": 1,
   "abiVersion": 2,
   "nearfindAbiVersion": 6,
-  "builtAt": "2026-11-27T23:01:57.470Z",
-  "rustcVersion": "rustc 1.100.0 (0ef1bc386 2026-11-09)",
+  "builtAt": "2026-12-02T21:34:32.894Z",
+  "rustcVersion": "rustc 1.100.1 (20ddd0171 2026-11-25)",
   "target": "wasm32-unknown-unknown",
   "flags": [
+    "--remap-path-prefix",
+    "/workspace/scratch/97190be0d5ff/search-toolkit=/search-toolkit",
     "--crate-name",
     "unified_search_native",
     "--crate-type",
@@ -30,15 +32,16 @@
     "link-arg=-zstack-size=1048576"
   ],
   "sourceHashes": {
-    "rust/lib.rs": "787b1be8b06a3acc191308d2f025c84cca5ef1ca10ef36a1ddcef6721fb0c0d1",
-    "rust/nearfind.rs": "c191c081a5dbae3701cfa24910dd674c36e260069c1e5a65847c159205efa8a1",
-    "src/core.js": "c43e19ae0a418a2055ccb83373247e1915ddf8fc8f2a720194ac0367966a59fd",
+    "rust/lib.rs": "724e96b03ef93eeb27b0144dafb661ad1fb58c397909fc3861079cc0c0162d0c",
+    "rust/nearfind.rs": "2f7e796e68d8ac6c7cfd9f42fa5ddc896f525c45e26a75d5b968b547a50bcf7b",
+    "src/core.js": "7186ac20d60952829402c2368085898220bdaa07002d256e7842b55d7c3cb5bf",
+    "src/engine.js": "4295a28ee20e824467d23ba57afb3d6de3b5007ffcde93f07c6707b0c8ce3a8a",
     "src/vendor/nearfind.js": "f8b6557a03369934cb9e6c98957f76f34f15d68269784c0fa01ff9f2b130be11"
   },
   "nearfindVersion": "0.7.0",
   "sharedPrepSourceSha256": "f8b6557a03369934cb9e6c98957f76f34f15d68269784c0fa01ff9f2b130be11",
-  "coreBridgeSha256": "c43e19ae0a418a2055ccb83373247e1915ddf8fc8f2a720194ac0367966a59fd",
-  "wasmSha256": "929662a34ea49d7829e1685417733084e75b800c69ea1e41c15eba7a7f157750",
-  "wasmBytes": 85814,
+  "coreBridgeSha256": "7186ac20d60952829402c2368085898220bdaa07002d256e7842b55d7c3cb5bf",
+  "wasmSha256": "61766acbeb4524623f707fa16520125c4285ff353681a5ef7d7e3ae8e6a1fa0d",
+  "wasmBytes": 85742,
   "features": "Portable baseline target; SIMD disabled. No external Rust crates. Native ranking preserves literal-placement evidence. Native memory omits redundant trie-mode scan data, stores one policy-selected exact string, and caches only reusable component tokens. Exact and logical matching retain the established contiguous scan and field policies; an experimental extra index was rejected after a mixed-logical performance regression. JavaScript uses bounded second-use clause-preparation caching, with no search-result cache. Reorder records include substring boundary flags."
 }

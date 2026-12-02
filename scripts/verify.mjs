@@ -23,4 +23,5 @@ run([process.execPath,'--test']);
 run([process.execPath,'scripts/legacy-contract.mjs']);
 const python = process.env.SEARCH_TOOLKIT_PYTHON ?? (process.platform === 'win32' ? 'python' : 'python3');
 run([python,'-m','unittest','discover','-s','python/tests']);
+run([python,'python/tests/parity.py']);
 console.log('Search Toolkit: source/binary provenance, build, JavaScript, language contract and Python checks passed.');

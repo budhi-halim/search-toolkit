@@ -1,3 +1,4 @@
+import { instantiateEngine } from './engine.js';
 /**
  * One resident Rust/WASM module for all three modes. JavaScript prepares Unicode
  * normalization, typed Nearfind cost/route tables and a compact query packet.
@@ -144,15 +145,7 @@ export async function createCore(documents, options = {}) {
   const fuzzyItems = fuzzyValues.map((value, i) => ({ id: i, text: value.text, ...(value.type && value.type !== 'auto' ? { kind: value.type } : {}) }));
   const prepared = prepareCatalog(fuzzyItems, options);
   const fuzzyPreparationMs = clock() - preparationStarted;
-  let bytes = options.wasmBytes, sourceMs = 0;
-  if (bytes === undefined) {
-    const began = clock(), url = options.wasmUrl ?? new URL('../prebuilt/search.wasm', import.meta.url), href = url instanceof URL ? url : new URL(url, import.meta.url);
-    if (href.protocol === 'file:' && typeof process !== 'undefined' && process.versions?.node) { const module = 'node:fs/promises'; bytes = await (await import(module)).readFile(href); }
-    else { const response = await fetch(href); if (!response.ok) throw new Error(`Could not load the Rust/WASM search module (HTTP ${response.status}).`); bytes = await response.arrayBuffer(); }
-    sourceMs = clock() - began;
-  }
-  const moduleStarted = clock(), compiled = bytes instanceof WebAssembly.Module ? bytes : await WebAssembly.compile(bytes), moduleCompileMs = clock() - moduleStarted;
-  const instantiateStarted = clock(), instance = await WebAssembly.instantiate(compiled, {}), wasm = instance.exports, instantiateMs = clock() - instantiateStarted;
+  const { wasm, sourceMs, moduleCompileMs, instantiateMs } = await instantiateEngine(options);
   if (wasm.unified_abi_version?.() !== 2 || wasm.engine_abi_version?.() !== 6) throw new Error('The Rust/WASM module and JavaScript bridge versions do not match.');
   const buffers = new Map(); let disposed = false, handle = 0, near = 0;
   let retainedComponentWorkspace = 0, retainedColumnWorkspace = 0, retainedLexicalWorkspace = 0;
@@ -260,14 +253,14 @@ export async function createCore(documents, options = {}) {
   const preparationTimings = { fuzzyPreparationMs, sourceMs, moduleCompileMs, instantiateMs, catalogUploadMs, totalMs: clock() - preparationStarted };
   function memorySnapshot() {
     if (disposed) return { disposed: true };
-    return { wasmCommittedBytes: wasm.memory.buffer.byteLength, retainedJsTypedArrayBytes: retainedJsTypedArrayBytes + preparedQueryCacheTypedArrayBytes,
+    return { ...(wasm.native ? { nativeTransferBufferBytes: wasm.memory.buffer.byteLength } : { wasmCommittedBytes: wasm.memory.buffer.byteLength }), retainedJsTypedArrayBytes: retainedJsTypedArrayBytes + preparedQueryCacheTypedArrayBytes,
       preparedQueryCacheBytes, preparedQueryCacheTypedArrayBytes, preparedQueryHistoryBytes,
       nearfindNativeBytes: wasm.nearfind_live_bytes(near), unifiedDataBytes: wasm.unified_data_bytes(handle), queryWorkspaceBytes: wasm.unified_workspace_bytes(handle),
       bridgeBufferBytes: [...buffers.values()].reduce((n, b) => n + b.capacity, 0),
-      note: 'WASM committed bytes are a high-water allocation, not live heap. Retained JS typed-array bytes include prepared-clause arrays. Prepared-clause cache bytes additionally account for UTF-16 keys and 128 bytes per entry; this is a budget counter, not a JavaScript heap measurement. Native and typed-array counters exclude other JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation.' };
+      note: wasm.native ? 'Native counters measure Rust-owned data and transfer buffers. They exclude the embedded JavaScript interpreter heap and Python objects.' : 'WASM committed bytes are a high-water allocation, not live heap. Retained JS typed-array bytes include prepared-clause arrays. Prepared-clause cache bytes additionally account for UTF-16 keys and 128 bytes per entry; this is a budget counter, not a JavaScript heap measurement. Native and typed-array counters exclude other JavaScript strings, Maps, original records, object overhead and temporary JavaScript query preparation.' };
   }
   return {
-    get metadata() { return { name: 'Unified Rust/WASM', nearfindVersion: NEARFIND_VERSION, strategy: options.memory === 'compact' ? 'prepared scan' : 'shared-prefix trie', preparationTimings, memory: memorySnapshot(), fuzzyValues: fuzzyValues.length,
+    get metadata() { return { name: wasm.native ? 'Unified native Rust' : 'Unified Rust/WASM', engine: wasm.native ? 'Rust/native' : 'Rust/WASM', nearfindVersion: NEARFIND_VERSION, strategy: options.memory === 'compact' ? 'prepared scan' : 'shared-prefix trie', preparationTimings, memory: memorySnapshot(), fuzzyValues: fuzzyValues.length,
       preparedQueryCache: { limitBytes: maxPreparedQueryCacheBytes, entries: preparedQueries.size - preparedQueryHistoryEntries, historyEntries: preparedQueryHistoryEntries, admission: 'second-use', hits: preparedQueryCacheHits, misses: preparedQueryCacheMisses, evictions: preparedQueryCacheEvictions, resultCache: false },
       executionBoundary: 'Shared JS syntax/Unicode/cost preparation; one native whole-query execution; one final result copy', noResultCap: true }; },
     get memoryBytes() { return wasm.memory.buffer.byteLength; },

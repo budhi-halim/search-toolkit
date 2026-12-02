@@ -349,7 +349,11 @@ pub unsafe extern "C" fn search(
             old.0.clear();old.0.extend_from_slice(key);old.1=query.component_whole[q];
         }
     }
-    let mut max_cost=if prune==0||threshold==0.0 {f64::INFINITY} else {-threshold.ln()*query.scale+1e-10};
+    #[cfg(feature="python")]
+    let log_threshold=libm::log(threshold);
+    #[cfg(not(feature="python"))]
+    let log_threshold=threshold.ln();
+    let mut max_cost=if prune==0||threshold==0.0 {f64::INFINITY} else {-log_threshold*query.scale+1e-10};
     if max_cost.is_finite()&&!query.routes.is_empty()&&lexical==0 {
         let mut known_best=f64::INFINITY;
         for index in 0..engine.identifiers.len() {
@@ -414,6 +418,9 @@ pub unsafe extern "C" fn search(
         let evidence=if lexical!=0{engine.intrinsics[index]}else{base};
         let margin=(evidence-best).max(0.0);
         let cost=if margin==0.0{base}else{base+effective_competition*query.scale*margin};
+        #[cfg(feature="python")]
+        let score=libm::exp(-cost/query.scale);
+        #[cfg(not(feature="python"))]
         let score=(-cost/query.scale).exp();
         if score>threshold{engine.results.push(Match{score,cost,index:index as u32,pad:0});}
     }

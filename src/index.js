@@ -105,7 +105,7 @@ async function constructSearch(catalog, options = {}) {
     combined: (query, opts) => safeRun('combined', query, opts),
     queryKey: (query, opts) => queryKeyForOptions(query, options, opts),
     dispose() { if (!disposed) { disposed = true; core.dispose(); } },
-    get metadata() { return { ...core.metadata, version: VERSION, engine: 'Rust/WASM', memoryMode: options.memory ?? 'fast', documents: documents.rows.length, searchableValues: documents.values.length, layout: documents.layout, noResultCap: true, preparationMs, documentPrepareMs }; },
+    get metadata() { return { ...core.metadata, version: VERSION, engine: core.metadata.engine, memoryMode: options.memory ?? 'fast', documents: documents.rows.length, searchableValues: documents.values.length, layout: documents.layout, noResultCap: true, preparationMs, documentPrepareMs }; },
     get memoryBytes() { return core.memoryBytes; },
   };
 }

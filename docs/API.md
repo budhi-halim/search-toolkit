@@ -102,7 +102,7 @@ scores cross the cutoff; all modes still apply the same chosen score rule.
 
 Filtering in JavaScript is not authorization. Only send the browser catalog
 data the current user may access. A backend should enforce authorization before
-serializing data. The future Python/Django binding is not part of this release.
+serializing data. The native Python and Django bindings follow the same rule; see [Python](PYTHON.md).
 
 ## Preparation, live updates, and readiness
 
